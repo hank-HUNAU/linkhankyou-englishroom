@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>__COURSE__ · Unit __UNIT__ 离线音频</title>
+<style>
+:root{--ac:__ACCENT__;--ink:#172033;--muted:#64748b;--line:#e2e8f0}
+*{box-sizing:border-box}
+body{margin:0;background:#f4f6fb;color:var(--ink);font-family:-apple-system,"Segoe UI","Microsoft YaHei",system-ui,sans-serif}
+header{padding:28px 22px 18px;background:linear-gradient(135deg,var(--ac),#111827);color:#fff}
+header .k{font-size:10px;font-weight:900;letter-spacing:.18em;opacity:.75}
+header h1{margin:6px 0 4px;font-size:26px;letter-spacing:-.03em}
+header p{margin:0;font-size:12px;font-weight:600;opacity:.8}
+.wrap{max-width:820px;margin:0 auto;padding:16px}
+.tabs{display:flex;gap:8px;margin-bottom:12px}
+.tabs button{border:none;border-radius:999px;padding:9px 16px;font:800 13px inherit;cursor:pointer;background:#fff;color:#64748b;box-shadow:0 2px 8px rgba(15,23,42,.06)}
+.tabs button.on{background:var(--ac);color:#fff}
+.list{display:grid;gap:8px}
+.item{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:11px 13px;cursor:pointer}
+.item:hover{border-color:var(--ac)}
+.item.play{border-color:var(--ac);background:#f8f5ff}
+.item .n{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:#eef2ff;color:var(--ac);font-weight:900;font-size:12px;flex:none}
+.item .t{flex:1;min-width:0}
+.item .t b{display:block;font-size:13px;line-height:1.35}
+.item .t span{display:block;font-size:10px;color:var(--muted);margin-top:2px}
+.item .go{color:var(--ac);font-weight:900}
+.empty{padding:16px;border-radius:14px;background:#fff;color:#64748b;font-size:12px;line-height:1.7}
+.player{position:sticky;bottom:0;margin-top:14px;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:16px;padding:12px}
+.player audio{width:100%}
+.now{font-size:11px;font-weight:700;color:var(--muted);margin-top:6px}
+.all{border:none;border-radius:10px;background:var(--ac);color:#fff;font:800 12px inherit;padding:8px 12px;margin-bottom:10px;cursor:pointer}
+footer{max-width:820px;margin:0 auto;padding:6px 16px 24px;color:#94a3b8;font-size:10px;text-align:center}
+</style></head><body>
+<header><div class="k">OFFLINE AUDIO PACK</div><h1>__COURSE__ · Unit __UNIT__</h1><p>__TITLE__ · 词汇与篇章跟读音频</p></header>
+<div class="wrap">
+  <div class="tabs"><button id="tabV" class="on" type="button">词汇音频</button><button id="tabP" type="button">篇章跟读</button></div>
+  <div id="list" class="list"></div>
+  <div class="player">
+    <button class="all" id="playAll" type="button" style="display:none">连续播放本篇</button>
+    <audio id="audio" controls preload="metadata"></audio>
+    <div class="now" id="now">选择一项开始播放</div>
+  </div>
+  <footer>离线包 · 无需网络 · 解压后请保留 audio 文件夹与本文件相对位置</footer>
+</div>
+<script id="pkg" type="application/json">__PACKAGE_JSON__</script>
+<script>
+(function(){
+  var PACKAGE = JSON.parse(document.getElementById('pkg').textContent);
+  var tab = 'v', audio = document.getElementById('audio'), list = document.getElementById('list');
+  var now = document.getElementById('now'), playAll = document.getElementById('playAll');
+  var queue = [], qi = 0;
+
+  function esc(s){
+    return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];
+    });
+  }
+  function playItem(it){
+    audio.src = it.file;
+    audio.play();
+    now.textContent = '正在播放：' + (it.word || it.title || it.p);
+  }
+  function render(){
+    var arr = tab === 'v' ? PACKAGE.vocabulary : PACKAGE.passages;
+    playAll.style.display = (tab === 'p' && arr.length) ? 'inline-block' : 'none';
+    if(!arr.length){
+      list.innerHTML = '<div class="empty">' + (tab === 'v' ? '本课程暂无词汇音频。' : '本单元暂无篇章音频。') + '</div>';
+      return;
+    }
+    list.innerHTML = arr.map(function(it, i){
+      return '<div class="item" data-i="' + i + '">'
+        + '<span class="n">' + (i + 1) + '</span>'
+        + '<span class="t"><b>' + esc(it.word || it.title || it.p) + '</b><span>' + esc(it.kind || '') + (it.p ? ' · ' + esc(it.p) : '') + '</span></span>'
+        + '<span class="go">▶</span></div>';
+    }).join('');
+    Array.prototype.forEach.call(list.querySelectorAll('.item'), function(el){
+      el.onclick = function(){
+        Array.prototype.forEach.call(list.querySelectorAll('.item'), function(x){ x.classList.remove('play'); });
+        el.classList.add('play');
+        playItem(arr[+el.dataset.i]);
+      };
+    });
+  }
+  document.getElementById('tabV').onclick = function(){
+    tab = 'v'; this.classList.add('on'); document.getElementById('tabP').classList.remove('on'); render();
+  };
+  document.getElementById('tabP').onclick = function(){
+    tab = 'p'; this.classList.add('on'); document.getElementById('tabV').classList.remove('on'); render();
+  };
+  playAll.onclick = function(){
+    queue = PACKAGE.passages.slice(); qi = 0; next();
+  };
+  function next(){
+    if(qi >= queue.length) return;
+    var it = queue[qi++];
+    audio.src = it.file;
+    audio.play();
+    now.textContent = '连续播放：' + (it.title || it.p);
+  }
+  audio.onended = function(){
+    if(queue.length && qi < queue.length) next();
+    else queue = [];
+  };
+  render();
+})();
+</script></body></html>

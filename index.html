@@ -388,6 +388,16 @@ body{font-family:var(--font);color:var(--ink);overflow:hidden;background:var(--b
 #shelfRoot .set-dl.primary{background:linear-gradient(135deg,var(--set-accent),var(--set-accent-2));color:#fff;border-color:transparent;
   box-shadow:0 10px 20px -14px var(--set-accent)}
 #shelfRoot .set-dl small{display:block;margin-top:3px;font-size:9.5px;font-weight:800;opacity:.68}
+
+#shelfRoot .set-audio-btn{appearance:none;width:100%;margin-top:10px;border:none;border-radius:14px;padding:14px 16px;
+  background:linear-gradient(135deg,var(--set-accent),var(--set-accent-2));color:#fff;text-align:left;cursor:pointer;
+  font:900 14px/1.3 var(--font);box-shadow:0 12px 24px -14px var(--set-accent);display:flex;align-items:center;gap:10px;transition:.18s}
+#shelfRoot .set-audio-btn:hover{transform:translateY(-1px);filter:saturate(1.06)}
+#shelfRoot .set-audio-btn:disabled{opacity:.55;cursor:wait;transform:none}
+#shelfRoot .set-audio-btn .sa-ic{flex:none;width:34px;height:34px;border-radius:11px;background:rgba(255,255,255,.2);display:grid;place-items:center;font-size:17px}
+#shelfRoot .set-audio-btn .sa-bd{flex:1;min-width:0}
+#shelfRoot .set-audio-btn small{display:block;margin-top:3px;font-size:10px;font-weight:800;opacity:.78}
+
 #shelfRoot .set-foot{padding:11px 20px 17px;font-size:10px;font-weight:700;color:#94a3b8;text-align:center;border-top:1px solid rgba(60,60,67,.06)}
 @media (max-width:560px){
   #shelfRoot .settings-trigger span{display:none}
@@ -532,15 +542,13 @@ body{font-family:var(--font);color:var(--ink);overflow:hidden;background:var(--b
         <div class="set-progress-label"><span>学习进度</span><b id="stPct2">0%</b></div>
       </section>
       <section class="set-sec">
-        <div class="set-sec-h">课本数据下载</div>
-        <p class="set-sec-p">导出 JSON：课程目录、时间轴、课文分段与可用译文；音频不包含在内。</p>
+        <div class="set-sec-h">课本音频下载</div>
+        <p class="set-sec-p" id="setAudioCopy">只打包词汇音频与篇章跟读音频，附离线播放器；解压后双击 offline-player.html 即可离线播放。</p>
         <label class="set-select-label">选择单元<select id="setUnit"></select></label>
-        <div class="set-dl-grid">
-          <button class="set-dl primary" id="dlUnit" type="button">本单元数据<small>目录 + 时间轴 + 课文分段</small></button>
-          <button class="set-dl" id="dlBook" type="button">全书目录<small>12 单元结构 + 时间轴</small></button>
-          <button class="set-dl" id="dlQuiz" type="button">题库 JSON<small>课程题库</small></button>
-          <button class="set-dl" id="dlCatalog" type="button">课程目录<small>catalog.json</small></button>
-        </div>
+        <button class="set-audio-btn" id="dlAudio" type="button">
+          <span class="sa-ic">↓</span>
+          <span class="sa-bd">下载本单元音频包<small>ZIP · 词汇 + 篇章跟读 · 离线播放</small></span>
+        </button>
         <div class="set-hint" id="dlMsg"></div>
       </section>
     </div>
@@ -1314,39 +1322,132 @@ function settingsDownload(name, obj){
 function settingsFetchJSON(path){
   return fetch(path,{cache:'no-store'}).then(function(r){ return r.ok?r.json():null; }).catch(function(){ return null; });
 }
-function settingsUnitPayload(u){
-  var list=PASSAGES[u]||[];
-  return Promise.all([settingsFetchJSON('_book_extra.json'), Promise.all(list.map(function(p){
-    var pg=pgOfKey(p.key), p3=setPad3(pg), tl=(DB.TL&&(DB.TL[pg]||DB.TL[String(pg)]))||[];
-    var zhP = settingsCourse()==='Think 1'
-      ? settingsFetchJSON('data/zh/译文_tk1_p'+p3+'.json')
-      : Promise.resolve(null);
-    return zhP.then(function(z){
-      return {key:p.key,p:p.p,kind:p.kind,title:p.title,intro:p.intro,timeline:tl,
-              translation:(z&&z.entries)||[]};
-    });
-  }))]).then(function(res){
-    var be=res[0], rows=res[1];
-    rows.forEach(function(r){
-      var p3=setPad3(pgOfKey(r.key));
-      var b=be&&be.book&&be.book[p3];
-      r.arts=b&&b.arts||[];
-    });
-    return {course:settingsCourse(),unit:u,unitTitle:(UNITS.find(function(x){return x.key===u;})||{}).title||'',
-            generatedAt:new Date().toISOString(),passages:rows};
+function settingsVoiceMap(u){
+  if(settingsCourse()!=='Think F') return Promise.resolve({voice:{},raw:[]});
+  return fetch('00_主题词汇/词汇诊断_theme_u'+u+'.html',{cache:'no-store'}).then(function(r){
+    return r.ok?r.text():'';
+  }).then(function(t){
+    var voice={}, raw=[];
+    var mv=t.match(/window\.VOICE=(\{[\s\S]*?\});/);
+    if(mv){ try { voice=JSON.parse(mv[1]); } catch(e){} }
+    var mr=t.match(/const RAW = (\[[\s\S]*?\]);/);
+    if(mr){ try { raw=JSON.parse(mr[1]).map(function(r){return r[0];}); } catch(e){} }
+    return {voice:voice,raw:raw};
+  }).catch(function(){ return {voice:{},raw:[]}; });
+}
+function settingsVocabPlan(u, pack){
+  var out=[], seenFile={}, seenWord={};
+  pack=pack||{};
+  function add(w){
+    w=String(w||'').trim(); if(!w||seenWord[w]) return;
+    var v=(pack.voice||{})[w]||(pack.voice||{})[w.toLowerCase()]; if(!v||!v.f||seenFile[v.f]) return;
+    seenWord[w]=1; seenFile[v.f]=1;
+    out.push({word:w,file:'assets/word_audio/'+v.f,zip:'audio/vocab/'+v.f});
+  }
+  (THEME[u]||[]).forEach(function(x){ add(x&&(x.w||x.word)); });
+  (pack.raw||[]).forEach(add);
+  return out;
+}
+function settingsPassagePlan(u){
+  return (PASSAGES[u]||[]).map(function(p){
+    var pg=pgOfKey(p.key), p3=setPad3(pg);
+    var file=settingsCourse()==='Think 1' ? 'assets/tk1_p'+p3+'.mp3' : 'assets/p'+p3+'.mp3';
+    return {p:p.p,title:p.title,kind:p.kind,file:file,zip:'audio/passages/'+p3+'.mp3'};
   });
 }
-function settingsBookPayload(){
-  return Promise.all([settingsFetchJSON('_book_extra.json')]).then(function(res){
-    var be=res[0]||{};
-    return {course:settingsCourse(),generatedAt:new Date().toISOString(),units:UNITS.map(function(u){
-      return {key:u.key,n:u.n,title:u.title,sub:u.sub,passages:(PASSAGES[u.key]||[]).map(function(p){
-        var pg=pgOfKey(p.key), p3=setPad3(pg), b=be.book&&be.book[p3];
-        return {key:p.key,p:p.p,kind:p.kind,title:p.title,intro:p.intro,
-                timeline:(DB.TL&&(DB.TL[pg]||DB.TL[String(pg)]))||[],arts:b&&b.arts||[]};
-      })};
-    })};
+function settingsSaveBlob(name, blob){
+  var a=document.createElement('a'), url=URL.createObjectURL(blob);
+  a.href=url; a.download=name; document.body.appendChild(a); a.click();
+  setTimeout(function(){ URL.revokeObjectURL(url); a.remove(); }, 1000);
+}
+var settingsCrcTable=null;
+function settingsCrc32(u8){
+  if(!settingsCrcTable){
+    settingsCrcTable=[];
+    for(var n=0;n<256;n++){ var c=n; for(var k=0;k<8;k++) c=(c&1)?(0xEDB88320^(c>>>1)):(c>>>1); settingsCrcTable[n]=c>>>0; }
+  }
+  var crc=0xFFFFFFFF;
+  for(var i=0;i<u8.length;i++) crc=(crc>>>8)^settingsCrcTable[(crc^u8[i])&0xFF];
+  return (crc^0xFFFFFFFF)>>>0;
+}
+function settingsZipStore(files){
+  var enc=new TextEncoder(), chunks=[], central=[], offset=0;
+  files.forEach(function(f){
+    var name=enc.encode(f.name), data=f.data, crc=settingsCrc32(data);
+    var local=new Uint8Array(30+name.length), dv=new DataView(local.buffer);
+    dv.setUint32(0,0x04034b50,true); dv.setUint16(4,20,true); dv.setUint16(6,0x0800,true);
+    dv.setUint16(8,0,true); dv.setUint16(10,0,true); dv.setUint16(12,0x21,true);
+    dv.setUint32(14,crc,true); dv.setUint32(18,data.length,true); dv.setUint32(22,data.length,true);
+    dv.setUint16(26,name.length,true); dv.setUint16(28,0,true); local.set(name,30);
+    chunks.push(local,data);
+    var cd=new Uint8Array(46+name.length), cv=new DataView(cd.buffer);
+    cv.setUint32(0,0x02014b50,true); cv.setUint16(4,20,true); cv.setUint16(6,20,true);
+    cv.setUint16(8,0x0800,true); cv.setUint16(10,0,true); cv.setUint16(12,0,true); cv.setUint16(14,0x21,true);
+    cv.setUint32(16,crc,true); cv.setUint32(20,data.length,true); cv.setUint32(24,data.length,true);
+    cv.setUint16(28,name.length,true); cv.setUint16(30,0,true); cv.setUint16(32,0,true);
+    cv.setUint16(34,0,true); cv.setUint16(36,0,true); cv.setUint32(38,0,true); cv.setUint32(42,offset,true);
+    cd.set(name,46); central.push(cd);
+    offset += local.length+data.length;
   });
+  var cdSize=central.reduce(function(s,x){return s+x.length;},0);
+  var end=new Uint8Array(22), ev=new DataView(end.buffer);
+  ev.setUint32(0,0x06054b50,true); ev.setUint16(4,0,true); ev.setUint16(6,0,true);
+  ev.setUint16(8,files.length,true); ev.setUint16(10,files.length,true);
+  ev.setUint32(12,cdSize,true); ev.setUint32(16,offset,true); ev.setUint16(20,0,true);
+  return new Blob(chunks.concat(central,[end]),{type:'application/zip'});
+}
+var settingsPlayerTpl='', settingsPlayerTplPromise=fetch('assets/offline-player-template.html',{cache:'force-cache'}).then(function(r){return r.ok?r.text():'';}).catch(function(){return '';});
+function settingsPlayerHTML(m, accent){
+  if(!settingsPlayerTpl) return '';
+  var data=JSON.stringify(m).replace(/</g,'\\u003c');
+  return settingsPlayerTpl.replace(/__ACCENT__/g,accent)
+    .replace(/__COURSE__/g,m.course).replace(/__UNIT__/g,m.unit)
+    .replace(/__TITLE__/g,m.unitTitle).replace('__PACKAGE_JSON__',data);
+}
+function settingsDownloadAudio(){
+  var btn=$('dlAudio'), u=setUnit?setUnit.value:'1';
+  if(btn) btn.disabled=true;
+  settingsFlash('正在准备音频包…', false);
+  settingsVoiceMap(u).then(function(voice){
+    var vocab=settingsVocabPlan(u,voice), passages=settingsPassagePlan(u);
+    var all=vocab.concat(passages);
+    if(!all.length) throw new Error('本单元没有可下载的音频');
+    var done=0;
+    function grab(it){
+      return fetch(it.file,{cache:'force-cache'}).then(function(r){
+        if(!r.ok) throw new Error(it.file+' HTTP '+r.status);
+        return r.blob();
+      }).then(function(b){ return b.arrayBuffer(); }).then(function(ab){
+        done++; settingsFlash('正在读取音频 '+done+'/'+all.length+'…', false);
+        return {name:it.zip,data:new Uint8Array(ab),bytes:ab.byteLength,it:it};
+      }).catch(function(){ done++; settingsFlash('正在读取音频 '+done+'/'+all.length+'…', false); return null; });
+    }
+    return Promise.all(all.map(grab)).then(function(files){
+      var okFiles=files.filter(Boolean), vOk=[], pOk=[];
+      okFiles.forEach(function(f){ if(f.it.word) vOk.push(f); else pOk.push(f); });
+      if(!okFiles.length) throw new Error('音频文件读取失败');
+      var unitTitle=(UNITS.find(function(x){return x.key===u;})||{}).title||'';
+      var manifest={course:settingsCourse(),unit:u,unitTitle:unitTitle,generatedAt:new Date().toISOString(),
+        vocabulary:vOk.map(function(f){return {word:f.it.word,file:f.name,bytes:f.bytes};}),
+        passages:pOk.map(function(f){return {p:f.it.p,title:f.it.title,kind:f.it.kind,file:f.name,bytes:f.bytes};})};
+      var readme='离线音频包\r\n课程：'+manifest.course+'\r\n单元：Unit '+u+' '+unitTitle+'\r\n'+
+        '词汇音频：'+manifest.vocabulary.length+' 个\r\n篇章音频：'+manifest.passages.length+' 个\r\n\r\n'+
+        '使用方法：解压后双击 offline-player.html，选择“词汇音频”或“篇章跟读”播放。\r\n'+
+        '请保持 offline-player.html、manifest.json 与 audio 文件夹的相对位置不变。\r\n'+
+        '本包不含视频、文本与网页课程数据。\r\n';
+      return settingsPlayerTplPromise.then(function(tpl){
+        settingsPlayerTpl=tpl;
+        if(!settingsPlayerTpl) throw new Error('播放器模板加载失败');
+        var accent=settingsCourse()==='Think 1'?'#7C3AED':'#10B981';
+        var filesOut=[{name:'offline-player.html',data:new TextEncoder().encode(settingsPlayerHTML(manifest,accent))},
+                      {name:'manifest.json',data:new TextEncoder().encode(JSON.stringify(manifest,null,1))},
+                      {name:'README.txt',data:new TextEncoder().encode(readme)}].concat(okFiles.map(function(f){return {name:f.name,data:f.data};}));
+        settingsSaveBlob(settingsCourse().replace(/\s+/g,'')+'_Unit_'+u+'_音频包.zip', settingsZipStore(filesOut));
+        settingsFlash('已导出 '+okFiles.length+' 个音频'+(vOk.length?'（词汇 '+vOk.length+'）':'')+'（篇章 '+pOk.length+'）', true);
+      });
+    });
+  }).catch(function(e){ settingsFlash('导出失败：'+e.message, false); })
+  .then(function(){ if(btn) btn.disabled=false; });
 }
 if(setBtn) setBtn.addEventListener('click', settingsOpen);
 if(setClose) setClose.addEventListener('click', settingsClose);
@@ -1354,37 +1455,8 @@ if(setScrim) setScrim.addEventListener('click', settingsClose);
 document.addEventListener('keydown', function(e){ if(e.key==='Escape') settingsClose(); });
 if($('setNameSave')) $('setNameSave').addEventListener('click', settingsSaveName);
 if(setName) setName.addEventListener('keydown', function(e){ if(e.key==='Enter') settingsSaveName(); });
-if($('dlUnit')) $('dlUnit').addEventListener('click', function(){
-  var u=setUnit?setUnit.value:'1'; settingsFlash('正在整理本单元数据…', false);
-  settingsUnitPayload(u).then(function(d){
-    settingsDownload(settingsCourse().replace(/\s+/g,'')+'_Unit_'+u+'_课本数据.json', d);
-    settingsFlash('已导出本单元数据', true);
-  }).catch(function(e){ settingsFlash('导出失败：'+e.message, false); });
-});
-if($('dlBook')) $('dlBook').addEventListener('click', function(){
-  settingsFlash('正在整理全书目录…', false);
-  settingsBookPayload().then(function(d){
-    settingsDownload(settingsCourse().replace(/\s+/g,'')+'_全书目录与时间轴.json', d);
-    settingsFlash('已导出全书目录', true);
-  }).catch(function(e){ settingsFlash('导出失败：'+e.message, false); });
-});
-if($('dlQuiz')) $('dlQuiz').addEventListener('click', function(){
-  settingsFlash('正在读取题库…', false);
-  settingsFetchJSON('_quiz_bank.json').then(function(d){
-    if(!d){ settingsFlash('本课程暂无题库文件', false); return; }
-    settingsDownload(settingsCourse().replace(/\s+/g,'')+'_题库.json', d);
-    settingsFlash('已导出题库', true);
-  });
-});
-if(settingsCourse()!=='Think 1' && $('dlCatalog')) $('dlCatalog').style.display='none';
-if($('dlCatalog')) $('dlCatalog').addEventListener('click', function(){
-  settingsFlash('正在读取课程目录…', false);
-  settingsFetchJSON('catalog.json').then(function(d){
-    if(!d){ settingsFlash('本课程暂无 catalog.json', false); return; }
-    settingsDownload(settingsCourse().replace(/\s+/g,'')+'_catalog.json', d);
-    settingsFlash('已导出课程目录', true);
-  });
-});
+if($('dlAudio')) $('dlAudio').addEventListener('click', settingsDownloadAudio);
+if(settingsCourse()==='Think 1' && $('setAudioCopy')) $('setAudioCopy').textContent='本课程词汇音频尚未制作，当前只打包篇章跟读音频；解压后双击 offline-player.html 即可离线播放。';
 settingsUnits();
 
 /* ═══════════ 返回 / 入口 ═══════════ */
