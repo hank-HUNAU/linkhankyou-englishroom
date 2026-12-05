@@ -1,0 +1,2265 @@
+{
+ "v": "2026-12-05.1",
+ "course": "Think 1",
+ "updatedAt": "2026-12-05",
+ "note": "整本书离线包：页面/音频/字幕/词汇数据；由设置区下载进 think-content 缓存，断网可用。",
+ "totalFiles": 451,
+ "totalBytes": 81783825,
+ "files": [
+  {
+   "path": "index.html",
+   "bytes": 162845,
+   "kind": "shell"
+  },
+  {
+   "path": "ui.css",
+   "bytes": 4344,
+   "kind": "shell"
+  },
+  {
+   "path": "ui.js",
+   "bytes": 5243,
+   "kind": "shell"
+  },
+  {
+   "path": "manifest.webmanifest",
+   "bytes": 989,
+   "kind": "shell"
+  },
+  {
+   "path": "sw.js",
+   "bytes": 6554,
+   "kind": "shell"
+  },
+  {
+   "path": "_book_extra.json",
+   "bytes": 121962,
+   "kind": "meta"
+  },
+  {
+   "path": "_quiz_bank.json",
+   "bytes": 131646,
+   "kind": "meta"
+  },
+  {
+   "path": "catalog.json",
+   "bytes": 930,
+   "kind": "meta"
+  },
+  {
+   "path": "assets/timeline.json",
+   "bytes": 53820,
+   "kind": "meta"
+  },
+  {
+   "path": "assets/icon-192.png",
+   "bytes": 4667,
+   "kind": "icon"
+  },
+  {
+   "path": "assets/icon-512.png",
+   "bytes": 15706,
+   "kind": "icon"
+  },
+  {
+   "path": "assets/apple-touch-icon.png",
+   "bytes": 3414,
+   "kind": "icon"
+  },
+  {
+   "path": "主题词汇.html",
+   "bytes": 8375,
+   "kind": "theme"
+  },
+  {
+   "path": "篇章页/读写_tk1_012_doenjoylife.html",
+   "bytes": 172071,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_tk1_015_hobbiesfamily.html",
+   "bytes": 171796,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_tk1_016_freetimeblog.html",
+   "bytes": 172336,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_tk1_018_freeactivities.html",
+   "bytes": 44311,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_tk1_020_messages.html",
+   "bytes": 172827,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_tk1_023_shoppingtalks.html",
+   "bytes": 170608,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_tk1_024_sundayforum.html",
+   "bytes": 171867,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_tk1_026_banknotes.html",
+   "bytes": 171737,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_tk1_030_superfoodinsects.html",
+   "bytes": 172059,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_tk1_033_cafefood.html",
+   "bytes": 172253,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_tk1_034_eatingworld.html",
+   "bytes": 171353,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_tk1_036_apologising.html",
+   "bytes": 44888,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_tk1_038_oldfilms.html",
+   "bytes": 173613,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_tk1_041_permission.html",
+   "bytes": 171427,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_tk1_042_suziesaves.html",
+   "bytes": 170456,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_tk1_044_familytraditions.html",
+   "bytes": 171963,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_tk1_048_caveman.html",
+   "bytes": 172752,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_tk1_051_rooms.html",
+   "bytes": 173588,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_tk1_052_holidaycastle.html",
+   "bytes": 171034,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_tk1_054_suggestions.html",
+   "bytes": 46264,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_tk1_056_specialfriendship.html",
+   "bytes": 173110,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_tk1_059_friendshipadvice.html",
+   "bytes": 173921,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_tk1_060_penpals.html",
+   "bytes": 172352,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_tk1_062_friendsinliterature.html",
+   "bytes": 173301,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_tk1_066_drybath.html",
+   "bytes": 173134,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_tk1_069_younginventors.html",
+   "bytes": 173571,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_tk1_070_gadgetreviews.html",
+   "bytes": 171656,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_tk1_072_repetition.html",
+   "bytes": 46433,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_tk1_074_sportingmoments.html",
+   "bytes": 174510,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_tk1_077_teensandsport.html",
+   "bytes": 175117,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_tk1_078_sportingfails.html",
+   "bytes": 172451,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_tk1_080_unusualsports.html",
+   "bytes": 174789,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_tk1_084_wildsideoflife.html",
+   "bytes": 174997,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_tk1_087_kalaharibushman.html",
+   "bytes": 174605,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_tk1_088_extremenature.html",
+   "bytes": 171900,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_tk1_090_compliments.html",
+   "bytes": 47715,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_tk1_092_experiencesabroad.html",
+   "bytes": 175399,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_tk1_095_teensmakingplans.html",
+   "bytes": 173126,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_tk1_096_improveourtown.html",
+   "bytes": 172944,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_tk1_098_mythicalplaces.html",
+   "bytes": 173787,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_tk1_102_changingbodies.html",
+   "bytes": 173454,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_tk1_105_physicalproblems.html",
+   "bytes": 173345,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_tk1_106_oldwivestales.html",
+   "bytes": 173435,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_tk1_108_sympathising.html",
+   "bytes": 46707,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_tk1_110_worldrecordbreaker.html",
+   "bytes": 175864,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_tk1_113_travellingwell.html",
+   "bytes": 173844,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_tk1_114_sofatravel.html",
+   "bytes": 172621,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_tk1_116_hardjourneys.html",
+   "bytes": 175301,
+   "kind": "page"
+  },
+  {
+   "path": "assets/tk1_p012.mp3",
+   "bytes": 1691348,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/tk1_p015.mp3",
+   "bytes": 1365758,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/tk1_p016.mp3",
+   "bytes": 1298430,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/tk1_p018.mp3",
+   "bytes": 656654,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/tk1_p020.mp3",
+   "bytes": 1495080,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/tk1_p023.mp3",
+   "bytes": 1149219,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/tk1_p024.mp3",
+   "bytes": 1338763,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/tk1_p026.mp3",
+   "bytes": 1254126,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/tk1_p030.mp3",
+   "bytes": 1483827,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/tk1_p033.mp3",
+   "bytes": 1359452,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/tk1_p034.mp3",
+   "bytes": 1199583,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/tk1_p036.mp3",
+   "bytes": 787266,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/tk1_p038.mp3",
+   "bytes": 1464569,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/tk1_p041.mp3",
+   "bytes": 1097183,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/tk1_p042.mp3",
+   "bytes": 993947,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/tk1_p044.mp3",
+   "bytes": 1277950,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/tk1_p048.mp3",
+   "bytes": 1441581,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/tk1_p051.mp3",
+   "bytes": 1418175,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/tk1_p052.mp3",
+   "bytes": 917669,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/tk1_p054.mp3",
+   "bytes": 922894,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/tk1_p056.mp3",
+   "bytes": 1486930,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/tk1_p059.mp3",
+   "bytes": 1392053,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/tk1_p060.mp3",
+   "bytes": 1273353,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/tk1_p062.mp3",
+   "bytes": 1755469,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/tk1_p066.mp3",
+   "bytes": 1326851,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/tk1_p069.mp3",
+   "bytes": 1387038,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/tk1_p070.mp3",
+   "bytes": 1087152,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/tk1_p072.mp3",
+   "bytes": 1038669,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/tk1_p074.mp3",
+   "bytes": 1806042,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/tk1_p077.mp3",
+   "bytes": 1678773,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/tk1_p078.mp3",
+   "bytes": 1232184,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/tk1_p080.mp3",
+   "bytes": 1720151,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/tk1_p084.mp3",
+   "bytes": 1631962,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/tk1_p087.mp3",
+   "bytes": 1691521,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/tk1_p088.mp3",
+   "bytes": 1303864,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/tk1_p090.mp3",
+   "bytes": 1208778,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/tk1_p092.mp3",
+   "bytes": 1631962,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/tk1_p095.mp3",
+   "bytes": 1256843,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/tk1_p096.mp3",
+   "bytes": 1269800,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/tk1_p098.mp3",
+   "bytes": 1774695,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/tk1_p102.mp3",
+   "bytes": 1505529,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/tk1_p105.mp3",
+   "bytes": 1469793,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/tk1_p106.mp3",
+   "bytes": 1440745,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/tk1_p108.mp3",
+   "bytes": 963018,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/tk1_p110.mp3",
+   "bytes": 1792667,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/tk1_p113.mp3",
+   "bytes": 1456407,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/tk1_p114.mp3",
+   "bytes": 1290698,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/tk1_p116.mp3",
+   "bytes": 1927041,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/subtitles/p012.srt",
+   "bytes": 3150,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p015.srt",
+   "bytes": 2694,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p016.srt",
+   "bytes": 2592,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p018.srt",
+   "bytes": 2301,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p020.srt",
+   "bytes": 3337,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p023.srt",
+   "bytes": 2591,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p024.srt",
+   "bytes": 2537,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p026.srt",
+   "bytes": 2375,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p030.srt",
+   "bytes": 2566,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p033.srt",
+   "bytes": 3234,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p034.srt",
+   "bytes": 2266,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p036.srt",
+   "bytes": 2531,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p038.srt",
+   "bytes": 3330,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p041.srt",
+   "bytes": 3382,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p042.srt",
+   "bytes": 2140,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p044.srt",
+   "bytes": 2443,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p048.srt",
+   "bytes": 2615,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p051.srt",
+   "bytes": 3621,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p052.srt",
+   "bytes": 2144,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p054.srt",
+   "bytes": 2693,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p056.srt",
+   "bytes": 2915,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p059.srt",
+   "bytes": 3692,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p060.srt",
+   "bytes": 2942,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p062.srt",
+   "bytes": 2783,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p066.srt",
+   "bytes": 3028,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p069.srt",
+   "bytes": 3583,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p070.srt",
+   "bytes": 2493,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p072.srt",
+   "bytes": 3015,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p074.srt",
+   "bytes": 3410,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p077.srt",
+   "bytes": 3730,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p078.srt",
+   "bytes": 2703,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p080.srt",
+   "bytes": 3309,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p084.srt",
+   "bytes": 3631,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p087.srt",
+   "bytes": 4092,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p088.srt",
+   "bytes": 2364,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p090.srt",
+   "bytes": 3334,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p092.srt",
+   "bytes": 4107,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p095.srt",
+   "bytes": 3837,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p096.srt",
+   "bytes": 2669,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p098.srt",
+   "bytes": 3044,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p102.srt",
+   "bytes": 3026,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p105.srt",
+   "bytes": 4320,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p106.srt",
+   "bytes": 3022,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p108.srt",
+   "bytes": 3027,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p110.srt",
+   "bytes": 3657,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p113.srt",
+   "bytes": 3806,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p114.srt",
+   "bytes": 2424,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p116.srt",
+   "bytes": 3552,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p012.lrc",
+   "bytes": 2027,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p012.srt",
+   "bytes": 3150,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p015.lrc",
+   "bytes": 1868,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p015.srt",
+   "bytes": 2694,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p016.lrc",
+   "bytes": 1955,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p016.srt",
+   "bytes": 2592,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p018.lrc",
+   "bytes": 1205,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p018.srt",
+   "bytes": 2301,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p020.lrc",
+   "bytes": 2241,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p020.srt",
+   "bytes": 3337,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p023.lrc",
+   "bytes": 1630,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p023.srt",
+   "bytes": 2591,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p024.lrc",
+   "bytes": 1846,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p024.srt",
+   "bytes": 2537,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p026.lrc",
+   "bytes": 1819,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p026.srt",
+   "bytes": 2375,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p030.lrc",
+   "bytes": 1902,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p030.srt",
+   "bytes": 2566,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p033.lrc",
+   "bytes": 2084,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p033.srt",
+   "bytes": 3234,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p034.lrc",
+   "bytes": 1710,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p034.srt",
+   "bytes": 2266,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p036.lrc",
+   "bytes": 1354,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p036.srt",
+   "bytes": 2531,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p038.lrc",
+   "bytes": 2369,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p038.srt",
+   "bytes": 3330,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p041.lrc",
+   "bytes": 1962,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p041.srt",
+   "bytes": 3382,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p042.lrc",
+   "bytes": 1503,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p042.srt",
+   "bytes": 2140,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p044.lrc",
+   "bytes": 1860,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p044.srt",
+   "bytes": 2443,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p048.lrc",
+   "bytes": 2059,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p048.srt",
+   "bytes": 2615,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p051.lrc",
+   "bytes": 2417,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p051.srt",
+   "bytes": 3621,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p052.lrc",
+   "bytes": 1588,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p052.srt",
+   "bytes": 2144,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p054.lrc",
+   "bytes": 1597,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p054.srt",
+   "bytes": 2693,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p056.lrc",
+   "bytes": 2197,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p056.srt",
+   "bytes": 2915,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p059.lrc",
+   "bytes": 2488,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p059.srt",
+   "bytes": 3692,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p060.lrc",
+   "bytes": 2062,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p060.srt",
+   "bytes": 2942,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p062.lrc",
+   "bytes": 2200,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p062.srt",
+   "bytes": 2783,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p066.lrc",
+   "bytes": 2229,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p066.srt",
+   "bytes": 3028,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p069.lrc",
+   "bytes": 2433,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p069.srt",
+   "bytes": 3583,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p070.lrc",
+   "bytes": 1829,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p070.srt",
+   "bytes": 2493,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p072.lrc",
+   "bytes": 1703,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p072.srt",
+   "bytes": 3015,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p074.lrc",
+   "bytes": 2557,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p074.srt",
+   "bytes": 3410,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p077.lrc",
+   "bytes": 2769,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p077.srt",
+   "bytes": 3730,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p078.lrc",
+   "bytes": 2039,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p078.srt",
+   "bytes": 2703,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p080.lrc",
+   "bytes": 2645,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p080.srt",
+   "bytes": 3309,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p084.lrc",
+   "bytes": 2751,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p084.srt",
+   "bytes": 3631,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p087.lrc",
+   "bytes": 2726,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p087.srt",
+   "bytes": 4092,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p088.lrc",
+   "bytes": 1835,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p088.srt",
+   "bytes": 2364,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p090.lrc",
+   "bytes": 1995,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p090.srt",
+   "bytes": 3334,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p092.lrc",
+   "bytes": 2930,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p092.srt",
+   "bytes": 4107,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p095.lrc",
+   "bytes": 2417,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p095.srt",
+   "bytes": 3837,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p096.lrc",
+   "bytes": 2086,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p096.srt",
+   "bytes": 2669,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p098.lrc",
+   "bytes": 2353,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p098.srt",
+   "bytes": 3044,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p102.lrc",
+   "bytes": 2308,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p102.srt",
+   "bytes": 3026,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p105.lrc",
+   "bytes": 2576,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p105.srt",
+   "bytes": 4320,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p106.lrc",
+   "bytes": 2304,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p106.srt",
+   "bytes": 3022,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p108.lrc",
+   "bytes": 1769,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p108.srt",
+   "bytes": 3027,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p110.lrc",
+   "bytes": 2939,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p110.srt",
+   "bytes": 3657,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p113.lrc",
+   "bytes": 2548,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p113.srt",
+   "bytes": 3806,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p114.lrc",
+   "bytes": 2003,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p114.srt",
+   "bytes": 2424,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p116.lrc",
+   "bytes": 2780,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/tk1_p116.srt",
+   "bytes": 3552,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/theme_u1.json",
+   "bytes": 1834,
+   "kind": "theme"
+  },
+  {
+   "path": "assets/theme_u10.json",
+   "bytes": 3555,
+   "kind": "theme"
+  },
+  {
+   "path": "assets/theme_u11.json",
+   "bytes": 1942,
+   "kind": "theme"
+  },
+  {
+   "path": "assets/theme_u12.json",
+   "bytes": 4013,
+   "kind": "theme"
+  },
+  {
+   "path": "assets/theme_u2.json",
+   "bytes": 3901,
+   "kind": "theme"
+  },
+  {
+   "path": "assets/theme_u3.json",
+   "bytes": 4375,
+   "kind": "theme"
+  },
+  {
+   "path": "assets/theme_u4.json",
+   "bytes": 3637,
+   "kind": "theme"
+  },
+  {
+   "path": "assets/theme_u5.json",
+   "bytes": 3248,
+   "kind": "theme"
+  },
+  {
+   "path": "assets/theme_u6.json",
+   "bytes": 3165,
+   "kind": "theme"
+  },
+  {
+   "path": "assets/theme_u7.json",
+   "bytes": 3803,
+   "kind": "theme"
+  },
+  {
+   "path": "assets/theme_u8.json",
+   "bytes": 3256,
+   "kind": "theme"
+  },
+  {
+   "path": "assets/theme_u9.json",
+   "bytes": 4311,
+   "kind": "theme"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u10_p092_experiencesabroad.html",
+   "bytes": 171062,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u10_p095_teensmakingplans.html",
+   "bytes": 163523,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u10_p096_improveourtown.html",
+   "bytes": 171882,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u10_p098_mythicalplaces.html",
+   "bytes": 166002,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u11_p102_changingbodies.html",
+   "bytes": 168725,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u11_p105_physicalproblems.html",
+   "bytes": 162282,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u11_p106_oldwivestales.html",
+   "bytes": 171519,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u12_p110_worldrecordbreaker.html",
+   "bytes": 179203,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u12_p113_travellingwell.html",
+   "bytes": 165087,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u12_p114_sofatravel.html",
+   "bytes": 173734,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u12_p116_hardjourneys.html",
+   "bytes": 176444,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u1_p012_doenjoylife.html",
+   "bytes": 160216,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u1_p015_hobbiesfamily.html",
+   "bytes": 158656,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u1_p016_freetimeblog.html",
+   "bytes": 168324,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u2_p020_messages.html",
+   "bytes": 160989,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u2_p023_shoppingtalks.html",
+   "bytes": 156259,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u2_p024_sundayforum.html",
+   "bytes": 162688,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u2_p026_banknotes.html",
+   "bytes": 162533,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u3_p030_superfoodinsects.html",
+   "bytes": 163473,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u3_p033_cafefood.html",
+   "bytes": 158300,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u3_p034_eatingworld.html",
+   "bytes": 163461,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u4_p038_oldfilms.html",
+   "bytes": 169108,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u4_p041_permission.html",
+   "bytes": 159430,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u4_p042_suziesaves.html",
+   "bytes": 162070,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u4_p044_familytraditions.html",
+   "bytes": 164810,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u5_p048_caveman.html",
+   "bytes": 169210,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u5_p051_rooms.html",
+   "bytes": 163127,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u5_p052_holidaycastle.html",
+   "bytes": 165311,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u6_p056_specialfriendship.html",
+   "bytes": 166151,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u6_p059_friendshipadvice.html",
+   "bytes": 165741,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u6_p060_penpals.html",
+   "bytes": 166335,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u6_p062_friendsinliterature.html",
+   "bytes": 166930,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u7_p066_drybath.html",
+   "bytes": 164902,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u7_p069_younginventors.html",
+   "bytes": 164468,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u7_p070_gadgetreviews.html",
+   "bytes": 166435,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u8_p074_sportingmoments.html",
+   "bytes": 171453,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u8_p077_teensandsport.html",
+   "bytes": 169000,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u8_p078_sportingfails.html",
+   "bytes": 167819,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u8_p080_unusualsports.html",
+   "bytes": 174520,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u9_p084_wildsideoflife.html",
+   "bytes": 168424,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u9_p087_kalaharibushman.html",
+   "bytes": 161782,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u9_p088_extremenature.html",
+   "bytes": 166572,
+   "kind": "vocab"
+  },
+  {
+   "path": "data/L/U1-1.json",
+   "bytes": 7660,
+   "kind": "data"
+  },
+  {
+   "path": "data/L/U1-2.json",
+   "bytes": 6524,
+   "kind": "data"
+  },
+  {
+   "path": "data/L/U1-3.json",
+   "bytes": 6000,
+   "kind": "data"
+  },
+  {
+   "path": "data/L/U1-4.json",
+   "bytes": 6724,
+   "kind": "data"
+  },
+  {
+   "path": "data/L/U10-1.json",
+   "bytes": 10312,
+   "kind": "data"
+  },
+  {
+   "path": "data/L/U10-2.json",
+   "bytes": 10310,
+   "kind": "data"
+  },
+  {
+   "path": "data/L/U10-3.json",
+   "bytes": 6547,
+   "kind": "data"
+  },
+  {
+   "path": "data/L/U10-4.json",
+   "bytes": 7434,
+   "kind": "data"
+  },
+  {
+   "path": "data/L/U11-1.json",
+   "bytes": 7353,
+   "kind": "data"
+  },
+  {
+   "path": "data/L/U11-2.json",
+   "bytes": 11750,
+   "kind": "data"
+  },
+  {
+   "path": "data/L/U11-3.json",
+   "bytes": 7346,
+   "kind": "data"
+  },
+  {
+   "path": "data/L/U11-4.json",
+   "bytes": 8260,
+   "kind": "data"
+  },
+  {
+   "path": "data/L/U12-1.json",
+   "bytes": 8496,
+   "kind": "data"
+  },
+  {
+   "path": "data/L/U12-2.json",
+   "bytes": 9945,
+   "kind": "data"
+  },
+  {
+   "path": "data/L/U12-3.json",
+   "bytes": 5578,
+   "kind": "data"
+  },
+  {
+   "path": "data/L/U12-4.json",
+   "bytes": 8493,
+   "kind": "data"
+  },
+  {
+   "path": "data/L/U2-1.json",
+   "bytes": 7894,
+   "kind": "data"
+  },
+  {
+   "path": "data/L/U2-2.json",
+   "bytes": 6309,
+   "kind": "data"
+  },
+  {
+   "path": "data/L/U2-3.json",
+   "bytes": 6004,
+   "kind": "data"
+  },
+  {
+   "path": "data/L/U2-4.json",
+   "bytes": 5360,
+   "kind": "data"
+  },
+  {
+   "path": "data/L/U3-1.json",
+   "bytes": 6449,
+   "kind": "data"
+  },
+  {
+   "path": "data/L/U3-2.json",
+   "bytes": 9790,
+   "kind": "data"
+  },
+  {
+   "path": "data/L/U3-3.json",
+   "bytes": 5625,
+   "kind": "data"
+  },
+  {
+   "path": "data/L/U3-4.json",
+   "bytes": 7289,
+   "kind": "data"
+  },
+  {
+   "path": "data/L/U4-1.json",
+   "bytes": 8607,
+   "kind": "data"
+  },
+  {
+   "path": "data/L/U4-2.json",
+   "bytes": 10702,
+   "kind": "data"
+  },
+  {
+   "path": "data/L/U4-3.json",
+   "bytes": 5545,
+   "kind": "data"
+  },
+  {
+   "path": "data/L/U4-4.json",
+   "bytes": 6038,
+   "kind": "data"
+  },
+  {
+   "path": "data/L/U5-1.json",
+   "bytes": 6314,
+   "kind": "data"
+  },
+  {
+   "path": "data/L/U5-2.json",
+   "bytes": 9663,
+   "kind": "data"
+  },
+  {
+   "path": "data/L/U5-3.json",
+   "bytes": 5545,
+   "kind": "data"
+  },
+  {
+   "path": "data/L/U5-4.json",
+   "bytes": 7436,
+   "kind": "data"
+  },
+  {
+   "path": "data/L/U6-1.json",
+   "bytes": 7224,
+   "kind": "data"
+  },
+  {
+   "path": "data/L/U6-2.json",
+   "bytes": 9822,
+   "kind": "data"
+  },
+  {
+   "path": "data/L/U6-3.json",
+   "bytes": 7535,
+   "kind": "data"
+  },
+  {
+   "path": "data/L/U6-4.json",
+   "bytes": 6728,
+   "kind": "data"
+  },
+  {
+   "path": "data/L/U7-1.json",
+   "bytes": 7509,
+   "kind": "data"
+  },
+  {
+   "path": "data/L/U7-2.json",
+   "bytes": 9343,
+   "kind": "data"
+  },
+  {
+   "path": "data/L/U7-3.json",
+   "bytes": 6214,
+   "kind": "data"
+  },
+  {
+   "path": "data/L/U7-4.json",
+   "bytes": 8417,
+   "kind": "data"
+  },
+  {
+   "path": "data/L/U8-1.json",
+   "bytes": 8519,
+   "kind": "data"
+  },
+  {
+   "path": "data/L/U8-2.json",
+   "bytes": 9265,
+   "kind": "data"
+  },
+  {
+   "path": "data/L/U8-3.json",
+   "bytes": 6629,
+   "kind": "data"
+  },
+  {
+   "path": "data/L/U8-4.json",
+   "bytes": 7725,
+   "kind": "data"
+  },
+  {
+   "path": "data/L/U9-1.json",
+   "bytes": 8816,
+   "kind": "data"
+  },
+  {
+   "path": "data/L/U9-2.json",
+   "bytes": 10859,
+   "kind": "data"
+  },
+  {
+   "path": "data/L/U9-3.json",
+   "bytes": 5822,
+   "kind": "data"
+  },
+  {
+   "path": "data/L/U9-4.json",
+   "bytes": 9092,
+   "kind": "data"
+  },
+  {
+   "path": "data/tl/tk1_p012.json",
+   "bytes": 6185,
+   "kind": "data"
+  },
+  {
+   "path": "data/tl/tk1_p015.json",
+   "bytes": 5037,
+   "kind": "data"
+  },
+  {
+   "path": "data/tl/tk1_p016.json",
+   "bytes": 4531,
+   "kind": "data"
+  },
+  {
+   "path": "data/tl/tk1_p018.json",
+   "bytes": 5095,
+   "kind": "data"
+  },
+  {
+   "path": "data/tl/tk1_p020.json",
+   "bytes": 6307,
+   "kind": "data"
+  },
+  {
+   "path": "data/tl/tk1_p023.json",
+   "bytes": 5257,
+   "kind": "data"
+  },
+  {
+   "path": "data/tl/tk1_p024.json",
+   "bytes": 4593,
+   "kind": "data"
+  },
+  {
+   "path": "data/tl/tk1_p026.json",
+   "bytes": 4104,
+   "kind": "data"
+  },
+  {
+   "path": "data/tl/tk1_p030.json",
+   "bytes": 4570,
+   "kind": "data"
+  },
+  {
+   "path": "data/tl/tk1_p033.json",
+   "bytes": 6299,
+   "kind": "data"
+  },
+  {
+   "path": "data/tl/tk1_p034.json",
+   "bytes": 3986,
+   "kind": "data"
+  },
+  {
+   "path": "data/tl/tk1_p036.json",
+   "bytes": 5467,
+   "kind": "data"
+  },
+  {
+   "path": "data/tl/tk1_p038.json",
+   "bytes": 5974,
+   "kind": "data"
+  },
+  {
+   "path": "data/tl/tk1_p041.json",
+   "bytes": 7060,
+   "kind": "data"
+  },
+  {
+   "path": "data/tl/tk1_p042.json",
+   "bytes": 4027,
+   "kind": "data"
+  },
+  {
+   "path": "data/tl/tk1_p044.json",
+   "bytes": 4234,
+   "kind": "data"
+  },
+  {
+   "path": "data/tl/tk1_p048.json",
+   "bytes": 4349,
+   "kind": "data"
+  },
+  {
+   "path": "data/tl/tk1_p051.json",
+   "bytes": 6814,
+   "kind": "data"
+  },
+  {
+   "path": "data/tl/tk1_p052.json",
+   "bytes": 3848,
+   "kind": "data"
+  },
+  {
+   "path": "data/tl/tk1_p054.json",
+   "bytes": 5482,
+   "kind": "data"
+  },
+  {
+   "path": "data/tl/tk1_p056.json",
+   "bytes": 5005,
+   "kind": "data"
+  },
+  {
+   "path": "data/tl/tk1_p059.json",
+   "bytes": 6895,
+   "kind": "data"
+  },
+  {
+   "path": "data/tl/tk1_p060.json",
+   "bytes": 5424,
+   "kind": "data"
+  },
+  {
+   "path": "data/tl/tk1_p062.json",
+   "bytes": 4564,
+   "kind": "data"
+  },
+  {
+   "path": "data/tl/tk1_p066.json",
+   "bytes": 5339,
+   "kind": "data"
+  },
+  {
+   "path": "data/tl/tk1_p069.json",
+   "bytes": 6661,
+   "kind": "data"
+  },
+  {
+   "path": "data/tl/tk1_p070.json",
+   "bytes": 4458,
+   "kind": "data"
+  },
+  {
+   "path": "data/tl/tk1_p072.json",
+   "bytes": 6315,
+   "kind": "data"
+  },
+  {
+   "path": "data/tl/tk1_p074.json",
+   "bytes": 5855,
+   "kind": "data"
+  },
+  {
+   "path": "data/tl/tk1_p077.json",
+   "bytes": 6376,
+   "kind": "data"
+  },
+  {
+   "path": "data/tl/tk1_p078.json",
+   "bytes": 4661,
+   "kind": "data"
+  },
+  {
+   "path": "data/tl/tk1_p080.json",
+   "bytes": 5289,
+   "kind": "data"
+  },
+  {
+   "path": "data/tl/tk1_p084.json",
+   "bytes": 6102,
+   "kind": "data"
+  },
+  {
+   "path": "data/tl/tk1_p087.json",
+   "bytes": 7674,
+   "kind": "data"
+  },
+  {
+   "path": "data/tl/tk1_p088.json",
+   "bytes": 4024,
+   "kind": "data"
+  },
+  {
+   "path": "data/tl/tk1_p090.json",
+   "bytes": 6689,
+   "kind": "data"
+  },
+  {
+   "path": "data/tl/tk1_p092.json",
+   "bytes": 7255,
+   "kind": "data"
+  },
+  {
+   "path": "data/tl/tk1_p095.json",
+   "bytes": 7512,
+   "kind": "data"
+  },
+  {
+   "path": "data/tl/tk1_p096.json",
+   "bytes": 4488,
+   "kind": "data"
+  },
+  {
+   "path": "data/tl/tk1_p098.json",
+   "bytes": 5094,
+   "kind": "data"
+  },
+  {
+   "path": "data/tl/tk1_p102.json",
+   "bytes": 5118,
+   "kind": "data"
+  },
+  {
+   "path": "data/tl/tk1_p105.json",
+   "bytes": 8752,
+   "kind": "data"
+  },
+  {
+   "path": "data/tl/tk1_p106.json",
+   "bytes": 5105,
+   "kind": "data"
+  },
+  {
+   "path": "data/tl/tk1_p108.json",
+   "bytes": 6177,
+   "kind": "data"
+  },
+  {
+   "path": "data/tl/tk1_p110.json",
+   "bytes": 5783,
+   "kind": "data"
+  },
+  {
+   "path": "data/tl/tk1_p113.json",
+   "bytes": 7127,
+   "kind": "data"
+  },
+  {
+   "path": "data/tl/tk1_p114.json",
+   "bytes": 3863,
+   "kind": "data"
+  },
+  {
+   "path": "data/tl/tk1_p116.json",
+   "bytes": 5791,
+   "kind": "data"
+  },
+  {
+   "path": "data/zh/译文_tk1_p012.json",
+   "bytes": 5466,
+   "kind": "data"
+  },
+  {
+   "path": "data/zh/译文_tk1_p015.json",
+   "bytes": 4884,
+   "kind": "data"
+  },
+  {
+   "path": "data/zh/译文_tk1_p016.json",
+   "bytes": 4709,
+   "kind": "data"
+  },
+  {
+   "path": "data/zh/译文_tk1_p018.json",
+   "bytes": 3919,
+   "kind": "data"
+  },
+  {
+   "path": "data/zh/译文_tk1_p020.json",
+   "bytes": 5751,
+   "kind": "data"
+  },
+  {
+   "path": "data/zh/译文_tk1_p023.json",
+   "bytes": 4421,
+   "kind": "data"
+  },
+  {
+   "path": "data/zh/译文_tk1_p024.json",
+   "bytes": 4618,
+   "kind": "data"
+  },
+  {
+   "path": "data/zh/译文_tk1_p026.json",
+   "bytes": 4249,
+   "kind": "data"
+  },
+  {
+   "path": "data/zh/译文_tk1_p030.json",
+   "bytes": 4541,
+   "kind": "data"
+  },
+  {
+   "path": "data/zh/译文_tk1_p033.json",
+   "bytes": 5535,
+   "kind": "data"
+  },
+  {
+   "path": "data/zh/译文_tk1_p034.json",
+   "bytes": 4009,
+   "kind": "data"
+  },
+  {
+   "path": "data/zh/译文_tk1_p036.json",
+   "bytes": 4338,
+   "kind": "data"
+  },
+  {
+   "path": "data/zh/译文_tk1_p038.json",
+   "bytes": 5902,
+   "kind": "data"
+  },
+  {
+   "path": "data/zh/译文_tk1_p041.json",
+   "bytes": 5615,
+   "kind": "data"
+  },
+  {
+   "path": "data/zh/译文_tk1_p042.json",
+   "bytes": 3729,
+   "kind": "data"
+  },
+  {
+   "path": "data/zh/译文_tk1_p044.json",
+   "bytes": 4342,
+   "kind": "data"
+  },
+  {
+   "path": "data/zh/译文_tk1_p048.json",
+   "bytes": 4688,
+   "kind": "data"
+  },
+  {
+   "path": "data/zh/译文_tk1_p051.json",
+   "bytes": 6308,
+   "kind": "data"
+  },
+  {
+   "path": "data/zh/译文_tk1_p052.json",
+   "bytes": 3948,
+   "kind": "data"
+  },
+  {
+   "path": "data/zh/译文_tk1_p054.json",
+   "bytes": 4650,
+   "kind": "data"
+  },
+  {
+   "path": "data/zh/译文_tk1_p056.json",
+   "bytes": 5170,
+   "kind": "data"
+  },
+  {
+   "path": "data/zh/译文_tk1_p059.json",
+   "bytes": 6457,
+   "kind": "data"
+  },
+  {
+   "path": "data/zh/译文_tk1_p060.json",
+   "bytes": 5024,
+   "kind": "data"
+  },
+  {
+   "path": "data/zh/译文_tk1_p062.json",
+   "bytes": 5048,
+   "kind": "data"
+  },
+  {
+   "path": "data/zh/译文_tk1_p066.json",
+   "bytes": 5207,
+   "kind": "data"
+  },
+  {
+   "path": "data/zh/译文_tk1_p069.json",
+   "bytes": 6123,
+   "kind": "data"
+  },
+  {
+   "path": "data/zh/译文_tk1_p070.json",
+   "bytes": 4310,
+   "kind": "data"
+  },
+  {
+   "path": "data/zh/译文_tk1_p072.json",
+   "bytes": 5068,
+   "kind": "data"
+  },
+  {
+   "path": "data/zh/译文_tk1_p074.json",
+   "bytes": 6059,
+   "kind": "data"
+  },
+  {
+   "path": "data/zh/译文_tk1_p077.json",
+   "bytes": 6556,
+   "kind": "data"
+  },
+  {
+   "path": "data/zh/译文_tk1_p078.json",
+   "bytes": 4733,
+   "kind": "data"
+  },
+  {
+   "path": "data/zh/译文_tk1_p080.json",
+   "bytes": 5811,
+   "kind": "data"
+  },
+  {
+   "path": "data/zh/译文_tk1_p084.json",
+   "bytes": 6317,
+   "kind": "data"
+  },
+  {
+   "path": "data/zh/译文_tk1_p087.json",
+   "bytes": 7056,
+   "kind": "data"
+  },
+  {
+   "path": "data/zh/译文_tk1_p088.json",
+   "bytes": 4285,
+   "kind": "data"
+  },
+  {
+   "path": "data/zh/译文_tk1_p090.json",
+   "bytes": 5675,
+   "kind": "data"
+  },
+  {
+   "path": "data/zh/译文_tk1_p092.json",
+   "bytes": 7014,
+   "kind": "data"
+  },
+  {
+   "path": "data/zh/译文_tk1_p095.json",
+   "bytes": 6386,
+   "kind": "data"
+  },
+  {
+   "path": "data/zh/译文_tk1_p096.json",
+   "bytes": 4827,
+   "kind": "data"
+  },
+  {
+   "path": "data/zh/译文_tk1_p098.json",
+   "bytes": 5440,
+   "kind": "data"
+  },
+  {
+   "path": "data/zh/译文_tk1_p102.json",
+   "bytes": 5304,
+   "kind": "data"
+  },
+  {
+   "path": "data/zh/译文_tk1_p105.json",
+   "bytes": 6932,
+   "kind": "data"
+  },
+  {
+   "path": "data/zh/译文_tk1_p106.json",
+   "bytes": 5309,
+   "kind": "data"
+  },
+  {
+   "path": "data/zh/译文_tk1_p108.json",
+   "bytes": 5071,
+   "kind": "data"
+  },
+  {
+   "path": "data/zh/译文_tk1_p110.json",
+   "bytes": 6422,
+   "kind": "data"
+  },
+  {
+   "path": "data/zh/译文_tk1_p113.json",
+   "bytes": 6446,
+   "kind": "data"
+  },
+  {
+   "path": "data/zh/译文_tk1_p114.json",
+   "bytes": 4308,
+   "kind": "data"
+  },
+  {
+   "path": "data/zh/译文_tk1_p116.json",
+   "bytes": 6279,
+   "kind": "data"
+  }
+ ]
+}

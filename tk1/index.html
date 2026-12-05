@@ -396,6 +396,22 @@ body{font-family:var(--font);color:var(--ink);overflow:hidden;background:var(--b
 #shelfRoot .set-audio-btn .sa-bd{flex:1;min-width:0}
 #shelfRoot .set-audio-btn small{display:block;margin-top:3px;font-size:10px;font-weight:800;opacity:.78}
 
+
+#shelfRoot .set-offline{display:flex;align-items:center;gap:12px;margin-top:11px;padding:12px;border-radius:14px;
+  background:linear-gradient(150deg,var(--set-accent-soft),rgba(255,255,255,.85));
+  border:1px solid color-mix(in srgb,var(--set-accent) 16%,transparent)}
+#shelfRoot .set-offline .ol-bd{flex:1;min-width:0}
+#shelfRoot .set-offline .ol-bd b{display:block;font-size:13.5px;font-weight:900;color:#111827}
+#shelfRoot .set-offline .ol-bd span{display:block;margin-top:2px;font-size:10.5px;font-weight:700;color:#64748b}
+#shelfRoot .set-offline button{appearance:none;border:none;border-radius:11px;padding:10px 14px;min-height:38px;
+  background:linear-gradient(135deg,var(--set-accent),var(--set-accent-2));color:#fff;font:900 12px var(--font);
+  cursor:pointer;white-space:nowrap;box-shadow:0 8px 16px -12px var(--set-accent);transition:.18s}
+#shelfRoot .set-offline button:hover{transform:translateY(-1px)}
+#shelfRoot .set-offline button:disabled{opacity:.62;cursor:default;transform:none;background:#94a3b8;box-shadow:none}
+#shelfRoot .set-remove{appearance:none;border:none;background:none;color:#94a3b8;font:800 11px var(--font);
+  text-decoration:underline;cursor:pointer;padding:6px 0;margin-top:2px}
+#shelfRoot .set-remove:hover{color:#ef4444}
+
 #shelfRoot .set-foot{padding:11px 20px 17px;font-size:10px;font-weight:700;color:#94a3b8;text-align:center;border-top:1px solid rgba(60,60,67,.06)}
 @media (max-width:560px){
   #shelfRoot .settings-trigger span{display:none}
@@ -540,14 +556,16 @@ body{font-family:var(--font);color:var(--ink);overflow:hidden;background:var(--b
         <div class="set-progress-label"><span>学习进度</span><b id="stPct2">0%</b></div>
       </section>
       <section class="set-sec">
-        <div class="set-sec-h">课本音频下载</div>
-        <p class="set-sec-p" id="setAudioCopy">只下载 MP3 音频文件，不含播放器；保存到平板 / 手机 / 电脑后，用系统音乐或播放器直接播放。音频较大，下载可能需要几分钟，请保持页面打开。</p>
-        <label class="set-select-label">选择单元<select id="setUnit"></select></label>
-        <div class="set-dl-grid" id="audioGrid">
-          <button class="set-dl primary" id="dlVocab" type="button">词汇音频<small>MP3 · ZIP</small></button>
-          <button class="set-dl primary" id="dlPassages" type="button">篇章跟读<small>MP3 · ZIP</small></button>
+        <div class="set-sec-h">离线模式</div>
+        <p class="set-sec-p" id="setOfflineCopy">把整本书下载到本机缓存；之后断网也能打开网站、进入单元与篇章并播放音频。首次下载约 97MB，请保持页面打开。</p>
+        <div class="set-offline">
+          <div class="ol-bd"><b id="olStatus">未下载</b><span id="olSize">正在读取离线清单…</span></div>
+          <button id="olBtn" type="button">下载离线包</button>
         </div>
-        <div class="set-hint" id="dlMsg"></div>
+        <div class="set-progress"><i id="olBar"></i></div>
+        <div class="set-progress-label"><span id="olMsg">0 / 0 文件</span><b id="olPct">0%</b></div>
+        <div class="set-hint" id="olHint"></div>
+        <button class="set-remove" id="olRemove" type="button" style="display:none">移除离线包</button>
       </section>
     </div>
     <div class="set-foot">进度保存在本机浏览器 · 换设备不自动同步</div>
@@ -1239,111 +1257,118 @@ function settingsDownload(name, obj){
 function settingsFetchJSON(path){
   return fetch(path,{cache:'no-store'}).then(function(r){ return r.ok?r.json():null; }).catch(function(){ return null; });
 }
-function settingsVoiceMap(u){
-  if(settingsCourse()!=='Think F') return Promise.resolve({voice:{},raw:[]});
-  return fetch('00_主题词汇/词汇诊断_theme_u'+u+'.html',{cache:'no-store'}).then(function(r){
-    return r.ok?r.text():'';
-  }).then(function(t){
-    var voice={}, raw=[];
-    var mv=t.match(/window\.VOICE=(\{[\s\S]*?\});/);
-    if(mv){ try { voice=JSON.parse(mv[1]); } catch(e){} }
-    var mr=t.match(/const RAW = (\[[\s\S]*?\]);/);
-    if(mr){ try { raw=JSON.parse(mr[1]).map(function(r){return r[0];}); } catch(e){} }
-    return {voice:voice,raw:raw};
-  }).catch(function(){ return {voice:{},raw:[]}; });
+var OL_CACHE='think-content';
+var OL_KEY='think_offline_'+(settingsCourse()==='Think 1'?'tk1':'tf');
+var OL_MANIFEST=null, OL_RUNNING=false, OL_STOP=0;
+var OL_PROG={done:0,total:0,doneBytes:0,totalBytes:0};
+function olGet(){
+  try{ var s=JSON.parse(localStorage.getItem(OL_KEY)||'null'); return s&&typeof s==='object'?s:null; }catch(e){ return null; }
 }
-function settingsSafeName(s){
-  return String(s||'').replace(/[\\/:*?"<>|]/g,'').replace(/\s+/g,'_').slice(0,48) || 'audio';
+function olSet(s){
+  try{ if(s) localStorage.setItem(OL_KEY,JSON.stringify(s)); else localStorage.removeItem(OL_KEY); }catch(e){}
 }
-function settingsVocabPlan(u, pack){
-  var out=[], seenFile={}, seenWord={};
-  pack=pack||{};
-  function add(w){
-    w=String(w||'').trim(); if(!w||seenWord[w]) return;
-    var v=(pack.voice||{})[w]||(pack.voice||{})[w.toLowerCase()]; if(!v||!v.f||seenFile[v.f]) return;
-    seenWord[w]=1; seenFile[v.f]=1;
-    out.push({word:w,file:'assets/word_audio/'+v.f,zip:'vocab/'+settingsSafeName(w)+'.mp3'});
+function olFmt(b){
+  b=Number(b)||0;
+  if(b>=1024*1024) return (b/1024/1024).toFixed(1)+'MB';
+  if(b>=1024) return (b/1024).toFixed(0)+'KB';
+  return b+'B';
+}
+function olPaint(){
+  var btn=$('olBtn'), rm=$('olRemove'), st=olGet(), m=OL_MANIFEST;
+  var totalBytes=m?m.totalBytes:0, totalFiles=m?m.totalFiles:0;
+  if(m) $('olSize').textContent='约 '+olFmt(totalBytes)+' · '+totalFiles+' 文件';
+  var done=OL_RUNNING?OL_PROG.done:(st&&st.state==='done'?totalFiles:(st?st.done||0:0));
+  var bytes=OL_RUNNING?OL_PROG.doneBytes:(st&&st.state==='done'?totalBytes:(st?st.doneBytes||0:0));
+  var pct=totalBytes?Math.min(100,Math.round(bytes*100/totalBytes)):0;
+  if(OL_RUNNING){
+    $('olStatus').textContent='下载中 · 可继续使用其他页面';
+    btn.textContent='暂停下载'; btn.disabled=false; rm.style.display='none';
+  } else if(st && st.v===((m&&m.v)||'') && st.state==='done'){
+    $('olStatus').textContent='已下载 · 断网可用';
+    btn.textContent='已下载 ✓'; btn.disabled=true; rm.style.display='inline-block';
+  } else if(st && st.state==='pause'){
+    $('olStatus').textContent='已暂停'; btn.textContent='继续下载'; btn.disabled=false; rm.style.display='inline-block';
+  } else if(st && st.state==='fail'){
+    $('olStatus').textContent='部分文件未完成'; btn.textContent='继续下载'; btn.disabled=false; rm.style.display='inline-block';
+  } else {
+    $('olStatus').textContent='未下载'; btn.textContent='下载离线包'; btn.disabled=false; rm.style.display='none';
   }
-  (THEME[u]||[]).forEach(function(x){ add(x&&(x.w||x.word)); });
-  (pack.raw||[]).forEach(add);
-  return out;
+  $('olBar').style.width=pct+'%';
+  $('olPct').textContent=pct+'%';
+  $('olMsg').textContent=done+' / '+(totalFiles||0)+' 文件';
+  if(st && st.state==='done' && st.v===((m&&m.v)||'')) $('olHint').textContent='断网后从主屏幕或同一浏览器打开本页即可。';
+  else if(st && st.state==='pause') $('olHint').textContent='已暂停，可稍后继续；已下载的文件会保留。';
+  else if(st && st.state==='fail') $('olHint').textContent='有文件读取失败，可再次点击继续补齐。';
+  else $('olHint').textContent='首次下载文件较多，请保持页面打开，可随时暂停。';
 }
-function settingsPassagePlan(u){
-  return (PASSAGES[u]||[]).map(function(p){
-    var pg=pgOfKey(p.key), p3=setPad3(pg);
-    var file=settingsCourse()==='Think 1' ? 'assets/tk1_p'+p3+'.mp3' : 'assets/p'+p3+'.mp3';
-    return {p:p.p,title:p.title,kind:p.kind,file:file,zip:'passages/U'+u+'_p'+p3+'.mp3'};
-  });
-}
-function settingsSaveBlob(name, blob){
-  var a=document.createElement('a'), url=URL.createObjectURL(blob);
-  a.href=url; a.download=name; document.body.appendChild(a); a.click();
-  setTimeout(function(){ URL.revokeObjectURL(url); a.remove(); }, 1000);
-}
-var settingsCrcTable=null;
-function settingsCrc32(u8){
-  if(!settingsCrcTable){
-    settingsCrcTable=[];
-    for(var n=0;n<256;n++){ var c=n; for(var k=0;k<8;k++) c=(c&1)?(0xEDB88320^(c>>>1)):(c>>>1); settingsCrcTable[n]=c>>>0; }
-  }
-  var crc=0xFFFFFFFF;
-  for(var i=0;i<u8.length;i++) crc=(crc>>>8)^settingsCrcTable[(crc^u8[i])&0xFF];
-  return (crc^0xFFFFFFFF)>>>0;
-}
-function settingsZipStore(files){
-  var enc=new TextEncoder(), chunks=[], central=[], offset=0;
-  files.forEach(function(f){
-    var name=enc.encode(f.name), data=f.data, crc=settingsCrc32(data);
-    var local=new Uint8Array(30+name.length), dv=new DataView(local.buffer);
-    dv.setUint32(0,0x04034b50,true); dv.setUint16(4,20,true); dv.setUint16(6,0x0800,true);
-    dv.setUint16(8,0,true); dv.setUint16(10,0,true); dv.setUint16(12,0x21,true);
-    dv.setUint32(14,crc,true); dv.setUint32(18,data.length,true); dv.setUint32(22,data.length,true);
-    dv.setUint16(26,name.length,true); dv.setUint16(28,0,true); local.set(name,30);
-    chunks.push(local,data);
-    var cd=new Uint8Array(46+name.length), cv=new DataView(cd.buffer);
-    cv.setUint32(0,0x02014b50,true); cv.setUint16(4,20,true); cv.setUint16(6,20,true);
-    cv.setUint16(8,0x0800,true); cv.setUint16(10,0,true); cv.setUint16(12,0,true); cv.setUint16(14,0x21,true);
-    cv.setUint32(16,crc,true); cv.setUint32(20,data.length,true); cv.setUint32(24,data.length,true);
-    cv.setUint16(28,name.length,true); cv.setUint16(30,0,true); cv.setUint16(32,0,true);
-    cv.setUint16(34,0,true); cv.setUint16(36,0,true); cv.setUint32(38,0,true); cv.setUint32(42,offset,true);
-    cd.set(name,46); central.push(cd);
-    offset += local.length+data.length;
-  });
-  var cdSize=central.reduce(function(s,x){return s+x.length;},0);
-  var end=new Uint8Array(22), ev=new DataView(end.buffer);
-  ev.setUint32(0,0x06054b50,true); ev.setUint16(4,0,true); ev.setUint16(6,0,true);
-  ev.setUint16(8,files.length,true); ev.setUint16(10,files.length,true);
-  ev.setUint32(12,cdSize,true); ev.setUint32(16,offset,true); ev.setUint16(20,0,true);
-  return new Blob(chunks.concat(central,[end]),{type:'application/zip'});
-}
-function settingsDownloadAudio(kind){
-  var btn=kind==='vocab'?$('dlVocab'):$('dlPassages'), u=setUnit?setUnit.value:'1';
-  if(btn) btn.disabled=true;
-  settingsFlash('正在准备音频… 音频较大，请保持页面打开', false);
-  var plan=kind==='vocab'
-    ? settingsVoiceMap(u).then(function(pack){ return settingsVocabPlan(u,pack); })
-    : Promise.resolve(settingsPassagePlan(u));
-  plan.then(function(items){
-    if(!items.length) throw new Error(kind==='vocab'?'本课程暂无词汇音频':'本单元暂无篇章音频');
-    var done=0;
-    function grab(it){
-      return fetch(it.file,{cache:'force-cache'}).then(function(r){
-        if(!r.ok) throw new Error(it.file+' HTTP '+r.status);
-        return r.blob();
-      }).then(function(b){ return b.arrayBuffer(); }).then(function(ab){
-        done++; settingsFlash('正在读取音频 '+done+'/'+items.length+'…', false);
-        return {name:it.zip,data:new Uint8Array(ab)};
-      }).catch(function(){ done++; settingsFlash('正在读取音频 '+done+'/'+items.length+'…', false); return null; });
+async function olInit(){
+  try{
+    if(!OL_MANIFEST){
+      var r=await fetch('offline-manifest.json',{cache:'no-store'});
+      if(!r.ok) throw new Error('HTTP '+r.status);
+      OL_MANIFEST=await r.json();
     }
-    return Promise.all(items.map(grab)).then(function(files){
-      var ok=files.filter(Boolean);
-      if(!ok.length) throw new Error('音频文件读取失败');
-      var label=kind==='vocab'?'词汇音频':'篇章音频';
-      settingsSaveBlob(settingsCourse().replace(/\s+/g,'')+'_Unit_'+u+'_'+label+'.zip', settingsZipStore(ok));
-      settingsFlash('已导出 '+ok.length+' 个 MP3（'+label+'）', true);
-    });
-  }).catch(function(e){ settingsFlash('导出失败：'+e.message, false); })
-  .then(function(){ if(btn) btn.disabled=false; });
+  }catch(e){
+    $('olSize').textContent='离线清单读取失败';
+    $('olHint').textContent='请联网后重试：'+e.message;
+    return;
+  }
+  var st=olGet();
+  if(st && st.state==='run'){ st.state='pause'; olSet(st); }
+  olPaint();
+}
+async function olDownload(){
+  if(!OL_MANIFEST) await olInit();
+  if(!OL_MANIFEST) return;
+  if(OL_RUNNING){ OL_STOP=1; return; }
+  if(!window.caches){ $('olHint').textContent='当前浏览器不支持离线缓存。'; return; }
+  var files=OL_MANIFEST.files||[], btn=$('olBtn');
+  OL_STOP=0; OL_RUNNING=true;
+  OL_PROG={done:0,total:files.length,doneBytes:0,totalBytes:OL_MANIFEST.totalBytes||0};
+  olSet({v:OL_MANIFEST.v,done:0,total:files.length,doneBytes:0,totalBytes:OL_PROG.totalBytes,state:'run'});
+  olPaint();
+  if(navigator.storage && navigator.storage.persist){ try{ await navigator.storage.persist(); }catch(e){} }
+  var cache;
+  try{ cache=await caches.open(OL_CACHE); }
+  catch(e){ OL_RUNNING=false; olSet({v:OL_MANIFEST.v,state:'fail'}); olPaint(); $('olHint').textContent='无法打开离线缓存：'+e.message; return; }
+  var idx=0, done=0, bytes=0, fail=0;
+  async function worker(){
+    while(true){
+      if(OL_STOP) return;
+      var i=idx++; if(i>=files.length) return;
+      var f=files[i];
+      try{
+        var hit=await cache.match(f.path,{ignoreSearch:true});
+        if(!hit){
+          var resp=await fetch(f.path,{cache:'no-store',headers:{'x-offline-pack':'1'}});
+          if(resp && resp.ok) await cache.put(f.path,resp);
+          else fail++;
+        }
+      }catch(e){ fail++; }
+      done++; bytes+=f.bytes||0;
+      OL_PROG.done=done; OL_PROG.doneBytes=bytes;
+      if(done%4===0 || done===files.length){
+        olSet({v:OL_MANIFEST.v,done:done,total:files.length,doneBytes:bytes,totalBytes:OL_PROG.totalBytes,state:'run'});
+        olPaint();
+      }
+    }
+  }
+  await Promise.all([worker(),worker(),worker(),worker()]);
+  OL_RUNNING=false;
+  if(OL_STOP){
+    var st=olGet()||{};
+    st.state='pause'; st.v=OL_MANIFEST.v; olSet(st); olPaint(); return;
+  }
+  olSet({v:OL_MANIFEST.v,done:files.length,total:files.length,doneBytes:OL_PROG.totalBytes,totalBytes:OL_PROG.totalBytes,state:fail?'fail':'done'});
+  olPaint();
+  if(!fail) toast('离线包下载完成 · 断网也能打开');
+  else $('olHint').textContent='完成，但有 '+fail+' 个文件失败；可再次点击继续补齐。';
+}
+async function olRemove(){
+  if(!OL_MANIFEST || !confirm('移除离线包？只会释放本机缓存，学习进度保留。')) return;
+  try{ await caches.delete(OL_CACHE); }catch(e){}
+  olSet(null); olPaint();
+  toast('离线包已移除');
 }
 if(setBtn) setBtn.addEventListener('click', settingsOpen);
 if(setClose) setClose.addEventListener('click', settingsClose);
@@ -1351,14 +1376,12 @@ if(setScrim) setScrim.addEventListener('click', settingsClose);
 document.addEventListener('keydown', function(e){ if(e.key==='Escape') settingsClose(); });
 if($('setNameSave')) $('setNameSave').addEventListener('click', settingsSaveName);
 if(setName) setName.addEventListener('keydown', function(e){ if(e.key==='Enter') settingsSaveName(); });
-if($('dlVocab')) $('dlVocab').addEventListener('click', function(){ settingsDownloadAudio('vocab'); });
-if($('dlPassages')) $('dlPassages').addEventListener('click', function(){ settingsDownloadAudio('passages'); });
-if(settingsCourse()==='Think 1'){
-  if($('dlVocab')) $('dlVocab').style.display='none';
-  if($('audioGrid')) $('audioGrid').style.gridTemplateColumns='1fr';
-  if($('setAudioCopy')) $('setAudioCopy').textContent='本课程词汇音频尚未制作，当前只提供篇章跟读 MP3；保存到平板 / 手机 / 电脑后，用系统播放器直接播放。音频较大，下载可能需要几分钟，请保持页面打开。';
-}
+if($('olBtn')) $('olBtn').addEventListener('click', olDownload);
+if($('olRemove')) $('olRemove').addEventListener('click', olRemove);
+if(settingsCourse()==='Think 1' && $('setOfflineCopy')) $('setOfflineCopy').textContent='把 Think 1 整本书下载到本机缓存；之后断网也能打开网站、进入单元与篇章并播放音频。首次下载约 78MB，请保持页面打开。';
+if(settingsCourse()==='Think F' && $('setOfflineCopy')) $('setOfflineCopy').textContent='把 Think F 整本书下载到本机缓存；之后断网也能打开网站、进入单元与篇章并播放音频。首次下载约 98MB，请保持页面打开。';
 settingsUnits();
+olInit();
 
 /* ═══════════ 返回 / 入口 ═══════════ */
 $('unitBack').addEventListener('click', function(){ showView('home'); });

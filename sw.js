@@ -8,10 +8,11 @@
  *
  * 版本：改动缓存清单或策略时**必须**改 V（activate 会清掉旧版本缓存）。
  */
-const V = '2026-10-26.1';
+const V = '2026-12-05.1';
 const SHELL = 'think-shell-' + V;      // 应用外壳（预缓存）
 const RUNTIME = 'think-pages-' + V;    // 页面/静态资源运行时缓存
 const MEDIA = 'think-media-' + V;      // 音频
+const CONTENT = 'think-content';       // 整本书离线包（跨版本保留）
 
 /* 预缓存：首访即离线可用的最小集合（不含音频，避免首次就下几十 MB） */
 const PRECACHE = [
@@ -22,6 +23,7 @@ const PRECACHE = [
   './ui.js',
   './manifest.webmanifest',
   './assets/timeline.json',
+  './offline-manifest.json',
   './assets/icon-192.png',
   './assets/icon-512.png'
 ];
@@ -37,7 +39,7 @@ self.addEventListener('install', (e) => {
 
 self.addEventListener('activate', (e) => {
   e.waitUntil((async () => {
-    const keep = new Set([SHELL, RUNTIME, MEDIA]);
+    const keep = new Set([SHELL, RUNTIME, MEDIA, CONTENT]);
     const names = await caches.keys();
     await Promise.all(names.filter((n) => !keep.has(n)).map((n) => caches.delete(n)));
     await self.clients.claim();
@@ -142,6 +144,7 @@ async function staleWhileRevalidate(req) {
 self.addEventListener('fetch', (e) => {
   const req = e.request;
   if (req.method !== 'GET') return;
+  if (req.headers.get('x-offline-pack')) return;   // 离线包预取：直连网络，由页面写入 CONTENT
   let url;
   try { url = new URL(req.url); } catch (_) { return; }
   if (url.origin !== self.location.origin) return;   // 跨域（Supabase 等）一律不接管

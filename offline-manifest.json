@@ -1,0 +1,7240 @@
+{
+ "v": "2026-12-05.1",
+ "course": "Think F",
+ "updatedAt": "2026-12-05",
+ "note": "整本书离线包：页面/音频/字幕/词汇数据；由设置区下载进 think-content 缓存，断网可用。",
+ "totalFiles": 1446,
+ "totalBytes": 102253614,
+ "files": [
+  {
+   "path": "index.html",
+   "bytes": 167952,
+   "kind": "shell"
+  },
+  {
+   "path": "ui.css",
+   "bytes": 4344,
+   "kind": "shell"
+  },
+  {
+   "path": "ui.js",
+   "bytes": 5243,
+   "kind": "shell"
+  },
+  {
+   "path": "manifest.webmanifest",
+   "bytes": 959,
+   "kind": "shell"
+  },
+  {
+   "path": "sw.js",
+   "bytes": 6554,
+   "kind": "shell"
+  },
+  {
+   "path": "login.html",
+   "bytes": 8038,
+   "kind": "shell"
+  },
+  {
+   "path": "_book_extra.json",
+   "bytes": 57635,
+   "kind": "meta"
+  },
+  {
+   "path": "_quiz_bank.json",
+   "bytes": 13653,
+   "kind": "meta"
+  },
+  {
+   "path": "assets/timeline.json",
+   "bytes": 164838,
+   "kind": "meta"
+  },
+  {
+   "path": "assets/icon-192.png",
+   "bytes": 4667,
+   "kind": "icon"
+  },
+  {
+   "path": "assets/icon-512.png",
+   "bytes": 15706,
+   "kind": "icon"
+  },
+  {
+   "path": "assets/apple-touch-icon.png",
+   "bytes": 3414,
+   "kind": "icon"
+  },
+  {
+   "path": "篇章页/读写_012_website.html",
+   "bytes": 109851,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_015_quiz.html",
+   "bytes": 109986,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_016_tshirt.html",
+   "bytes": 108112,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_018_daniela.html",
+   "bytes": 107542,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_020_messages.html",
+   "bytes": 108704,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_023_dialogues.html",
+   "bytes": 108046,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_024_birthday.html",
+   "bytes": 110328,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_027_masks.html",
+   "bytes": 109943,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_030_families.html",
+   "bytes": 109032,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_033_family.html",
+   "bytes": 109493,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_034_photo.html",
+   "bytes": 109079,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_036_photos.html",
+   "bytes": 107602,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_038_brochure.html",
+   "bytes": 109753,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_041_directions.html",
+   "bytes": 109228,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_042_shop.html",
+   "bytes": 110170,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_045_parks.html",
+   "bytes": 109950,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_048_robotics_club.html",
+   "bytes": 179238,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_051_favourite_technology.html",
+   "bytes": 178995,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_052_tech_break.html",
+   "bytes": 178678,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_054_school_concert.html",
+   "bytes": 179602,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_056_real_friend.html",
+   "bytes": 180295,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_059_present_annie.html",
+   "bytes": 180499,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_060_new_teacher.html",
+   "bytes": 180376,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_063_welcoming_people.html",
+   "bytes": 180073,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_067_sportwonders.html",
+   "bytes": 180802,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_069_listening.html",
+   "bytes": 179908,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_070_last4min.html",
+   "bytes": 180739,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_072_rainyday.html",
+   "bytes": 179804,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_075_musicintheforest.html",
+   "bytes": 180220,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_077_musicians.html",
+   "bytes": 180822,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_078_ateenagedj.html",
+   "bytes": 180051,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_080_dances.html",
+   "bytes": 180402,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_085_kitchenkids.html",
+   "bytes": 180772,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_087_cooking.html",
+   "bytes": 180048,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_088_inarestaurant.html",
+   "bytes": 179549,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_090_offeringhelp.html",
+   "bytes": 180305,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_092_firstwomaninspace.html",
+   "bytes": 180627,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_095_prizegiving.html",
+   "bytes": 180496,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_096_sportsachievers.html",
+   "bytes": 180701,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_099_statues.html",
+   "bytes": 181201,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_102_dolphins.html",
+   "bytes": 180704,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_105_joshsholiday.html",
+   "bytes": 180762,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_106_extinctanimals.html",
+   "bytes": 180527,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_108_sequencing.html",
+   "bytes": 179794,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_111_greatrace.html",
+   "bytes": 181020,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_113_trainstation.html",
+   "bytes": 180497,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_114_favjourney.html",
+   "bytes": 181337,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_117_transport.html",
+   "bytes": 181137,
+   "kind": "page"
+  },
+  {
+   "path": "篇章页/读写_202_p202.html",
+   "bytes": 180604,
+   "kind": "page"
+  },
+  {
+   "path": "assets/p012.mp3",
+   "bytes": 2260513,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/p015.mp3",
+   "bytes": 2091628,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/p016.mp3",
+   "bytes": 1136698,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/p018.mp3",
+   "bytes": 1113763,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/p020.mp3",
+   "bytes": 1693810,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/p023.mp3",
+   "bytes": 1597483,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/p024.mp3",
+   "bytes": 2349751,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/p027.mp3",
+   "bytes": 2145004,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/p030.mp3",
+   "bytes": 1760947,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/p033.mp3",
+   "bytes": 1822246,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/p034.mp3",
+   "bytes": 1721749,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/p036.mp3",
+   "bytes": 1030363,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/p038.mp3",
+   "bytes": 2065357,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/p041.mp3",
+   "bytes": 1832254,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/p042.mp3",
+   "bytes": 2351419,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/p045.mp3",
+   "bytes": 2504041,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/p048.mp3",
+   "bytes": 1118126,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/p051.mp3",
+   "bytes": 1058798,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/p052.mp3",
+   "bytes": 739694,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/p054.mp3",
+   "bytes": 693038,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/p056.mp3",
+   "bytes": 1194158,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/p059.mp3",
+   "bytes": 1042094,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/p060.mp3",
+   "bytes": 932078,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/p063.mp3",
+   "bytes": 1153838,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/p067.mp3",
+   "bytes": 1196462,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/p069.mp3",
+   "bytes": 823502,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/p070.mp3",
+   "bytes": 1219502,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/p072.mp3",
+   "bytes": 764174,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/p075.mp3",
+   "bytes": 1220366,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/p077.mp3",
+   "bytes": 1116110,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/p078.mp3",
+   "bytes": 817166,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/p080.mp3",
+   "bytes": 1185518,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/p085.mp3",
+   "bytes": 1106606,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/p087.mp3",
+   "bytes": 773102,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/p088.mp3",
+   "bytes": 722126,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/p090.mp3",
+   "bytes": 958574,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/p092.mp3",
+   "bytes": 1121006,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/p095.mp3",
+   "bytes": 1037198,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/p096.mp3",
+   "bytes": 1220366,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/p099.mp3",
+   "bytes": 1442990,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/p102.mp3",
+   "bytes": 1093070,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/p105.mp3",
+   "bytes": 1105742,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/p106.mp3",
+   "bytes": 1119566,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/p108.mp3",
+   "bytes": 754382,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/p111.mp3",
+   "bytes": 1173134,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/p113.mp3",
+   "bytes": 958574,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/p114.mp3",
+   "bytes": 1395470,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/p117.mp3",
+   "bytes": 1405838,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/p202.mp3",
+   "bytes": 778258,
+   "kind": "audio"
+  },
+  {
+   "path": "assets/subtitles/p048.lrc",
+   "bytes": 1382,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p048.srt",
+   "bytes": 1967,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p051.lrc",
+   "bytes": 1300,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p051.srt",
+   "bytes": 1831,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p052.lrc",
+   "bytes": 325,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p052.srt",
+   "bytes": 453,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p054.lrc",
+   "bytes": 825,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p054.srt",
+   "bytes": 1221,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p056.lrc",
+   "bytes": 1638,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p056.srt",
+   "bytes": 2466,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p059.lrc",
+   "bytes": 1353,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p059.srt",
+   "bytes": 1857,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p060.lrc",
+   "bytes": 1278,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p060.srt",
+   "bytes": 1836,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p063.lrc",
+   "bytes": 1554,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p063.srt",
+   "bytes": 2085,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p067.lrc",
+   "bytes": 1528,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p067.srt",
+   "bytes": 2032,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p069.lrc",
+   "bytes": 1072,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p069.srt",
+   "bytes": 1630,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p070.lrc",
+   "bytes": 1531,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p070.srt",
+   "bytes": 2143,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p072.lrc",
+   "bytes": 961,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p072.srt",
+   "bytes": 1357,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p075.lrc",
+   "bytes": 1339,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p075.srt",
+   "bytes": 2194,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p077.lrc",
+   "bytes": 1595,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p077.srt",
+   "bytes": 2315,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p078.lrc",
+   "bytes": 1210,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p078.srt",
+   "bytes": 1876,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p080.lrc",
+   "bytes": 1445,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p080.srt",
+   "bytes": 2030,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p085.lrc",
+   "bytes": 1637,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p085.srt",
+   "bytes": 2438,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p087.lrc",
+   "bytes": 1198,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p087.srt",
+   "bytes": 1945,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p088.lrc",
+   "bytes": 991,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p088.srt",
+   "bytes": 1711,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p090.lrc",
+   "bytes": 1244,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p090.srt",
+   "bytes": 1802,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p092.lrc",
+   "bytes": 1408,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p092.srt",
+   "bytes": 1885,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p095.lrc",
+   "bytes": 1378,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p095.srt",
+   "bytes": 1909,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p096.lrc",
+   "bytes": 1551,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p096.srt",
+   "bytes": 2190,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p099.lrc",
+   "bytes": 1790,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p099.srt",
+   "bytes": 2483,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p102.lrc",
+   "bytes": 1570,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p102.srt",
+   "bytes": 2101,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p105.lrc",
+   "bytes": 1620,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p105.srt",
+   "bytes": 2448,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p106.lrc",
+   "bytes": 1524,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p106.srt",
+   "bytes": 2244,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p108.lrc",
+   "bytes": 977,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p108.srt",
+   "bytes": 1400,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p111.lrc",
+   "bytes": 1772,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p111.srt",
+   "bytes": 2411,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p113.lrc",
+   "bytes": 1637,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p113.srt",
+   "bytes": 2762,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p114.lrc",
+   "bytes": 1980,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p114.srt",
+   "bytes": 2862,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p117.lrc",
+   "bytes": 1895,
+   "kind": "subtitle"
+  },
+  {
+   "path": "assets/subtitles/p117.srt",
+   "bytes": 2696,
+   "kind": "subtitle"
+  },
+  {
+   "path": "00_主题词汇/词汇诊断_theme_u1.html",
+   "bytes": 200030,
+   "kind": "theme"
+  },
+  {
+   "path": "00_主题词汇/词汇诊断_theme_u10.html",
+   "bytes": 200254,
+   "kind": "theme"
+  },
+  {
+   "path": "00_主题词汇/词汇诊断_theme_u11.html",
+   "bytes": 202327,
+   "kind": "theme"
+  },
+  {
+   "path": "00_主题词汇/词汇诊断_theme_u12.html",
+   "bytes": 199201,
+   "kind": "theme"
+  },
+  {
+   "path": "00_主题词汇/词汇诊断_theme_u2.html",
+   "bytes": 200118,
+   "kind": "theme"
+  },
+  {
+   "path": "00_主题词汇/词汇诊断_theme_u3.html",
+   "bytes": 200914,
+   "kind": "theme"
+  },
+  {
+   "path": "00_主题词汇/词汇诊断_theme_u4.html",
+   "bytes": 201080,
+   "kind": "theme"
+  },
+  {
+   "path": "00_主题词汇/词汇诊断_theme_u5.html",
+   "bytes": 200136,
+   "kind": "theme"
+  },
+  {
+   "path": "00_主题词汇/词汇诊断_theme_u6.html",
+   "bytes": 200957,
+   "kind": "theme"
+  },
+  {
+   "path": "00_主题词汇/词汇诊断_theme_u7.html",
+   "bytes": 201056,
+   "kind": "theme"
+  },
+  {
+   "path": "00_主题词汇/词汇诊断_theme_u8.html",
+   "bytes": 199884,
+   "kind": "theme"
+  },
+  {
+   "path": "00_主题词汇/词汇诊断_theme_u9.html",
+   "bytes": 201520,
+   "kind": "theme"
+  },
+  {
+   "path": "词汇诊断/_模板_词汇诊断页.html",
+   "bytes": 150235,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u10_p092_firstwomaninspace.html",
+   "bytes": 160779,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u10_p095_prizegiving.html",
+   "bytes": 159488,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u10_p096_sportsachievers.html",
+   "bytes": 165502,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u10_p099_statues.html",
+   "bytes": 165152,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u11_p102_dolphins.html",
+   "bytes": 165239,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u11_p105_joshsholiday.html",
+   "bytes": 159863,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u11_p106_extinctanimals.html",
+   "bytes": 161306,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u11_p108_sequencing.html",
+   "bytes": 157722,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u12_p111_greatrace.html",
+   "bytes": 166726,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u12_p113_trainstation.html",
+   "bytes": 157474,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u12_p114_favjourney.html",
+   "bytes": 161938,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u12_p117_transport.html",
+   "bytes": 163503,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u1_p12_website.html",
+   "bytes": 152893,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u1_p15_quiz.html",
+   "bytes": 154492,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u1_p16_tshirt.html",
+   "bytes": 152688,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u1_p18_daniela.html",
+   "bytes": 152573,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u2_p027_masks.html",
+   "bytes": 156919,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u2_p20_messages.html",
+   "bytes": 156376,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u2_p23_dialogues.html",
+   "bytes": 153867,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u2_p24_birthday.html",
+   "bytes": 155891,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u3_p30_families.html",
+   "bytes": 154350,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u3_p33_family.html",
+   "bytes": 154165,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u3_p34_photo.html",
+   "bytes": 155601,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u3_p36_photos.html",
+   "bytes": 154557,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u4_p38_brochure.html",
+   "bytes": 159112,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u4_p41_directions.html",
+   "bytes": 155160,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u4_p42_shop.html",
+   "bytes": 155947,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u4_p45_parks.html",
+   "bytes": 159106,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u5_p048_robotics_club.html",
+   "bytes": 155644,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u5_p051_favourite_technology.html",
+   "bytes": 155594,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u5_p052_tech_break.html",
+   "bytes": 152332,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u5_p054_school_concert.html",
+   "bytes": 153299,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u6_p056_real_friend.html",
+   "bytes": 155428,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u6_p059_present_annie.html",
+   "bytes": 154199,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u6_p060_new_teacher.html",
+   "bytes": 155762,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u6_p063_welcoming_people.html",
+   "bytes": 154897,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u7_p67_sportwonders.html",
+   "bytes": 164590,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u7_p69_listening.html",
+   "bytes": 157138,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u7_p70_last4min.html",
+   "bytes": 161378,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u7_p72_rainyday.html",
+   "bytes": 157936,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u8_p075_musicintheforest.html",
+   "bytes": 159417,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u8_p077_musicians.html",
+   "bytes": 161531,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u8_p078_ateenagedj.html",
+   "bytes": 159836,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u8_p080_dances.html",
+   "bytes": 161324,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u9_p085_kitchenkids.html",
+   "bytes": 161029,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u9_p087_cooking.html",
+   "bytes": 156641,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u9_p088_inarestaurant.html",
+   "bytes": 155982,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/词汇诊断_u9_p090_offeringhelp.html",
+   "bytes": 160024,
+   "kind": "vocab"
+  },
+  {
+   "path": "词汇诊断/跟读听写_u8_p077_musicians.html",
+   "bytes": 2994506,
+   "kind": "vocab"
+  },
+  {
+   "path": "assets/word_audio/a.mp3",
+   "bytes": 7725,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/abighotel.mp3",
+   "bytes": 27207,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/about.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/above.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/accident.mp3",
+   "bytes": 11565,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/acheapcar.mp3",
+   "bytes": 27207,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/achievement.mp3",
+   "bytes": 12717,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/across.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/actor.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/actress.mp3",
+   "bytes": 10989,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/adirtytshirt.mp3",
+   "bytes": 35294,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/adult.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/afasttrain.mp3",
+   "bytes": 24903,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/afraid.mp3",
+   "bytes": 11181,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/after.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/afternoon.mp3",
+   "bytes": 44684,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/again.mp3",
+   "bytes": 7725,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/against.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/age.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/ago.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/air.mp3",
+   "bytes": 106830,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/airplane.mp3",
+   "bytes": 12141,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/airport.mp3",
+   "bytes": 10989,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/alex.mp3",
+   "bytes": 7725,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/alice.mp3",
+   "bytes": 12000,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/alive.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/all.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/almost.mp3",
+   "bytes": 11757,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/alone.mp3",
+   "bytes": 36179,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/along.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/alright.mp3",
+   "bytes": 11757,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/also.mp3",
+   "bytes": 11373,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/altogether.mp3",
+   "bytes": 12525,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/always.mp3",
+   "bytes": 10989,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/amazing.mp3",
+   "bytes": 30473,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/ambassador.mp3",
+   "bytes": 12525,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/an.mp3",
+   "bytes": 9453,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/and.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/anewfootball.mp3",
+   "bytes": 28935,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/anexpensivecar.mp3",
+   "bytes": 66854,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/angry.mp3",
+   "bytes": 11565,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/animal.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/anna.mp3",
+   "bytes": 7053,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/anoldfootball.mp3",
+   "bytes": 30279,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/another.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/answer.mp3",
+   "bytes": 11373,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/any.mp3",
+   "bytes": 8685,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/anything.mp3",
+   "bytes": 23801,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/anyway.mp3",
+   "bytes": 10989,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/anywhere.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/app.mp3",
+   "bytes": 9453,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/apple.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/april.mp3",
+   "bytes": 11181,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/arctic.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/aren.mp3",
+   "bytes": 31592,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/arm.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/armchair.mp3",
+   "bytes": 12333,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/around.mp3",
+   "bytes": 11181,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/arrive.mp3",
+   "bytes": 8377,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/arrived.mp3",
+   "bytes": 7821,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/as.mp3",
+   "bytes": 9069,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/ask.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/aslowtrain.mp3",
+   "bytes": 25863,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/asmallhotel.mp3",
+   "bytes": 28743,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/assistant.mp3",
+   "bytes": 10989,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/astronaut.mp3",
+   "bytes": 136014,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/at.mp3",
+   "bytes": 9069,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/ate.mp3",
+   "bytes": 6957,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/athlete.mp3",
+   "bytes": 11565,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/athome.mp3",
+   "bytes": 30473,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/atschool.mp3",
+   "bytes": 34226,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/atthecinema.mp3",
+   "bytes": 35040,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/atthecomputershop.mp3",
+   "bytes": 39348,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/atthestadium.mp3",
+   "bytes": 23520,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/atthestation.mp3",
+   "bytes": 36728,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/august.mp3",
+   "bytes": 7917,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/aunt.mp3",
+   "bytes": 9069,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/author.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/autumn.mp3",
+   "bytes": 15151,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/away.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/awesome.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/awful.mp3",
+   "bytes": 11373,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/back.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/bad.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/bag.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/ball.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/balloon.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/banana.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/band.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/bank.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/bar.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/baseball.mp3",
+   "bytes": 11757,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/basket.mp3",
+   "bytes": 11373,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/basketball.mp3",
+   "bytes": 13293,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/bath.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/bathroom.mp3",
+   "bytes": 13101,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/be.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/beach.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/bear.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/beard.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/beautiful.mp3",
+   "bytes": 11565,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/because.mp3",
+   "bytes": 19853,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/become.mp3",
+   "bytes": 11181,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/bed.mp3",
+   "bytes": 8877,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/bedroom.mp3",
+   "bytes": 29222,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/beef.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/before.mp3",
+   "bytes": 11373,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/behind.mp3",
+   "bytes": 3239,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/believe.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/believed.mp3",
+   "bytes": 7725,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/below.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/ben.mp3",
+   "bytes": 9206,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/between.mp3",
+   "bytes": 11757,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/big.mp3",
+   "bytes": 8685,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/bike.mp3",
+   "bytes": 9069,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/bill.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/bird.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/birthday.mp3",
+   "bytes": 12141,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/bit.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/black.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/block.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/blonde.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/blue.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/board.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/boat.mp3",
+   "bytes": 9453,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/body.mp3",
+   "bytes": 11373,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/book.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/bored.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/boring.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/born.mp3",
+   "bytes": 31724,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/both.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/bow.mp3",
+   "bytes": 14106,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/bowl.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/boy.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/brazil.mp3",
+   "bytes": 7725,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/bread.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/break.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/bridge.mp3",
+   "bytes": 102094,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/brilliant.mp3",
+   "bytes": 10989,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/bring.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/brother.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/brown.mp3",
+   "bytes": 5613,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/build.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/building.mp3",
+   "bytes": 10989,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/buildrobots.mp3",
+   "bytes": 42170,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/burger.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/bus.mp3",
+   "bytes": 9069,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/busy.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/but.mp3",
+   "bytes": 9069,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/butter.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/buy.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/by.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/bye.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/cable.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/cablecar.mp3",
+   "bytes": 31724,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/cake.mp3",
+   "bytes": 9069,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/call.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/called.mp3",
+   "bytes": 7053,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/camp.mp3",
+   "bytes": 17763,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/can.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/canteen.mp3",
+   "bytes": 8493,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/cap.mp3",
+   "bytes": 9453,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/capital.mp3",
+   "bytes": 11181,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/car.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/card.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/care.mp3",
+   "bytes": 9453,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/careful.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/carnival.mp3",
+   "bytes": 10989,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/carrier.mp3",
+   "bytes": 122702,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/carrot.mp3",
+   "bytes": 109390,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/carrotcake.mp3",
+   "bytes": 17760,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/carry.mp3",
+   "bytes": 118982,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/castle.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/cat.mp3",
+   "bytes": 10080,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/catch.mp3",
+   "bytes": 109390,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/caught.mp3",
+   "bytes": 6765,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/celebrate.mp3",
+   "bytes": 11181,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/celebration.mp3",
+   "bytes": 13677,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/central.mp3",
+   "bytes": 11757,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/centre.mp3",
+   "bytes": 10989,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/century.mp3",
+   "bytes": 12141,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/cereal.mp3",
+   "bytes": 11757,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/ceremony.mp3",
+   "bytes": 136014,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/certainly.mp3",
+   "bytes": 46844,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/chair.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/challenge.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/championship.mp3",
+   "bytes": 13485,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/chance.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/change.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/changed.mp3",
+   "bytes": 7725,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/channel.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/charity.mp3",
+   "bytes": 11565,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/chattofriendsonline.mp3",
+   "bytes": 33600,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/cheap.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/check.mp3",
+   "bytes": 8877,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/cheek.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/cheer.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/cheese.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/chef.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/chemist.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/chicken.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/children.mp3",
+   "bytes": 7725,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/chips.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/chocolate.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/choose.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/chose.mp3",
+   "bytes": 7725,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/cinema.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/circle.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/city.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/class.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/classmate.mp3",
+   "bytes": 12141,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/clean.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/cleantrousers.mp3",
+   "bytes": 22554,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/clever.mp3",
+   "bytes": 2508,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/climb.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/clothes.mp3",
+   "bytes": 43244,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/club.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/coach.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/coast.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/coat.mp3",
+   "bytes": 9069,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/coconut.mp3",
+   "bytes": 116046,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/coffee.mp3",
+   "bytes": 116046,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/coin.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/cold.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/colour.mp3",
+   "bytes": 9069,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/colourful.mp3",
+   "bytes": 12141,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/come.mp3",
+   "bytes": 9069,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/comfortable.mp3",
+   "bytes": 26303,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/coming.mp3",
+   "bytes": 7053,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/competition.mp3",
+   "bytes": 13293,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/completely.mp3",
+   "bytes": 12525,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/computer.mp3",
+   "bytes": 11181,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/concert.mp3",
+   "bytes": 11373,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/connection.mp3",
+   "bytes": 12909,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/cook.mp3",
+   "bytes": 9453,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/cooker.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/cool.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/correct.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/cost.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/costume.mp3",
+   "bytes": 8109,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/could.mp3",
+   "bytes": 8685,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/country.mp3",
+   "bytes": 10989,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/course.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/court.mp3",
+   "bytes": 9453,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/cousin.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/cover.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/cow.mp3",
+   "bytes": 34560,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/crazy.mp3",
+   "bytes": 11373,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/cream.mp3",
+   "bytes": 21716,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/crocodile.mp3",
+   "bytes": 11757,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/crowd.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/cucumber.mp3",
+   "bytes": 11949,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/curly.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/cushion.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/cycle.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/cycling.mp3",
+   "bytes": 30890,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/d.mp3",
+   "bytes": 6765,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/dad.mp3",
+   "bytes": 9453,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/dance.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/dancer.mp3",
+   "bytes": 11565,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/dancing.mp3",
+   "bytes": 15840,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/danger.mp3",
+   "bytes": 11181,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/dangerous.mp3",
+   "bytes": 11757,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/dark.mp3",
+   "bytes": 9261,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/daughter.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/day.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/dead.mp3",
+   "bytes": 8685,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/deal.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/dear.mp3",
+   "bytes": 9453,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/death.mp3",
+   "bytes": 8877,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/december.mp3",
+   "bytes": 12141,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/decided.mp3",
+   "bytes": 7533,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/deer.mp3",
+   "bytes": 9453,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/degree.mp3",
+   "bytes": 11181,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/design.mp3",
+   "bytes": 29222,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/desk.mp3",
+   "bytes": 9453,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/dessert.mp3",
+   "bytes": 7149,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/develop.mp3",
+   "bytes": 30473,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/dialogues.mp3",
+   "bytes": 34643,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/died.mp3",
+   "bytes": 7341,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/different.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/difficult.mp3",
+   "bytes": 11757,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/dig.mp3",
+   "bytes": 8877,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/dinner.mp3",
+   "bytes": 8877,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/directions.mp3",
+   "bytes": 11949,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/dirty.mp3",
+   "bytes": 16196,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/disabled.mp3",
+   "bytes": 30473,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/disease.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/dish.mp3",
+   "bytes": 9261,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/dive.mp3",
+   "bytes": 9453,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/do.mp3",
+   "bytes": 8685,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/dog.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/dohomework.mp3",
+   "bytes": 38681,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/dolphin.mp3",
+   "bytes": 30890,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/dosomething.mp3",
+   "bytes": 17760,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/dotaekwondo.mp3",
+   "bytes": 24480,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/down.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/dream.mp3",
+   "bytes": 11757,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/dress.mp3",
+   "bytes": 9453,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/drink.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/drive.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/driver.mp3",
+   "bytes": 11373,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/drum.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/each.mp3",
+   "bytes": 8877,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/ear.mp3",
+   "bytes": 9069,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/earring.mp3",
+   "bytes": 10989,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/easier.mp3",
+   "bytes": 7725,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/east.mp3",
+   "bytes": 9069,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/easy.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/eat.mp3",
+   "bytes": 8685,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/ecuador.mp3",
+   "bytes": 7821,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/egg.mp3",
+   "bytes": 8685,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/eighth.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/either.mp3",
+   "bytes": 10989,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/electric.mp3",
+   "bytes": 11949,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/elephant.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/elevated.mp3",
+   "bytes": 11757,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/eleventh.mp3",
+   "bytes": 11565,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/else.mp3",
+   "bytes": 9453,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/emma.mp3",
+   "bytes": 7053,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/empty.mp3",
+   "bytes": 15673,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/end.mp3",
+   "bytes": 9069,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/engine.mp3",
+   "bytes": 11181,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/english.mp3",
+   "bytes": 11757,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/enjoy.mp3",
+   "bytes": 11181,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/environment.mp3",
+   "bytes": 12909,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/ereader.mp3",
+   "bytes": 30720,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/escalator.mp3",
+   "bytes": 12717,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/especially.mp3",
+   "bytes": 11949,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/even.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/ever.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/every.mp3",
+   "bytes": 15151,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/everybody.mp3",
+   "bytes": 31724,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/everyone.mp3",
+   "bytes": 11565,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/everything.mp3",
+   "bytes": 11949,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/exactly.mp3",
+   "bytes": 35477,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/example.mp3",
+   "bytes": 11949,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/excellent.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/excited.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/exciting.mp3",
+   "bytes": 27971,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/excuse.mp3",
+   "bytes": 12333,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/expensive.mp3",
+   "bytes": 47564,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/expert.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/extinct.mp3",
+   "bytes": 11757,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/extra.mp3",
+   "bytes": 11565,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/eye.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/face.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/factory.mp3",
+   "bytes": 12333,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/fail.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/fall.mp3",
+   "bytes": 42149,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/family.mp3",
+   "bytes": 11565,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/famous.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/fan.mp3",
+   "bytes": 31307,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/fantastic.mp3",
+   "bytes": 14061,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/far.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/farm.mp3",
+   "bytes": 11373,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/farmer.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/fast.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/father.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/favourite.mp3",
+   "bytes": 11373,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/february.mp3",
+   "bytes": 12909,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/feed.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/feel.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/feet.mp3",
+   "bytes": 6573,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/fell.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/ferry.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/festival.mp3",
+   "bytes": 12333,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/few.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/fiddle.mp3",
+   "bytes": 14210,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/field.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/fifth.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/figure.mp3",
+   "bytes": 10989,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/film.mp3",
+   "bytes": 11373,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/find.mp3",
+   "bytes": 10989,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/fine.mp3",
+   "bytes": 40064,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/finish.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/first.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/fish.mp3",
+   "bytes": 9453,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/flag.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/flight.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/floor.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/fly.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/folk.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/food.mp3",
+   "bytes": 8877,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/foot.mp3",
+   "bytes": 9453,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/football.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/footballer.mp3",
+   "bytes": 32975,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/for.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/forest.mp3",
+   "bytes": 10989,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/form.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/forward.mp3",
+   "bytes": 12141,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/fountain.mp3",
+   "bytes": 11565,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/fourth.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/free.mp3",
+   "bytes": 9453,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/fridge.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/friend.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/friendly.mp3",
+   "bytes": 11757,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/friendship.mp3",
+   "bytes": 11757,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/from.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/front.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/fruit.mp3",
+   "bytes": 8877,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/full.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/fun.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/funny.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/further.mp3",
+   "bytes": 11181,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/game.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/gamesconsole.mp3",
+   "bytes": 37920,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/garage.mp3",
+   "bytes": 11565,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/garden.mp3",
+   "bytes": 36596,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/gate.mp3",
+   "bytes": 9261,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/geography.mp3",
+   "bytes": 12909,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/george.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/get.mp3",
+   "bytes": 8685,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/getangry.mp3",
+   "bytes": 31307,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/getexcited.mp3",
+   "bytes": 35040,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/girl.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/give.mp3",
+   "bytes": 8877,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/giving.mp3",
+   "bytes": 7053,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/glass.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/glasses.mp3",
+   "bytes": 11757,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/go.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/goat.mp3",
+   "bytes": 8685,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/goaway.mp3",
+   "bytes": 31724,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/gold.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/golden.mp3",
+   "bytes": 10989,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/good.mp3",
+   "bytes": 8109,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/goodwill.mp3",
+   "bytes": 5805,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/goonholiday.mp3",
+   "bytes": 46187,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/gorilla.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/goshopping.mp3",
+   "bytes": 33392,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/gps.mp3",
+   "bytes": 18240,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/grandfather.mp3",
+   "bytes": 13101,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/grandma.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/grandmother.mp3",
+   "bytes": 11757,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/grandparent.mp3",
+   "bytes": 11949,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/great.mp3",
+   "bytes": 9069,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/green.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/greet.mp3",
+   "bytes": 9069,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/grew.mp3",
+   "bytes": 7053,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/grey.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/ground.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/group.mp3",
+   "bytes": 9069,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/guess.mp3",
+   "bytes": 8685,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/guide.mp3",
+   "bytes": 9261,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/guitar.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/guy.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/hair.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/half.mp3",
+   "bytes": 9453,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/halfpasteight.mp3",
+   "bytes": 27975,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/hall.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/hand.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/hang.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/hangoutwithfriends.mp3",
+   "bytes": 44519,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/happen.mp3",
+   "bytes": 12959,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/happy.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/hard.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/harry.mp3",
+   "bytes": 11373,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/hat.mp3",
+   "bytes": 9453,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/hate.mp3",
+   "bytes": 8877,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/have.mp3",
+   "bytes": 17240,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/haveagoodtime.mp3",
+   "bytes": 39230,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/haveashower.mp3",
+   "bytes": 35477,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/he.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/head.mp3",
+   "bytes": 8685,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/headband.mp3",
+   "bytes": 7821,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/headphones.mp3",
+   "bytes": 12333,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/healthier.mp3",
+   "bytes": 30473,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/hear.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/heard.mp3",
+   "bytes": 6765,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/heart.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/heavy.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/helicopter.mp3",
+   "bytes": 12333,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/hello.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/help.mp3",
+   "bytes": 9453,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/her.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/here.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/hero.mp3",
+   "bytes": 11373,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/hey.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/hi.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/high.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/hill.mp3",
+   "bytes": 9453,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/him.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/his.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/history.mp3",
+   "bytes": 18285,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/hit.mp3",
+   "bytes": 8685,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/hobby.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/hold.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/holiday.mp3",
+   "bytes": 11565,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/home.mp3",
+   "bytes": 30056,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/homework.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/honey.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/hope.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/horrible.mp3",
+   "bytes": 11373,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/horse.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/hot.mp3",
+   "bytes": 29222,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/hotel.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/hour.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/house.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/how.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/huge.mp3",
+   "bytes": 11373,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/human.mp3",
+   "bytes": 11181,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/hundred.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/hungry.mp3",
+   "bytes": 10989,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/hurry.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/hurt.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/husband.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/i.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/ice.mp3",
+   "bytes": 9453,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/idea.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/if.mp3",
+   "bytes": 8877,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/ill.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/imagine.mp3",
+   "bytes": 11757,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/important.mp3",
+   "bytes": 23510,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/in.mp3",
+   "bytes": 27554,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/indonesia.mp3",
+   "bytes": 8301,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/indoor.mp3",
+   "bytes": 10989,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/information.mp3",
+   "bytes": 13101,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/infrontof.mp3",
+   "bytes": 33392,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/inside.mp3",
+   "bytes": 11757,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/instrument.mp3",
+   "bytes": 12333,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/intelligent.mp3",
+   "bytes": 13485,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/interested.mp3",
+   "bytes": 11757,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/interesting.mp3",
+   "bytes": 12717,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/internet.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/into.mp3",
+   "bytes": 10989,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/island.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/isn.mp3",
+   "bytes": 39098,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/it.mp3",
+   "bytes": 8301,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/its.mp3",
+   "bytes": 8877,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/itscloudy.mp3",
+   "bytes": 20640,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/itscold.mp3",
+   "bytes": 17760,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/itshot.mp3",
+   "bytes": 15840,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/itsraining.mp3",
+   "bytes": 18240,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/itssnowing.mp3",
+   "bytes": 19680,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/itssunny.mp3",
+   "bytes": 16800,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/itswarm.mp3",
+   "bytes": 18240,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/itswindy.mp3",
+   "bytes": 18240,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/jack.mp3",
+   "bytes": 9453,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/jacket.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/jam.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/january.mp3",
+   "bytes": 13485,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/japan.mp3",
+   "bytes": 11949,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/jar.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/jeans.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/job.mp3",
+   "bytes": 9453,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/join.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/joke.mp3",
+   "bytes": 10049,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/joking.mp3",
+   "bytes": 7821,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/journey.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/juice.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/julia.mp3",
+   "bytes": 7821,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/july.mp3",
+   "bytes": 11565,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/jump.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/jumper.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/june.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/just.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/keep.mp3",
+   "bytes": 6765,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/kick.mp3",
+   "bytes": 9069,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/kid.mp3",
+   "bytes": 8877,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/kill.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/killed.mp3",
+   "bytes": 7149,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/kilometre.mp3",
+   "bytes": 11949,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/kim.mp3",
+   "bytes": 7053,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/kind.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/kiss.mp3",
+   "bytes": 8877,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/kitchen.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/knee.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/knock.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/know.mp3",
+   "bytes": 9069,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/lake.mp3",
+   "bytes": 9069,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/lamb.mp3",
+   "bytes": 12960,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/land.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/laptop.mp3",
+   "bytes": 12333,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/large.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/last.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/late.mp3",
+   "bytes": 9069,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/later.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/laugh.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/lawyer.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/leader.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/learn.mp3",
+   "bytes": 30473,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/leave.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/leaves.mp3",
+   "bytes": 7053,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/leaving.mp3",
+   "bytes": 7533,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/leg.mp3",
+   "bytes": 9453,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/lesson.mp3",
+   "bytes": 11565,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/let.mp3",
+   "bytes": 8877,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/level.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/library.mp3",
+   "bytes": 12717,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/life.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/lights.mp3",
+   "bytes": 7821,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/like.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/line.mp3",
+   "bytes": 32558,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/lion.mp3",
+   "bytes": 29984,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/listen.mp3",
+   "bytes": 11565,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/listentomusic.mp3",
+   "bytes": 40064,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/little.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/live.mp3",
+   "bytes": 5037,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/lived.mp3",
+   "bytes": 7341,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/living.mp3",
+   "bytes": 27554,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/livingroom.mp3",
+   "bytes": 35762,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/ll.mp3",
+   "bytes": 16320,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/load.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/local.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/log.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/london.mp3",
+   "bytes": 10989,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/long.mp3",
+   "bytes": 11181,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/look.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/lot.mp3",
+   "bytes": 9453,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/lots.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/love.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/lovely.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/luck.mp3",
+   "bytes": 8877,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/lucky.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/lucy.mp3",
+   "bytes": 7533,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/lunch.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/lunchtime.mp3",
+   "bytes": 13101,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/m.mp3",
+   "bytes": 32009,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/machine.mp3",
+   "bytes": 12141,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/make.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/makeamistake.mp3",
+   "bytes": 41183,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/makeanoise.mp3",
+   "bytes": 35060,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/man.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/managed.mp3",
+   "bytes": 8205,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/many.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/marathon.mp3",
+   "bytes": 13293,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/march.mp3",
+   "bytes": 11373,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/mark.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/market.mp3",
+   "bytes": 10989,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/married.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/mask.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/match.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/may.mp3",
+   "bytes": 10989,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/maybe.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/me.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/mean.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/meat.mp3",
+   "bytes": 9069,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/medicine.mp3",
+   "bytes": 11757,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/meet.mp3",
+   "bytes": 9069,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/member.mp3",
+   "bytes": 10989,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/men.mp3",
+   "bytes": 7341,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/menu.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/mess.mp3",
+   "bytes": 9453,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/message.mp3",
+   "bytes": 11373,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/meter.mp3",
+   "bytes": 4653,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/metre.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/mexico.mp3",
+   "bytes": 8301,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/mid.mp3",
+   "bytes": 6669,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/middle.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/midnight.mp3",
+   "bytes": 10989,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/milk.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/mind.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/minute.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/miss.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/modern.mp3",
+   "bytes": 11373,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/moment.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/monday.mp3",
+   "bytes": 11757,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/money.mp3",
+   "bytes": 9453,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/month.mp3",
+   "bytes": 7149,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/more.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/morning.mp3",
+   "bytes": 26720,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/most.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/mother.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/motorbike.mp3",
+   "bytes": 12141,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/motorcycle.mp3",
+   "bytes": 12909,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/mount.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/mountain.mp3",
+   "bytes": 12525,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/moustache.mp3",
+   "bytes": 12525,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/mouth.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/move.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/movie.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/moving.mp3",
+   "bytes": 42983,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/mr.mp3",
+   "bytes": 10989,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/much.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/mum.mp3",
+   "bytes": 7053,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/museum.mp3",
+   "bytes": 12525,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/mushroom.mp3",
+   "bytes": 11949,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/music.mp3",
+   "bytes": 11373,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/musical.mp3",
+   "bytes": 11565,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/musician.mp3",
+   "bytes": 12909,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/must.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/my.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/myself.mp3",
+   "bytes": 12141,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/name.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/named.mp3",
+   "bytes": 13376,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/nation.mp3",
+   "bytes": 11373,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/national.mp3",
+   "bytes": 11373,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/nationality.mp3",
+   "bytes": 13485,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/near.mp3",
+   "bytes": 9453,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/necklace.mp3",
+   "bytes": 10989,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/need.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/neither.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/never.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/new.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/next.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/nextto.mp3",
+   "bytes": 20160,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/nice.mp3",
+   "bytes": 9453,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/night.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/ninth.mp3",
+   "bytes": 5613,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/no.mp3",
+   "bytes": 9069,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/nod.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/noise.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/non.mp3",
+   "bytes": 31307,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/north.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/nose.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/not.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/nothing.mp3",
+   "bytes": 7437,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/november.mp3",
+   "bytes": 11757,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/now.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/number.mp3",
+   "bytes": 10989,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/nut.mp3",
+   "bytes": 103126,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/october.mp3",
+   "bytes": 13101,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/of.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/off.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/offer.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/often.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/oh.mp3",
+   "bytes": 9453,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/ok.mp3",
+   "bytes": 24218,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/okay.mp3",
+   "bytes": 8205,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/old.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/oliver.mp3",
+   "bytes": 7437,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/olympic.mp3",
+   "bytes": 12141,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/omelette.mp3",
+   "bytes": 11181,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/on.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/one.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/onion.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/online.mp3",
+   "bytes": 11757,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/only.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/onthecornerof.mp3",
+   "bytes": 22560,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/onto.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/open.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/opposite.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/or.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/orange.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/orangejuice.mp3",
+   "bytes": 34643,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/order.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/originally.mp3",
+   "bytes": 13101,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/other.mp3",
+   "bytes": 9069,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/our.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/out.mp3",
+   "bytes": 8685,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/outside.mp3",
+   "bytes": 11565,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/oven.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/over.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/own.mp3",
+   "bytes": 9453,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/owner.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/paid.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/paint.mp3",
+   "bytes": 9453,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/palace.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/parent.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/park.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/parrot.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/part.mp3",
+   "bytes": 103502,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/party.mp3",
+   "bytes": 103126,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/passenger.mp3",
+   "bytes": 13101,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/past.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/path.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/patient.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/paul.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/pavement.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/pay.mp3",
+   "bytes": 27554,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/peak.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/people.mp3",
+   "bytes": 2508,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/pepper.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/per.mp3",
+   "bytes": 9261,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/perform.mp3",
+   "bytes": 7821,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/performance.mp3",
+   "bytes": 12525,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/perhaps.mp3",
+   "bytes": 11565,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/person.mp3",
+   "bytes": 10989,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/phone.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/photo.mp3",
+   "bytes": 12909,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/photograph.mp3",
+   "bytes": 12141,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/picture.mp3",
+   "bytes": 8776,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/piece.mp3",
+   "bytes": 9069,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/pillow.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/pin.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/pizza.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/place.mp3",
+   "bytes": 9069,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/plan.mp3",
+   "bytes": 16295,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/plane.mp3",
+   "bytes": 34501,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/plant.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/plate.mp3",
+   "bytes": 8877,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/platform.mp3",
+   "bytes": 12525,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/play.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/playbasketball.mp3",
+   "bytes": 45770,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/playcomputergames.mp3",
+   "bytes": 42983,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/player.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/playsport.mp3",
+   "bytes": 34643,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/playvolleyball.mp3",
+   "bytes": 53242,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/please.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/pleased.mp3",
+   "bytes": 11181,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/point.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/police.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/poor.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/popular.mp3",
+   "bytes": 11565,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/positive.mp3",
+   "bytes": 11565,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/postoffice.mp3",
+   "bytes": 4416,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/potato.mp3",
+   "bytes": 12525,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/potatoes.mp3",
+   "bytes": 37837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/pound.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/power.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/practice.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/prefer.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/present.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/presenter.mp3",
+   "bytes": 11373,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/president.mp3",
+   "bytes": 10989,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/prize.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/probably.mp3",
+   "bytes": 10989,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/problem.mp3",
+   "bytes": 11565,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/program.mp3",
+   "bytes": 11757,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/programme.mp3",
+   "bytes": 11757,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/proud.mp3",
+   "bytes": 9453,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/public.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/pulled.mp3",
+   "bytes": 33677,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/push.mp3",
+   "bytes": 8685,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/put.mp3",
+   "bytes": 9069,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/quarter.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/quarterpastten.mp3",
+   "bytes": 29511,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/quartertoone.mp3",
+   "bytes": 30087,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/question.mp3",
+   "bytes": 11565,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/quick.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/quickly.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/quiet.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/quite.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/rabbit.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/race.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/racket.mp3",
+   "bytes": 11373,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/radio.mp3",
+   "bytes": 5805,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/railway.mp3",
+   "bytes": 11757,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/rain.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/re.mp3",
+   "bytes": 12333,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/read.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/ready.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/real.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/reality.mp3",
+   "bytes": 11757,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/really.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/record.mp3",
+   "bytes": 7341,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/red.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/relax.mp3",
+   "bytes": 11565,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/remember.mp3",
+   "bytes": 11757,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/rent.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/rescue.mp3",
+   "bytes": 11949,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/research.mp3",
+   "bytes": 11757,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/respect.mp3",
+   "bytes": 11565,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/restaurant.mp3",
+   "bytes": 12333,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/result.mp3",
+   "bytes": 10989,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/return.mp3",
+   "bytes": 11757,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/rid.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/ride.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/right.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/river.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/road.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/robot.mp3",
+   "bytes": 11373,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/rock.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/roll.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/room.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/rose.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/round.mp3",
+   "bytes": 11949,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/rub.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/rugby.mp3",
+   "bytes": 11373,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/rule.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/run.mp3",
+   "bytes": 28805,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/russia.mp3",
+   "bytes": 11181,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/s.mp3",
+   "bytes": 6765,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/sad.mp3",
+   "bytes": 11181,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/safe.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/sail.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/salad.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/sale.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/sally.mp3",
+   "bytes": 10989,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/salsa.mp3",
+   "bytes": 31724,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/sam.mp3",
+   "bytes": 7437,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/same.mp3",
+   "bytes": 7149,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/sandwich.mp3",
+   "bytes": 11181,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/saturday.mp3",
+   "bytes": 12333,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/saved.mp3",
+   "bytes": 7725,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/say.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/scared.mp3",
+   "bytes": 32975,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/school.mp3",
+   "bytes": 11181,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/science.mp3",
+   "bytes": 11373,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/scientist.mp3",
+   "bytes": 13485,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/scooter.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/score.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/screen.mp3",
+   "bytes": 31307,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/sea.mp3",
+   "bytes": 109390,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/season.mp3",
+   "bytes": 7725,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/seat.mp3",
+   "bytes": 19330,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/second.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/see.mp3",
+   "bytes": 109390,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/september.mp3",
+   "bytes": 12717,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/sequencing.mp3",
+   "bytes": 8589,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/serious.mp3",
+   "bytes": 11757,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/seventh.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/shake.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/shape.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/sharing.mp3",
+   "bytes": 7437,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/shark.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/she.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/sheep.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/shirt.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/shoe.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/shoes.mp3",
+   "bytes": 7821,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/shop.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/shopping.mp3",
+   "bytes": 11949,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/short.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/shorts.mp3",
+   "bytes": 10989,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/shoulder.mp3",
+   "bytes": 11373,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/shoulders.mp3",
+   "bytes": 31307,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/shout.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/show.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/shower.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/side.mp3",
+   "bytes": 10989,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/silver.mp3",
+   "bytes": 10989,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/sing.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/singer.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/single.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/sister.mp3",
+   "bytes": 11181,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/sit.mp3",
+   "bytes": 9069,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/site.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/sixth.mp3",
+   "bytes": 25052,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/skateboard.mp3",
+   "bytes": 30890,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/ski.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/skirt.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/sky.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/skydiving.mp3",
+   "bytes": 9069,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/slam.mp3",
+   "bytes": 11181,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/sledge.mp3",
+   "bytes": 10989,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/slim.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/slow.mp3",
+   "bytes": 10989,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/slowly.mp3",
+   "bytes": 11181,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/small.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/smart.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/smartphone.mp3",
+   "bytes": 28805,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/smarttrousers.mp3",
+   "bytes": 39360,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/smell.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/smile.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/snake.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/snow.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/snowboard.mp3",
+   "bytes": 11757,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/so.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/socks.mp3",
+   "bytes": 7821,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/sofa.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/soft.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/some.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/someone.mp3",
+   "bytes": 33809,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/something.mp3",
+   "bytes": 11565,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/sometimes.mp3",
+   "bytes": 12525,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/somewhere.mp3",
+   "bytes": 11757,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/son.mp3",
+   "bytes": 9453,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/song.mp3",
+   "bytes": 7533,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/soon.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/sorry.mp3",
+   "bytes": 11565,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/sort.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/sound.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/soup.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/south.mp3",
+   "bytes": 10989,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/southafrica.mp3",
+   "bytes": 32141,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/southeast.mp3",
+   "bytes": 12909,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/space.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/spacecraft.mp3",
+   "bytes": 13485,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/spain.mp3",
+   "bytes": 10989,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/speak.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/special.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/speed.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/spin.mp3",
+   "bytes": 10989,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/splash.mp3",
+   "bytes": 10989,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/sport.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/spring.mp3",
+   "bytes": 31307,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/square.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/squash.mp3",
+   "bytes": 11565,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/stage.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/stamp.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/stand.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/star.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/start.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/station.mp3",
+   "bytes": 11565,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/statue.mp3",
+   "bytes": 11949,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/stay.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/steak.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/step.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/still.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/stop.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/story.mp3",
+   "bytes": 11373,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/straight.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/strait.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/strange.mp3",
+   "bytes": 11181,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/strawberry.mp3",
+   "bytes": 4128,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/street.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/stripe.mp3",
+   "bytes": 7437,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/student.mp3",
+   "bytes": 11181,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/studio.mp3",
+   "bytes": 11757,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/study.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/stuff.mp3",
+   "bytes": 11181,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/stupid.mp3",
+   "bytes": 7917,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/submarine.mp3",
+   "bytes": 40349,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/sudan.mp3",
+   "bytes": 31307,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/suddenly.mp3",
+   "bytes": 11565,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/suit.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/summer.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/sunday.mp3",
+   "bytes": 11949,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/supermarket.mp3",
+   "bytes": 14061,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/sure.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/surf.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/surprise.mp3",
+   "bytes": 11757,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/surprised.mp3",
+   "bytes": 12525,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/suspension.mp3",
+   "bytes": 13101,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/swam.mp3",
+   "bytes": 31724,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/sweet.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/swim.mp3",
+   "bytes": 10989,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/swimmer.mp3",
+   "bytes": 11181,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/switch.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/t.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/table.mp3",
+   "bytes": 12000,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/tablet.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/take.mp3",
+   "bytes": 9453,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/takeabreak.mp3",
+   "bytes": 36596,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/takephotos.mp3",
+   "bytes": 34226,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/talk.mp3",
+   "bytes": 16718,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/tall.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/taxi.mp3",
+   "bytes": 10989,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/tea.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/teach.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/teacher.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/team.mp3",
+   "bytes": 12525,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/tech.mp3",
+   "bytes": 8685,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/technical.mp3",
+   "bytes": 11181,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/technology.mp3",
+   "bytes": 12333,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/tell.mp3",
+   "bytes": 1985,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/tennis.mp3",
+   "bytes": 9453,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/tent.mp3",
+   "bytes": 9069,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/tenth.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/term.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/terrible.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/test.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/text.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/than.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/thank.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/thanks.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/that.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/the.mp3",
+   "bytes": 9069,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/their.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/them.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/then.mp3",
+   "bytes": 30056,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/there.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/these.mp3",
+   "bytes": 10989,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/theuk.mp3",
+   "bytes": 19680,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/theus.mp3",
+   "bytes": 13920,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/they.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/thin.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/thing.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/think.mp3",
+   "bytes": 9453,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/third.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/thirsty.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/thirteenth.mp3",
+   "bytes": 11757,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/thirtieth.mp3",
+   "bytes": 11565,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/thirtyfirst.mp3",
+   "bytes": 20640,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/this.mp3",
+   "bytes": 9453,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/those.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/threeoclock.mp3",
+   "bytes": 30279,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/through.mp3",
+   "bytes": 11373,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/throw.mp3",
+   "bytes": 11373,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/thursday.mp3",
+   "bytes": 12333,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/ticket.mp3",
+   "bytes": 9069,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/tiger.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/time.mp3",
+   "bytes": 7437,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/tired.mp3",
+   "bytes": 11373,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/to.mp3",
+   "bytes": 9261,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/toast.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/today.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/together.mp3",
+   "bytes": 10989,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/toilet.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/tom.mp3",
+   "bytes": 7437,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/tomato.mp3",
+   "bytes": 11373,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/tomatosoup.mp3",
+   "bytes": 33809,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/tomorrow.mp3",
+   "bytes": 11373,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/tonight.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/too.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/tool.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/tools.mp3",
+   "bytes": 33260,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/top.mp3",
+   "bytes": 6669,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/toppings.mp3",
+   "bytes": 35762,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/touch.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/tour.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/tourist.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/toward.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/town.mp3",
+   "bytes": 10989,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/track.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/traditional.mp3",
+   "bytes": 12141,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/traditionalcostume.mp3",
+   "bytes": 31200,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/traffic.mp3",
+   "bytes": 11373,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/train.mp3",
+   "bytes": 7149,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/trainers.mp3",
+   "bytes": 6381,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/trainstation.mp3",
+   "bytes": 35477,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/transport.mp3",
+   "bytes": 11181,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/transportation.mp3",
+   "bytes": 14829,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/travel.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/treat.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/tree.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/trick.mp3",
+   "bytes": 9453,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/tried.mp3",
+   "bytes": 12960,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/trip.mp3",
+   "bytes": 9453,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/trousers.mp3",
+   "bytes": 12333,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/true.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/trumpet.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/try.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/tshirt.mp3",
+   "bytes": 11373,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/tube.mp3",
+   "bytes": 9453,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/turkey.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/turn.mp3",
+   "bytes": 7149,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/tv.mp3",
+   "bytes": 7533,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/twelfth.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/twentieth.mp3",
+   "bytes": 5229,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/twin.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/type.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/ugly.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/uncle.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/under.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/underground.mp3",
+   "bytes": 14253,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/undergroundtrain.mp3",
+   "bytes": 39360,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/understand.mp3",
+   "bytes": 12717,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/underwater.mp3",
+   "bytes": 12525,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/unhappy.mp3",
+   "bytes": 11565,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/until.mp3",
+   "bytes": 10989,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/unusual.mp3",
+   "bytes": 12141,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/up.mp3",
+   "bytes": 9069,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/upstairs.mp3",
+   "bytes": 12525,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/urban.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/us.mp3",
+   "bytes": 8685,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/use.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/usually.mp3",
+   "bytes": 12333,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/valley.mp3",
+   "bytes": 10989,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/vanilla.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/very.mp3",
+   "bytes": 11181,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/video.mp3",
+   "bytes": 11949,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/view.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/villa.mp3",
+   "bytes": 11373,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/village.mp3",
+   "bytes": 11181,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/violin.mp3",
+   "bytes": 11757,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/visit.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/visitor.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/voice.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/volleyball.mp3",
+   "bytes": 22987,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/vrheadset.mp3",
+   "bytes": 15162,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/wait.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/walk.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/wall.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/want.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/war.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/wash.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/watch.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/water.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/wave.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/wavy.mp3",
+   "bytes": 11565,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/way.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/we.mp3",
+   "bytes": 10989,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/wear.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/website.mp3",
+   "bytes": 11757,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/week.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/weekend.mp3",
+   "bytes": 11565,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/welcome.mp3",
+   "bytes": 12333,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/welcoming.mp3",
+   "bytes": 7917,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/well.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/west.mp3",
+   "bytes": 11181,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/western.mp3",
+   "bytes": 12333,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/what.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/when.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/where.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/which.mp3",
+   "bytes": 9645,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/whistle.mp3",
+   "bytes": 11757,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/white.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/who.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/whole.mp3",
+   "bytes": 11181,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/why.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/wide.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/wife.mp3",
+   "bytes": 9837,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/will.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/william.mp3",
+   "bytes": 7917,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/win.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/wind.mp3",
+   "bytes": 10989,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/window.mp3",
+   "bytes": 12141,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/winner.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/winter.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/with.mp3",
+   "bytes": 18808,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/without.mp3",
+   "bytes": 12141,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/woman.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/women.mp3",
+   "bytes": 7437,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/wonder.mp3",
+   "bytes": 11565,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/wonderful.mp3",
+   "bytes": 12141,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/wooden.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/work.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/worker.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/world.mp3",
+   "bytes": 18808,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/worried.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/worry.mp3",
+   "bytes": 11181,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/would.mp3",
+   "bytes": 9453,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/wow.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/write.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/writer.mp3",
+   "bytes": 14628,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/wrong.mp3",
+   "bytes": 7437,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/yeah.mp3",
+   "bytes": 10221,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/year.mp3",
+   "bytes": 9453,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/yellow.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/yes.mp3",
+   "bytes": 9453,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/yesterday.mp3",
+   "bytes": 11757,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/yoghurt.mp3",
+   "bytes": 11565,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/you.mp3",
+   "bytes": 9069,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/young.mp3",
+   "bytes": 10989,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/your.mp3",
+   "bytes": 10797,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/yours.mp3",
+   "bytes": 10029,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/youth.mp3",
+   "bytes": 10413,
+   "kind": "word_audio"
+  },
+  {
+   "path": "assets/word_audio/zoo.mp3",
+   "bytes": 10605,
+   "kind": "word_audio"
+  }
+ ]
+}
