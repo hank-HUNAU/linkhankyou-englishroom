@@ -1,0 +1,260 @@
+{
+ "passage_key": "u9_90",
+ "page": "p090",
+ "unit": 9,
+ "standard": "course-sentence-translation R1–R4：一句一译；键取对齐原串；音译专名统一；儿童友好自然意译；舞台提示随所在句译出。",
+ "n_sent": 50,
+ "n_unique_keys": 49,
+ "entries": [
+  {
+   "i": 0,
+   "en": "Excuse me.",
+   "zh": "打扰一下。"
+  },
+  {
+   "i": 1,
+   "en": "Can we get our ball, please?",
+   "zh": "请问我们能拿回我们的球吗？"
+  },
+  {
+   "i": 2,
+   "en": "Yes, of course.",
+   "zh": "当然可以。"
+  },
+  {
+   "i": 3,
+   "en": "Oh, what a lovely garden!",
+   "zh": "哦，这花园真漂亮！"
+  },
+  {
+   "i": 4,
+   "en": "Thank you.",
+   "zh": "谢谢。"
+  },
+  {
+   "i": 5,
+   "en": "That’s a nice thing to say.",
+   "zh": "你这么说真暖心。"
+  },
+  {
+   "i": 6,
+   "en": "Do you like gardening, then?",
+   "zh": "那你喜欢园艺吗？"
+  },
+  {
+   "i": 7,
+   "en": "Well, not really.",
+   "zh": "嗯，不太喜欢。"
+  },
+  {
+   "i": 8,
+   "en": "I don’t know much about flowers and things.",
+   "zh": "我对花花草草之类的不太了解。"
+  },
+  {
+   "i": 9,
+   "en": "But my sister loves them, don’t you, Gill?",
+   "zh": "不过我姐姐特别喜欢，是吧，吉尔？"
+  },
+  {
+   "i": 10,
+   "en": "That’s right.",
+   "zh": "没错。"
+  },
+  {
+   "i": 11,
+   "en": "And your flowers really look wonderful.",
+   "zh": "您的花看起来真美。"
+  },
+  {
+   "i": 12,
+   "en": "I love your roses.",
+   "zh": "我很喜欢您的玫瑰。"
+  },
+  {
+   "i": 13,
+   "en": "Thank you again.",
+   "zh": "再次谢谢你们。"
+  },
+  {
+   "i": 14,
+   "en": "I do it all myself, you know.",
+   "zh": "告诉你们，这些都是我自己做的。"
+  },
+  {
+   "i": 15,
+   "en": "My husband helped me before, but he can’t walk very well now, so I have to do it all.",
+   "zh": "以前我丈夫会帮我，可他现在走路不太方便，所以我只能一个人做。"
+  },
+  {
+   "i": 16,
+   "en": "It’s a lot of work.",
+   "zh": "这活儿可真不少。"
+  },
+  {
+   "i": 17,
+   "en": "I get very, very tired.",
+   "zh": "我常常累得不行。"
+  },
+  {
+   "i": 18,
+   "en": "Well, we can help you – can’t we, James?",
+   "zh": "嗯，我们可以帮您——对吧，詹姆斯？"
+  },
+  {
+   "i": 19,
+   "en": "We’re in the middle of a game and I’m winning!",
+   "zh": "我们正玩到一半，而且我快赢了！"
+  },
+  {
+   "i": 20,
+   "en": "Maybe another day.",
+   "zh": "也许改天吧。"
+  },
+  {
+   "i": 21,
+   "en": "We can finish our game later, James.",
+   "zh": "我们可以晚点再把游戏玩完，詹姆斯。"
+  },
+  {
+   "i": 22,
+   "en": "What would you like us to do?",
+   "zh": "您希望我们做什么？"
+  },
+  {
+   "i": 23,
+   "en": "What nice people you are!",
+   "zh": "你们真是好孩子！"
+  },
+  {
+   "i": 24,
+   "en": "Well, perhaps you can help me move the table and chairs under that tree.",
+   "zh": "那也许你们可以帮我把桌椅搬到那棵树下。"
+  },
+  {
+   "i": 25,
+   "en": "They’re in the sun at the moment and it’s very hot.",
+   "zh": "现在它们晒在太阳底下，太热了。"
+  },
+  {
+   "i": 26,
+   "en": "But first, I just need to make a phone call and a cup of tea.",
+   "zh": "不过首先，我得打个电话，再泡杯茶。"
+  },
+  {
+   "i": 27,
+   "en": "I’ll be back in a minute.",
+   "zh": "我马上回来。"
+  },
+  {
+   "i": 28,
+   "en": "No problem.",
+   "zh": "没问题。"
+  },
+  {
+   "i": 29,
+   "en": "We’re fine here.",
+   "zh": "我们在这儿挺好的。"
+  },
+  {
+   "i": 30,
+   "en": "OK.",
+   "zh": "好的。"
+  },
+  {
+   "i": 31,
+   "en": "Let’s move the table first.",
+   "zh": "我们先搬桌子吧。"
+  },
+  {
+   "i": 32,
+   "en": "We can do that together.",
+   "zh": "我们一起搬就行。"
+  },
+  {
+   "i": 33,
+   "en": "Then the chairs. moments later …",
+   "zh": "然后是椅子。片刻之后……"
+  },
+  {
+   "i": 34,
+   "en": "Oh, that’s fantastic.",
+   "zh": "哦，太棒了。"
+  },
+  {
+   "i": 35,
+   "en": "Well done!",
+   "zh": "干得好！"
+  },
+  {
+   "i": 36,
+   "en": "Look, let me give you some money for some ice cream or chocolate.",
+   "zh": "来，我给你们点钱，去买冰淇淋或巧克力吧。"
+  },
+  {
+   "i": 37,
+   "en": "To say thank you.",
+   "zh": "表示感谢。"
+  },
+  {
+   "i": 38,
+   "en": "No, please.",
+   "zh": "不用了，真的。"
+  },
+  {
+   "i": 39,
+   "en": "We’re happy to help.",
+   "zh": "我们很乐意帮忙。"
+  },
+  {
+   "i": 40,
+   "en": "Come on, James.",
+   "zh": "走吧，詹姆斯。"
+  },
+  {
+   "i": 41,
+   "en": "Bye!",
+   "zh": "再见！"
+  },
+  {
+   "i": 42,
+   "en": "How nice!",
+   "zh": "人真好！"
+  },
+  {
+   "i": 43,
+   "en": "She wanted to give us some money!",
+   "zh": "她还想给我们钱呢！"
+  },
+  {
+   "i": 44,
+   "en": "I know.",
+   "zh": "我知道。"
+  },
+  {
+   "i": 45,
+   "en": "And I feel so good now.",
+   "zh": "而且我现在心里特别舒服。"
+  },
+  {
+   "i": 46,
+   "en": "I don’t want ice cream, or chocolate, either.",
+   "zh": "我现在既不想吃冰淇淋，也不想吃巧克力。"
+  },
+  {
+   "i": 47,
+   "en": "Her smile was enough.",
+   "zh": "她的微笑就够了。"
+  },
+  {
+   "i": 48,
+   "en": "That’s right.",
+   "zh": "没错。"
+  },
+  {
+   "i": 49,
+   "en": "But let’s get some ice cream anyway!",
+   "zh": "不过我们还是去买点冰淇淋吧！"
+  }
+ ]
+}

@@ -1,0 +1,355 @@
+{
+ "unit": "U7",
+ "passage_key": "u7_72",
+ "page": "p072",
+ "title": "Asking for repetition and clarification",
+ "type": "口语",
+ "n_sent": 49,
+ "duration_s": 129.23,
+ "source": "Think 1 重建底座 06_TAA/字幕/对齐_p072.json；2026-12-05 口语上线；译文 R1–R4",
+ "sentences": [
+  {
+   "i": 0,
+   "start_s": 8.83,
+   "end_s": 9.65,
+   "dur_s": 0.82,
+   "text": "All right, Mum?"
+  },
+  {
+   "i": 1,
+   "start_s": 10.44,
+   "end_s": 15.33,
+   "dur_s": 4.89,
+   "text": "No, not really, Ryan, I really need you to help me."
+  },
+  {
+   "i": 2,
+   "start_s": 16.01,
+   "end_s": 16.75,
+   "dur_s": 0.74,
+   "text": "Sorry, Mum?"
+  },
+  {
+   "i": 3,
+   "start_s": 17.33,
+   "end_s": 18.15,
+   "dur_s": 0.82,
+   "text": "What did you say?"
+  },
+  {
+   "i": 4,
+   "start_s": 18.59,
+   "end_s": 21.07,
+   "dur_s": 2.48,
+   "text": "I said I need some help, Ryan."
+  },
+  {
+   "i": 5,
+   "start_s": 21.79,
+   "end_s": 24.49,
+   "dur_s": 2.7,
+   "text": "There are so many things to do in this house."
+  },
+  {
+   "i": 6,
+   "start_s": 25.01,
+   "end_s": 25.61,
+   "dur_s": 0.6,
+   "text": "Like what?"
+  },
+  {
+   "i": 7,
+   "start_s": 26.35,
+   "end_s": 28.89,
+   "dur_s": 2.54,
+   "text": "Well, this washing up, for a start."
+  },
+  {
+   "i": 8,
+   "start_s": 29.63,
+   "end_s": 30.41,
+   "dur_s": 0.78,
+   "text": "Look at all this!"
+  },
+  {
+   "i": 9,
+   "start_s": 31.1,
+   "end_s": 31.92,
+   "dur_s": 0.82,
+   "text": "It’s terrible."
+  },
+  {
+   "i": 10,
+   "start_s": 32.94,
+   "end_s": 36.08,
+   "dur_s": 3.14,
+   "text": "So, can you do it for me before you go out, please?"
+  },
+  {
+   "i": 11,
+   "start_s": 36.54,
+   "end_s": 37.98,
+   "dur_s": 1.44,
+   "text": "No chance, Mum!"
+  },
+  {
+   "i": 12,
+   "start_s": 38.52,
+   "end_s": 41.48,
+   "dur_s": 2.96,
+   "text": "I’m leaving soon and I’ve got lots of things to do."
+  },
+  {
+   "i": 13,
+   "start_s": 41.98,
+   "end_s": 43.44,
+   "dur_s": 1.46,
+   "text": "I’m really busy, you know."
+  },
+  {
+   "i": 14,
+   "start_s": 43.96,
+   "end_s": 45.26,
+   "dur_s": 1.3,
+   "text": "What do you mean?"
+  },
+  {
+   "i": 15,
+   "start_s": 45.84,
+   "end_s": 48.32,
+   "dur_s": 2.48,
+   "text": "Well, homework and stuff."
+  },
+  {
+   "i": 16,
+   "start_s": 48.78,
+   "end_s": 49.12,
+   "dur_s": 0.34,
+   "text": "You know."
+  },
+  {
+   "i": 17,
+   "start_s": 49.64,
+   "end_s": 50.06,
+   "dur_s": 0.42,
+   "text": "OK."
+  },
+  {
+   "i": 18,
+   "start_s": 50.58,
+   "end_s": 51.22,
+   "dur_s": 0.64,
+   "text": "Never mind."
+  },
+  {
+   "i": 19,
+   "start_s": 51.86,
+   "end_s": 53.58,
+   "dur_s": 1.72,
+   "text": "You don’t have to help me."
+  },
+  {
+   "i": 20,
+   "start_s": 53.76,
+   "end_s": 55.66,
+   "dur_s": 1.9,
+   "text": "But I have to leave soon."
+  },
+  {
+   "i": 21,
+   "start_s": 56.08,
+   "end_s": 57.9,
+   "dur_s": 1.82,
+   "text": "I have a meeting with a new client."
+  },
+  {
+   "i": 22,
+   "start_s": 58.34,
+   "end_s": 59.38,
+   "dur_s": 1.04,
+   "text": "I mustn’t be late."
+  },
+  {
+   "i": 23,
+   "start_s": 60.16,
+   "end_s": 60.88,
+   "dur_s": 0.72,
+   "text": "Oh, OK."
+  },
+  {
+   "i": 24,
+   "start_s": 61.4,
+   "end_s": 62.32,
+   "dur_s": 0.92,
+   "text": "Sorry, Mum."
+  },
+  {
+   "i": 25,
+   "start_s": 63.12,
+   "end_s": 63.76,
+   "dur_s": 0.64,
+   "text": "Don’t worry."
+  },
+  {
+   "i": 26,
+   "start_s": 64.28,
+   "end_s": 65.28,
+   "dur_s": 1.0,
+   "text": "I can do it."
+  },
+  {
+   "i": 27,
+   "start_s": 66.08,
+   "end_s": 67.58,
+   "dur_s": 1.5,
+   "text": "Leave it all to me, OK?"
+  },
+  {
+   "i": 28,
+   "start_s": 68.14,
+   "end_s": 69.92,
+   "dur_s": 1.78,
+   "text": "Are you sure?"
+  },
+  {
+   "i": 29,
+   "start_s": 70.6,
+   "end_s": 71.16,
+   "dur_s": 0.56,
+   "text": "Absolutely."
+  },
+  {
+   "i": 30,
+   "start_s": 72.3,
+   "end_s": 74.74,
+   "dur_s": 2.44,
+   "text": "You go now and leave everything to me."
+  },
+  {
+   "i": 31,
+   "start_s": 75.72,
+   "end_s": 77.96,
+   "dur_s": 2.24,
+   "text": "OK, thanks Ryan."
+  },
+  {
+   "i": 32,
+   "start_s": 78.7,
+   "end_s": 79.86,
+   "dur_s": 1.16,
+   "text": "You’re a good boy!"
+  },
+  {
+   "i": 33,
+   "start_s": 80.68,
+   "end_s": 81.12,
+   "dur_s": 0.44,
+   "text": "Bye!"
+  },
+  {
+   "i": 34,
+   "start_s": 81.76,
+   "end_s": 89.59,
+   "dur_s": 7.83,
+   "text": "OK, well it is a lot of washing up, and perhaps I should clean the kitchen, too."
+  },
+  {
+   "i": 35,
+   "start_s": 90.28,
+   "end_s": 94.66,
+   "dur_s": 4.38,
+   "text": "But the game starts right now and there’s no TV in here."
+  },
+  {
+   "i": 36,
+   "start_s": 95.58,
+   "end_s": 95.88,
+   "dur_s": 0.3,
+   "text": "Hmm."
+  },
+  {
+   "i": 37,
+   "start_s": 96.34,
+   "end_s": 97.03,
+   "dur_s": 0.69,
+   "text": "Problem."
+  },
+  {
+   "i": 38,
+   "start_s": 97.69,
+   "end_s": 100.74,
+   "dur_s": 3.05,
+   "text": "Some creative thinking is needed."
+  },
+  {
+   "i": 39,
+   "start_s": 101.68,
+   "end_s": 103.5,
+   "dur_s": 1.82,
+   "text": "Well, it’s easy of course."
+  },
+  {
+   "i": 40,
+   "start_s": 104.26,
+   "end_s": 105.1,
+   "dur_s": 0.84,
+   "text": "Get my phone."
+  },
+  {
+   "i": 41,
+   "start_s": 105.82,
+   "end_s": 108.0,
+   "dur_s": 2.18,
+   "text": "Do live streaming of the game."
+  },
+  {
+   "i": 42,
+   "start_s": 109.16,
+   "end_s": 111.94,
+   "dur_s": 2.78,
+   "text": "Put the phone next to the sink."
+  },
+  {
+   "i": 43,
+   "start_s": 112.25,
+   "end_s": 113.97,
+   "dur_s": 1.72,
+   "text": "And great!"
+  },
+  {
+   "i": 44,
+   "start_s": 114.63,
+   "end_s": 115.33,
+   "dur_s": 0.7,
+   "text": "Off we go."
+  },
+  {
+   "i": 45,
+   "start_s": 115.97,
+   "end_s": 117.75,
+   "dur_s": 1.78,
+   "text": "And the game’s starting."
+  },
+  {
+   "i": 46,
+   "start_s": 118.49,
+   "end_s": 119.48,
+   "dur_s": 0.99,
+   "text": "Come on United."
+  },
+  {
+   "i": 47,
+   "start_s": 120.54,
+   "end_s": 121.62,
+   "dur_s": 1.08,
+   "text": "Argh, no!"
+  },
+  {
+   "i": 48,
+   "start_s": 122.48,
+   "end_s": 124.02,
+   "dur_s": 1.54,
+   "text": "That’s my new phone!"
+  }
+ ]
+}

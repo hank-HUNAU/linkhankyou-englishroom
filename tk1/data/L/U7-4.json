@@ -1,0 +1,456 @@
+{
+ "id": "SB_u07_p072_t10",
+ "no": 7.04,
+ "title": "Asking for repetition and clarification",
+ "titleZh": "",
+ "audio": "assets/tk1_p072.mp3",
+ "duration": 129.23,
+ "question": null,
+ "unit": 7,
+ "part": "口语",
+ "bookPage": "p072",
+ "srcKey": "SB_u07_p072_t10",
+ "sentences": [
+  {
+   "i": 0,
+   "t": 8.83,
+   "t2": 9.65,
+   "en": "All right, Mum?",
+   "zh": "妈妈，你还好吗？",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 1,
+   "t": 10.44,
+   "t2": 15.33,
+   "en": "No, not really, Ryan, I really need you to help me.",
+   "zh": "不太好，瑞恩，我真的需要你帮我。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 2,
+   "t": 16.01,
+   "t2": 16.75,
+   "en": "Sorry, Mum?",
+   "zh": "妈妈，你说什么？",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 3,
+   "t": 17.33,
+   "t2": 18.15,
+   "en": "What did you say?",
+   "zh": "你刚才说什么？",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 4,
+   "t": 18.59,
+   "t2": 21.07,
+   "en": "I said I need some help, Ryan.",
+   "zh": "我说我需要帮忙，瑞恩。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 5,
+   "t": 21.79,
+   "t2": 24.49,
+   "en": "There are so many things to do in this house.",
+   "zh": "这家里有太多事要做了。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 6,
+   "t": 25.01,
+   "t2": 25.61,
+   "en": "Like what?",
+   "zh": "比如什么？",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 7,
+   "t": 26.35,
+   "t2": 28.89,
+   "en": "Well, this washing up, for a start.",
+   "zh": "嗯，先说这些要洗的碗碟吧。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 8,
+   "t": 29.63,
+   "t2": 30.41,
+   "en": "Look at all this!",
+   "zh": "你看看这些！",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 9,
+   "t": 31.1,
+   "t2": 31.92,
+   "en": "It’s terrible.",
+   "zh": "真是糟透了。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 10,
+   "t": 32.94,
+   "t2": 36.08,
+   "en": "So, can you do it for me before you go out, please?",
+   "zh": "所以，你出门前能帮我洗了吗？",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 11,
+   "t": 36.54,
+   "t2": 37.98,
+   "en": "No chance, Mum!",
+   "zh": "没门儿，妈妈！",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 12,
+   "t": 38.52,
+   "t2": 41.48,
+   "en": "I’m leaving soon and I’ve got lots of things to do.",
+   "zh": "我马上就要出门了，还有好多事要做。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 13,
+   "t": 41.98,
+   "t2": 43.44,
+   "en": "I’m really busy, you know.",
+   "zh": "你知道的，我真的很忙。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 14,
+   "t": 43.96,
+   "t2": 45.26,
+   "en": "What do you mean?",
+   "zh": "你是什么意思？",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 15,
+   "t": 45.84,
+   "t2": 48.32,
+   "en": "Well, homework and stuff.",
+   "zh": "嗯，作业什么的。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 16,
+   "t": 48.78,
+   "t2": 49.12,
+   "en": "You know.",
+   "zh": "你懂的。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 17,
+   "t": 49.64,
+   "t2": 50.06,
+   "en": "OK.",
+   "zh": "好吧。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 18,
+   "t": 50.58,
+   "t2": 51.22,
+   "en": "Never mind.",
+   "zh": "没关系。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 19,
+   "t": 51.86,
+   "t2": 53.58,
+   "en": "You don’t have to help me.",
+   "zh": "你不用帮我。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 20,
+   "t": 53.76,
+   "t2": 55.66,
+   "en": "But I have to leave soon.",
+   "zh": "可我得马上走了。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 21,
+   "t": 56.08,
+   "t2": 57.9,
+   "en": "I have a meeting with a new client.",
+   "zh": "我要和新客户开会。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 22,
+   "t": 58.34,
+   "t2": 59.38,
+   "en": "I mustn’t be late.",
+   "zh": "我可不能迟到。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 23,
+   "t": 60.16,
+   "t2": 60.88,
+   "en": "Oh, OK.",
+   "zh": "哦，好吧。",
+   "conf": 0.5,
+   "src": "taa"
+  },
+  {
+   "i": 24,
+   "t": 61.4,
+   "t2": 62.32,
+   "en": "Sorry, Mum.",
+   "zh": "对不起，妈妈。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 25,
+   "t": 63.12,
+   "t2": 63.76,
+   "en": "Don’t worry.",
+   "zh": "别担心。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 26,
+   "t": 64.28,
+   "t2": 65.28,
+   "en": "I can do it.",
+   "zh": "我自己能做。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 27,
+   "t": 66.08,
+   "t2": 67.58,
+   "en": "Leave it all to me, OK?",
+   "zh": "全都交给我，好吗？",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 28,
+   "t": 68.14,
+   "t2": 69.92,
+   "en": "Are you sure?",
+   "zh": "你确定吗？",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 29,
+   "t": 70.6,
+   "t2": 71.16,
+   "en": "Absolutely.",
+   "zh": "当然。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 30,
+   "t": 72.3,
+   "t2": 74.74,
+   "en": "You go now and leave everything to me.",
+   "zh": "你现在就走，什么都交给我。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 31,
+   "t": 75.72,
+   "t2": 77.96,
+   "en": "OK, thanks Ryan.",
+   "zh": "好，谢谢你，瑞恩。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 32,
+   "t": 78.7,
+   "t2": 79.86,
+   "en": "You’re a good boy!",
+   "zh": "你真是个好孩子！",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 33,
+   "t": 80.68,
+   "t2": 81.12,
+   "en": "Bye!",
+   "zh": "再见！",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 34,
+   "t": 81.76,
+   "t2": 89.59,
+   "en": "OK, well it is a lot of washing up, and perhaps I should clean the kitchen, too.",
+   "zh": "好吧，碗碟确实很多，也许我还该把厨房也打扫一下。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 35,
+   "t": 90.28,
+   "t2": 94.66,
+   "en": "But the game starts right now and there’s no TV in here.",
+   "zh": "可比赛马上就开始，而这里没有电视。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 36,
+   "t": 95.58,
+   "t2": 95.88,
+   "en": "Hmm.",
+   "zh": "嗯。",
+   "conf": 0.0,
+   "src": "taa"
+  },
+  {
+   "i": 37,
+   "t": 96.34,
+   "t2": 97.03,
+   "en": "Problem.",
+   "zh": "麻烦了。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 38,
+   "t": 97.69,
+   "t2": 100.74,
+   "en": "Some creative thinking is needed.",
+   "zh": "得动点脑筋了。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 39,
+   "t": 101.68,
+   "t2": 103.5,
+   "en": "Well, it’s easy of course.",
+   "zh": "嗯，当然很简单。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 40,
+   "t": 104.26,
+   "t2": 105.1,
+   "en": "Get my phone.",
+   "zh": "把我的手机拿来。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 41,
+   "t": 105.82,
+   "t2": 108.0,
+   "en": "Do live streaming of the game.",
+   "zh": "把比赛直播出去。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 42,
+   "t": 109.16,
+   "t2": 111.94,
+   "en": "Put the phone next to the sink.",
+   "zh": "把手机放在水槽旁边。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 43,
+   "t": 112.25,
+   "t2": 113.97,
+   "en": "And great!",
+   "zh": "然后就搞定！",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 44,
+   "t": 114.63,
+   "t2": 115.33,
+   "en": "Off we go.",
+   "zh": "开始啦。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 45,
+   "t": 115.97,
+   "t2": 117.75,
+   "en": "And the game’s starting.",
+   "zh": "比赛开始了。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 46,
+   "t": 118.49,
+   "t2": 119.48,
+   "en": "Come on United.",
+   "zh": "加油，联队！",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 47,
+   "t": 120.54,
+   "t2": 121.62,
+   "en": "Argh, no!",
+   "zh": "啊，不要！",
+   "conf": 0.5,
+   "src": "taa"
+  },
+  {
+   "i": 48,
+   "t": 122.48,
+   "t2": 124.02,
+   "en": "That’s my new phone!",
+   "zh": "那是我的新手机！",
+   "conf": 1.0,
+   "src": "taa"
+  }
+ ]
+}

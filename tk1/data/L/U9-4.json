@@ -1,0 +1,465 @@
+{
+ "id": "SB_u09_p090_t08",
+ "no": 9.04,
+ "title": "Paying compliments",
+ "titleZh": "",
+ "audio": "assets/tk1_p090.mp3",
+ "duration": 150.49,
+ "question": null,
+ "unit": 9,
+ "part": "口语",
+ "bookPage": "p090",
+ "srcKey": "SB_u09_p090_t08",
+ "sentences": [
+  {
+   "i": 0,
+   "t": 8.35,
+   "t2": 9.19,
+   "en": "Excuse me.",
+   "zh": "打扰一下。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 1,
+   "t": 9.51,
+   "t2": 11.11,
+   "en": "Can we get our ball, please?",
+   "zh": "请问我们能拿回我们的球吗？",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 2,
+   "t": 11.89,
+   "t2": 13.27,
+   "en": "Yes, of course.",
+   "zh": "当然可以。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 3,
+   "t": 14.78,
+   "t2": 16.78,
+   "en": "Oh, what a lovely garden!",
+   "zh": "哦，这花园真漂亮！",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 4,
+   "t": 17.68,
+   "t2": 18.78,
+   "en": "Thank you.",
+   "zh": "谢谢。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 5,
+   "t": 19.3,
+   "t2": 20.9,
+   "en": "That’s a nice thing to say.",
+   "zh": "你这么说真暖心。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 6,
+   "t": 21.96,
+   "t2": 24.52,
+   "en": "Do you like gardening, then?",
+   "zh": "那你喜欢园艺吗？",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 7,
+   "t": 25.06,
+   "t2": 26.76,
+   "en": "Well, not really.",
+   "zh": "嗯，不太喜欢。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 8,
+   "t": 27.48,
+   "t2": 30.08,
+   "en": "I don’t know much about flowers and things.",
+   "zh": "我对花花草草之类的不太了解。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 9,
+   "t": 30.08,
+   "t2": 32.72,
+   "en": "But my sister loves them, don’t you, Gill?",
+   "zh": "不过我姐姐特别喜欢，是吧，吉尔？",
+   "conf": 0.875,
+   "src": "taa"
+  },
+  {
+   "i": 10,
+   "t": 33.5,
+   "t2": 34.38,
+   "en": "That’s right.",
+   "zh": "没错。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 11,
+   "t": 35.05,
+   "t2": 37.43,
+   "en": "And your flowers really look wonderful.",
+   "zh": "您的花看起来真美。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 12,
+   "t": 37.97,
+   "t2": 39.17,
+   "en": "I love your roses.",
+   "zh": "我很喜欢您的玫瑰。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 13,
+   "t": 40.39,
+   "t2": 41.57,
+   "en": "Thank you again.",
+   "zh": "再次谢谢你们。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 14,
+   "t": 42.17,
+   "t2": 44.41,
+   "en": "I do it all myself, you know.",
+   "zh": "告诉你们，这些都是我自己做的。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 15,
+   "t": 45.15,
+   "t2": 52.53,
+   "en": "My husband helped me before, but he can’t walk very well now, so I have to do it all.",
+   "zh": "以前我丈夫会帮我，可他现在走路不太方便，所以我只能一个人做。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 16,
+   "t": 53.37,
+   "t2": 54.89,
+   "en": "It’s a lot of work.",
+   "zh": "这活儿可真不少。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 17,
+   "t": 55.6,
+   "t2": 58.32,
+   "en": "I get very, very tired.",
+   "zh": "我常常累得不行。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 18,
+   "t": 58.32,
+   "t2": 61.64,
+   "en": "Well, we can help you – can’t we, James?",
+   "zh": "嗯，我们可以帮您——对吧，詹姆斯？",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 19,
+   "t": 62.38,
+   "t2": 65.46,
+   "en": "We’re in the middle of a game and I’m winning!",
+   "zh": "我们正玩到一半，而且我快赢了！",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 20,
+   "t": 66.28,
+   "t2": 67.64,
+   "en": "Maybe another day.",
+   "zh": "也许改天吧。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 21,
+   "t": 68.16,
+   "t2": 70.78,
+   "en": "We can finish our game later, James.",
+   "zh": "我们可以晚点再把游戏玩完，詹姆斯。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 22,
+   "t": 71.7,
+   "t2": 73.16,
+   "en": "What would you like us to do?",
+   "zh": "您希望我们做什么？",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 23,
+   "t": 75.31,
+   "t2": 77.83,
+   "en": "What nice people you are!",
+   "zh": "你们真是好孩子！",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 24,
+   "t": 80.08,
+   "t2": 85.96,
+   "en": "Well, perhaps you can help me move the table and chairs under that tree.",
+   "zh": "那也许你们可以帮我把桌椅搬到那棵树下。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 25,
+   "t": 86.66,
+   "t2": 89.88,
+   "en": "They’re in the sun at the moment and it’s very hot.",
+   "zh": "现在它们晒在太阳底下，太热了。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 26,
+   "t": 89.88,
+   "t2": 94.74,
+   "en": "But first, I just need to make a phone call and a cup of tea.",
+   "zh": "不过首先，我得打个电话，再泡杯茶。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 27,
+   "t": 95.12,
+   "t2": 96.3,
+   "en": "I’ll be back in a minute.",
+   "zh": "我马上回来。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 28,
+   "t": 96.94,
+   "t2": 97.64,
+   "en": "No problem.",
+   "zh": "没问题。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 29,
+   "t": 98.26,
+   "t2": 99.24,
+   "en": "We’re fine here.",
+   "zh": "我们在这儿挺好的。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 30,
+   "t": 100.45,
+   "t2": 100.83,
+   "en": "OK.",
+   "zh": "好的。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 31,
+   "t": 102.03,
+   "t2": 103.85,
+   "en": "Let’s move the table first.",
+   "zh": "我们先搬桌子吧。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 32,
+   "t": 104.31,
+   "t2": 105.51,
+   "en": "We can do that together.",
+   "zh": "我们一起搬就行。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 33,
+   "t": 106.21,
+   "t2": 109.84,
+   "en": "Then the chairs. moments later …",
+   "zh": "然后是椅子。片刻之后……",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 34,
+   "t": 112.04,
+   "t2": 114.68,
+   "en": "Oh, that’s fantastic.",
+   "zh": "哦，太棒了。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 35,
+   "t": 115.9,
+   "t2": 116.82,
+   "en": "Well done!",
+   "zh": "干得好！",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 36,
+   "t": 117.72,
+   "t2": 122.45,
+   "en": "Look, let me give you some money for some ice cream or chocolate.",
+   "zh": "来，我给你们点钱，去买冰淇淋或巧克力吧。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 37,
+   "t": 122.45,
+   "t2": 124.05,
+   "en": "To say thank you.",
+   "zh": "表示感谢。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 38,
+   "t": 124.86,
+   "t2": 125.82,
+   "en": "No, please.",
+   "zh": "不用了，真的。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 39,
+   "t": 126.26,
+   "t2": 127.32,
+   "en": "We’re happy to help.",
+   "zh": "我们很乐意帮忙。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 40,
+   "t": 127.32,
+   "t2": 128.65,
+   "en": "Come on, James.",
+   "zh": "走吧，詹姆斯。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 41,
+   "t": 129.47,
+   "t2": 129.85,
+   "en": "Bye!",
+   "zh": "再见！",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 42,
+   "t": 130.74,
+   "t2": 131.36,
+   "en": "How nice!",
+   "zh": "人真好！",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 43,
+   "t": 132.12,
+   "t2": 133.74,
+   "en": "She wanted to give us some money!",
+   "zh": "她还想给我们钱呢！",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 44,
+   "t": 134.16,
+   "t2": 134.68,
+   "en": "I know.",
+   "zh": "我知道。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 45,
+   "t": 135.48,
+   "t2": 137.14,
+   "en": "And I feel so good now.",
+   "zh": "而且我现在心里特别舒服。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 46,
+   "t": 137.78,
+   "t2": 139.98,
+   "en": "I don’t want ice cream, or chocolate, either.",
+   "zh": "我现在既不想吃冰淇淋，也不想吃巧克力。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 47,
+   "t": 140.6,
+   "t2": 141.68,
+   "en": "Her smile was enough.",
+   "zh": "她的微笑就够了。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 48,
+   "t": 142.18,
+   "t2": 142.74,
+   "en": "That’s right.",
+   "zh": "没错。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 49,
+   "t": 143.67,
+   "t2": 145.57,
+   "en": "But let’s get some ice cream anyway!",
+   "zh": "不过我们还是去买点冰淇淋吧！",
+   "conf": 1.0,
+   "src": "taa"
+  }
+ ]
+}

@@ -1,0 +1,362 @@
+{
+ "unit": "U9",
+ "passage_key": "u9_90",
+ "page": "p090",
+ "title": "Paying compliments",
+ "type": "口语",
+ "n_sent": 50,
+ "duration_s": 150.49,
+ "source": "Think 1 重建底座 06_TAA/字幕/对齐_p090.json；2026-12-05 口语上线；译文 R1–R4",
+ "sentences": [
+  {
+   "i": 0,
+   "start_s": 8.35,
+   "end_s": 9.19,
+   "dur_s": 0.84,
+   "text": "Excuse me."
+  },
+  {
+   "i": 1,
+   "start_s": 9.51,
+   "end_s": 11.11,
+   "dur_s": 1.6,
+   "text": "Can we get our ball, please?"
+  },
+  {
+   "i": 2,
+   "start_s": 11.89,
+   "end_s": 13.27,
+   "dur_s": 1.38,
+   "text": "Yes, of course."
+  },
+  {
+   "i": 3,
+   "start_s": 14.78,
+   "end_s": 16.78,
+   "dur_s": 2.0,
+   "text": "Oh, what a lovely garden!"
+  },
+  {
+   "i": 4,
+   "start_s": 17.68,
+   "end_s": 18.78,
+   "dur_s": 1.1,
+   "text": "Thank you."
+  },
+  {
+   "i": 5,
+   "start_s": 19.3,
+   "end_s": 20.9,
+   "dur_s": 1.6,
+   "text": "That’s a nice thing to say."
+  },
+  {
+   "i": 6,
+   "start_s": 21.96,
+   "end_s": 24.52,
+   "dur_s": 2.56,
+   "text": "Do you like gardening, then?"
+  },
+  {
+   "i": 7,
+   "start_s": 25.06,
+   "end_s": 26.76,
+   "dur_s": 1.7,
+   "text": "Well, not really."
+  },
+  {
+   "i": 8,
+   "start_s": 27.48,
+   "end_s": 30.08,
+   "dur_s": 2.6,
+   "text": "I don’t know much about flowers and things."
+  },
+  {
+   "i": 9,
+   "start_s": 30.08,
+   "end_s": 32.72,
+   "dur_s": 2.64,
+   "text": "But my sister loves them, don’t you, Gill?"
+  },
+  {
+   "i": 10,
+   "start_s": 33.5,
+   "end_s": 34.38,
+   "dur_s": 0.88,
+   "text": "That’s right."
+  },
+  {
+   "i": 11,
+   "start_s": 35.05,
+   "end_s": 37.43,
+   "dur_s": 2.38,
+   "text": "And your flowers really look wonderful."
+  },
+  {
+   "i": 12,
+   "start_s": 37.97,
+   "end_s": 39.17,
+   "dur_s": 1.2,
+   "text": "I love your roses."
+  },
+  {
+   "i": 13,
+   "start_s": 40.39,
+   "end_s": 41.57,
+   "dur_s": 1.18,
+   "text": "Thank you again."
+  },
+  {
+   "i": 14,
+   "start_s": 42.17,
+   "end_s": 44.41,
+   "dur_s": 2.24,
+   "text": "I do it all myself, you know."
+  },
+  {
+   "i": 15,
+   "start_s": 45.15,
+   "end_s": 52.53,
+   "dur_s": 7.38,
+   "text": "My husband helped me before, but he can’t walk very well now, so I have to do it all."
+  },
+  {
+   "i": 16,
+   "start_s": 53.37,
+   "end_s": 54.89,
+   "dur_s": 1.52,
+   "text": "It’s a lot of work."
+  },
+  {
+   "i": 17,
+   "start_s": 55.6,
+   "end_s": 58.32,
+   "dur_s": 2.72,
+   "text": "I get very, very tired."
+  },
+  {
+   "i": 18,
+   "start_s": 58.32,
+   "end_s": 61.64,
+   "dur_s": 3.32,
+   "text": "Well, we can help you – can’t we, James?"
+  },
+  {
+   "i": 19,
+   "start_s": 62.38,
+   "end_s": 65.46,
+   "dur_s": 3.08,
+   "text": "We’re in the middle of a game and I’m winning!"
+  },
+  {
+   "i": 20,
+   "start_s": 66.28,
+   "end_s": 67.64,
+   "dur_s": 1.36,
+   "text": "Maybe another day."
+  },
+  {
+   "i": 21,
+   "start_s": 68.16,
+   "end_s": 70.78,
+   "dur_s": 2.62,
+   "text": "We can finish our game later, James."
+  },
+  {
+   "i": 22,
+   "start_s": 71.7,
+   "end_s": 73.16,
+   "dur_s": 1.46,
+   "text": "What would you like us to do?"
+  },
+  {
+   "i": 23,
+   "start_s": 75.31,
+   "end_s": 77.83,
+   "dur_s": 2.52,
+   "text": "What nice people you are!"
+  },
+  {
+   "i": 24,
+   "start_s": 80.08,
+   "end_s": 85.96,
+   "dur_s": 5.88,
+   "text": "Well, perhaps you can help me move the table and chairs under that tree."
+  },
+  {
+   "i": 25,
+   "start_s": 86.66,
+   "end_s": 89.88,
+   "dur_s": 3.22,
+   "text": "They’re in the sun at the moment and it’s very hot."
+  },
+  {
+   "i": 26,
+   "start_s": 89.88,
+   "end_s": 94.74,
+   "dur_s": 4.86,
+   "text": "But first, I just need to make a phone call and a cup of tea."
+  },
+  {
+   "i": 27,
+   "start_s": 95.12,
+   "end_s": 96.3,
+   "dur_s": 1.18,
+   "text": "I’ll be back in a minute."
+  },
+  {
+   "i": 28,
+   "start_s": 96.94,
+   "end_s": 97.64,
+   "dur_s": 0.7,
+   "text": "No problem."
+  },
+  {
+   "i": 29,
+   "start_s": 98.26,
+   "end_s": 99.24,
+   "dur_s": 0.98,
+   "text": "We’re fine here."
+  },
+  {
+   "i": 30,
+   "start_s": 100.45,
+   "end_s": 100.83,
+   "dur_s": 0.38,
+   "text": "OK."
+  },
+  {
+   "i": 31,
+   "start_s": 102.03,
+   "end_s": 103.85,
+   "dur_s": 1.82,
+   "text": "Let’s move the table first."
+  },
+  {
+   "i": 32,
+   "start_s": 104.31,
+   "end_s": 105.51,
+   "dur_s": 1.2,
+   "text": "We can do that together."
+  },
+  {
+   "i": 33,
+   "start_s": 106.21,
+   "end_s": 109.84,
+   "dur_s": 3.63,
+   "text": "Then the chairs. moments later …"
+  },
+  {
+   "i": 34,
+   "start_s": 112.04,
+   "end_s": 114.68,
+   "dur_s": 2.64,
+   "text": "Oh, that’s fantastic."
+  },
+  {
+   "i": 35,
+   "start_s": 115.9,
+   "end_s": 116.82,
+   "dur_s": 0.92,
+   "text": "Well done!"
+  },
+  {
+   "i": 36,
+   "start_s": 117.72,
+   "end_s": 122.45,
+   "dur_s": 4.73,
+   "text": "Look, let me give you some money for some ice cream or chocolate."
+  },
+  {
+   "i": 37,
+   "start_s": 122.45,
+   "end_s": 124.05,
+   "dur_s": 1.6,
+   "text": "To say thank you."
+  },
+  {
+   "i": 38,
+   "start_s": 124.86,
+   "end_s": 125.82,
+   "dur_s": 0.96,
+   "text": "No, please."
+  },
+  {
+   "i": 39,
+   "start_s": 126.26,
+   "end_s": 127.32,
+   "dur_s": 1.06,
+   "text": "We’re happy to help."
+  },
+  {
+   "i": 40,
+   "start_s": 127.32,
+   "end_s": 128.65,
+   "dur_s": 1.33,
+   "text": "Come on, James."
+  },
+  {
+   "i": 41,
+   "start_s": 129.47,
+   "end_s": 129.85,
+   "dur_s": 0.38,
+   "text": "Bye!"
+  },
+  {
+   "i": 42,
+   "start_s": 130.74,
+   "end_s": 131.36,
+   "dur_s": 0.62,
+   "text": "How nice!"
+  },
+  {
+   "i": 43,
+   "start_s": 132.12,
+   "end_s": 133.74,
+   "dur_s": 1.62,
+   "text": "She wanted to give us some money!"
+  },
+  {
+   "i": 44,
+   "start_s": 134.16,
+   "end_s": 134.68,
+   "dur_s": 0.52,
+   "text": "I know."
+  },
+  {
+   "i": 45,
+   "start_s": 135.48,
+   "end_s": 137.14,
+   "dur_s": 1.66,
+   "text": "And I feel so good now."
+  },
+  {
+   "i": 46,
+   "start_s": 137.78,
+   "end_s": 139.98,
+   "dur_s": 2.2,
+   "text": "I don’t want ice cream, or chocolate, either."
+  },
+  {
+   "i": 47,
+   "start_s": 140.6,
+   "end_s": 141.68,
+   "dur_s": 1.08,
+   "text": "Her smile was enough."
+  },
+  {
+   "i": 48,
+   "start_s": 142.18,
+   "end_s": 142.74,
+   "dur_s": 0.56,
+   "text": "That’s right."
+  },
+  {
+   "i": 49,
+   "start_s": 143.67,
+   "end_s": 145.57,
+   "dur_s": 1.9,
+   "text": "But let’s get some ice cream anyway!"
+  }
+ ]
+}

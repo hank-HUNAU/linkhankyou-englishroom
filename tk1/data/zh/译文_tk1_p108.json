@@ -1,0 +1,245 @@
+{
+ "passage_key": "u11_108",
+ "page": "p108",
+ "unit": 11,
+ "standard": "course-sentence-translation R1–R4：一句一译；键取对齐原串；音译专名统一；儿童友好自然意译；舞台提示随所在句译出。",
+ "n_sent": 47,
+ "n_unique_keys": 47,
+ "entries": [
+  {
+   "i": 0,
+   "en": "Jessica, hi.",
+   "zh": "杰西卡，嗨。"
+  },
+  {
+   "i": 1,
+   "en": "Oh no!",
+   "zh": "哦不！"
+  },
+  {
+   "i": 2,
+   "en": "What happened to you?",
+   "zh": "你怎么了？"
+  },
+  {
+   "i": 3,
+   "en": "Hi, Luke.",
+   "zh": "嗨，卢克。"
+  },
+  {
+   "i": 4,
+   "en": "Oh, it’s so silly.",
+   "zh": "唉，太傻了。"
+  },
+  {
+   "i": 5,
+   "en": "Yesterday, I slipped and fell on the stairs at home.",
+   "zh": "昨天我在家里的楼梯上滑倒摔了一跤。"
+  },
+  {
+   "i": 6,
+   "en": "It was my own fault, of course.",
+   "zh": "当然，是我自己的错。"
+  },
+  {
+   "i": 7,
+   "en": "I mean, I was looking at my phone and not looking where I was going.",
+   "zh": "我是说，我光顾着看手机，没看路。"
+  },
+  {
+   "i": 8,
+   "en": "And now look.",
+   "zh": "现在你看看。"
+  },
+  {
+   "i": 9,
+   "en": "A broken leg.",
+   "zh": "腿摔断了。"
+  },
+  {
+   "i": 10,
+   "en": "Poor you!",
+   "zh": "你真可怜！"
+  },
+  {
+   "i": 11,
+   "en": "You’re lucky it wasn’t worse than that.",
+   "zh": "你很幸运，没比这更糟。"
+  },
+  {
+   "i": 12,
+   "en": "I know, you’re right.",
+   "zh": "我知道，你说得对。"
+  },
+  {
+   "i": 13,
+   "en": "But I’m so disappointed.",
+   "zh": "可我特别失望。"
+  },
+  {
+   "i": 14,
+   "en": "And angry, too.",
+   "zh": "还有点生气。"
+  },
+  {
+   "i": 15,
+   "en": "It’s our cup final match on Saturday, and now I can’t play.",
+   "zh": "周六是我们的杯赛决赛，现在我却不能上场了。"
+  },
+  {
+   "i": 16,
+   "en": "That’s a shame.",
+   "zh": "太遗憾了。"
+  },
+  {
+   "i": 17,
+   "en": "But hey, don’t be so hard on yourself.",
+   "zh": "不过嘿，别太责怪自己。"
+  },
+  {
+   "i": 18,
+   "en": "Everyone makes mistakes now and again.",
+   "zh": "每个人都会时不时犯错。"
+  },
+  {
+   "i": 19,
+   "en": "I suppose so.",
+   "zh": "大概吧。"
+  },
+  {
+   "i": 20,
+   "en": "But I’m really upset about it anyway.",
+   "zh": "可我还是很难过。"
+  },
+  {
+   "i": 21,
+   "en": "Listen.",
+   "zh": "听着。"
+  },
+  {
+   "i": 22,
+   "en": "I’ve got an idea.",
+   "zh": "我有个主意。"
+  },
+  {
+   "i": 23,
+   "en": "Can you wait here for a minute or two?",
+   "zh": "你能在这儿等我一两分钟吗？"
+  },
+  {
+   "i": 24,
+   "en": "Sure.",
+   "zh": "当然。"
+  },
+  {
+   "i": 25,
+   "en": "Whatever.",
+   "zh": "随便吧。"
+  },
+  {
+   "i": 26,
+   "en": "But what are you going to do?",
+   "zh": "可你要去做什么？"
+  },
+  {
+   "i": 27,
+   "en": "Wait and see! two minutes later …",
+   "zh": "等着瞧！两分钟后……"
+  },
+  {
+   "i": 28,
+   "en": "Right, done, all fixed.",
+   "zh": "好了，搞定了，都安排好了。"
+  },
+  {
+   "i": 29,
+   "en": "How about watching the FA Cup semi‒final on Sunday?",
+   "zh": "周日去看足总杯半决赛怎么样？"
+  },
+  {
+   "i": 30,
+   "en": "You know, the match in London.",
+   "zh": "就是伦敦的那场比赛。"
+  },
+  {
+   "i": 31,
+   "en": "Wembley.",
+   "zh": "温布利。"
+  },
+  {
+   "i": 32,
+   "en": "What, on TV somewhere?",
+   "zh": "什么，在电视上看？"
+  },
+  {
+   "i": 33,
+   "en": "No, the real thing.",
+   "zh": "不，是现场看。"
+  },
+  {
+   "i": 34,
+   "en": "My dad won three tickets to go and see it.",
+   "zh": "我爸爸赢了三张去现场看的票。"
+  },
+  {
+   "i": 35,
+   "en": "He says he can give me two.",
+   "zh": "他说可以给我两张。"
+  },
+  {
+   "i": 36,
+   "en": "So how about it?",
+   "zh": "所以怎么样？"
+  },
+  {
+   "i": 37,
+   "en": "Want to go with us?",
+   "zh": "想和我们一起去吗？"
+  },
+  {
+   "i": 38,
+   "en": "Seriously?",
+   "zh": "真的吗？"
+  },
+  {
+   "i": 39,
+   "en": "Luke, that’s brilliant!",
+   "zh": "卢克，太棒了！"
+  },
+  {
+   "i": 40,
+   "en": "I can’t wait!",
+   "zh": "我等不及了！"
+  },
+  {
+   "i": 41,
+   "en": "Thank you so much!",
+   "zh": "太谢谢你了！"
+  },
+  {
+   "i": 42,
+   "en": "No problem.",
+   "zh": "不客气。"
+  },
+  {
+   "i": 43,
+   "en": "Tell you what, though.",
+   "zh": "不过我跟你说哦。"
+  },
+  {
+   "i": 44,
+   "en": "What?",
+   "zh": "什么？"
+  },
+  {
+   "i": 45,
+   "en": "When we go into the stadium, don’t start looking at your phone, OK?",
+   "zh": "我们进球场的时候，别又开始看手机，好吗？"
+  },
+  {
+   "i": 46,
+   "en": "I don’t want you to fall again and break your other leg!",
+   "zh": "我可不想你再摔倒，把另一条腿也摔断！"
+  }
+ ]
+}

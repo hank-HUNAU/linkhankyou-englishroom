@@ -1,0 +1,255 @@
+{
+ "passage_key": "u7_72",
+ "page": "p072",
+ "unit": 7,
+ "standard": "course-sentence-translation R1–R4：一句一译；键取对齐原串；音译专名统一；儿童友好自然意译；舞台提示随所在句译出。",
+ "n_sent": 49,
+ "n_unique_keys": 49,
+ "entries": [
+  {
+   "i": 0,
+   "en": "All right, Mum?",
+   "zh": "妈妈，你还好吗？"
+  },
+  {
+   "i": 1,
+   "en": "No, not really, Ryan, I really need you to help me.",
+   "zh": "不太好，瑞恩，我真的需要你帮我。"
+  },
+  {
+   "i": 2,
+   "en": "Sorry, Mum?",
+   "zh": "妈妈，你说什么？"
+  },
+  {
+   "i": 3,
+   "en": "What did you say?",
+   "zh": "你刚才说什么？"
+  },
+  {
+   "i": 4,
+   "en": "I said I need some help, Ryan.",
+   "zh": "我说我需要帮忙，瑞恩。"
+  },
+  {
+   "i": 5,
+   "en": "There are so many things to do in this house.",
+   "zh": "这家里有太多事要做了。"
+  },
+  {
+   "i": 6,
+   "en": "Like what?",
+   "zh": "比如什么？"
+  },
+  {
+   "i": 7,
+   "en": "Well, this washing up, for a start.",
+   "zh": "嗯，先说这些要洗的碗碟吧。"
+  },
+  {
+   "i": 8,
+   "en": "Look at all this!",
+   "zh": "你看看这些！"
+  },
+  {
+   "i": 9,
+   "en": "It’s terrible.",
+   "zh": "真是糟透了。"
+  },
+  {
+   "i": 10,
+   "en": "So, can you do it for me before you go out, please?",
+   "zh": "所以，你出门前能帮我洗了吗？"
+  },
+  {
+   "i": 11,
+   "en": "No chance, Mum!",
+   "zh": "没门儿，妈妈！"
+  },
+  {
+   "i": 12,
+   "en": "I’m leaving soon and I’ve got lots of things to do.",
+   "zh": "我马上就要出门了，还有好多事要做。"
+  },
+  {
+   "i": 13,
+   "en": "I’m really busy, you know.",
+   "zh": "你知道的，我真的很忙。"
+  },
+  {
+   "i": 14,
+   "en": "What do you mean?",
+   "zh": "你是什么意思？"
+  },
+  {
+   "i": 15,
+   "en": "Well, homework and stuff.",
+   "zh": "嗯，作业什么的。"
+  },
+  {
+   "i": 16,
+   "en": "You know.",
+   "zh": "你懂的。"
+  },
+  {
+   "i": 17,
+   "en": "OK.",
+   "zh": "好吧。"
+  },
+  {
+   "i": 18,
+   "en": "Never mind.",
+   "zh": "没关系。"
+  },
+  {
+   "i": 19,
+   "en": "You don’t have to help me.",
+   "zh": "你不用帮我。"
+  },
+  {
+   "i": 20,
+   "en": "But I have to leave soon.",
+   "zh": "可我得马上走了。"
+  },
+  {
+   "i": 21,
+   "en": "I have a meeting with a new client.",
+   "zh": "我要和新客户开会。"
+  },
+  {
+   "i": 22,
+   "en": "I mustn’t be late.",
+   "zh": "我可不能迟到。"
+  },
+  {
+   "i": 23,
+   "en": "Oh, OK.",
+   "zh": "哦，好吧。"
+  },
+  {
+   "i": 24,
+   "en": "Sorry, Mum.",
+   "zh": "对不起，妈妈。"
+  },
+  {
+   "i": 25,
+   "en": "Don’t worry.",
+   "zh": "别担心。"
+  },
+  {
+   "i": 26,
+   "en": "I can do it.",
+   "zh": "我自己能做。"
+  },
+  {
+   "i": 27,
+   "en": "Leave it all to me, OK?",
+   "zh": "全都交给我，好吗？"
+  },
+  {
+   "i": 28,
+   "en": "Are you sure?",
+   "zh": "你确定吗？"
+  },
+  {
+   "i": 29,
+   "en": "Absolutely.",
+   "zh": "当然。"
+  },
+  {
+   "i": 30,
+   "en": "You go now and leave everything to me.",
+   "zh": "你现在就走，什么都交给我。"
+  },
+  {
+   "i": 31,
+   "en": "OK, thanks Ryan.",
+   "zh": "好，谢谢你，瑞恩。"
+  },
+  {
+   "i": 32,
+   "en": "You’re a good boy!",
+   "zh": "你真是个好孩子！"
+  },
+  {
+   "i": 33,
+   "en": "Bye!",
+   "zh": "再见！"
+  },
+  {
+   "i": 34,
+   "en": "OK, well it is a lot of washing up, and perhaps I should clean the kitchen, too.",
+   "zh": "好吧，碗碟确实很多，也许我还该把厨房也打扫一下。"
+  },
+  {
+   "i": 35,
+   "en": "But the game starts right now and there’s no TV in here.",
+   "zh": "可比赛马上就开始，而这里没有电视。"
+  },
+  {
+   "i": 36,
+   "en": "Hmm.",
+   "zh": "嗯。"
+  },
+  {
+   "i": 37,
+   "en": "Problem.",
+   "zh": "麻烦了。"
+  },
+  {
+   "i": 38,
+   "en": "Some creative thinking is needed.",
+   "zh": "得动点脑筋了。"
+  },
+  {
+   "i": 39,
+   "en": "Well, it’s easy of course.",
+   "zh": "嗯，当然很简单。"
+  },
+  {
+   "i": 40,
+   "en": "Get my phone.",
+   "zh": "把我的手机拿来。"
+  },
+  {
+   "i": 41,
+   "en": "Do live streaming of the game.",
+   "zh": "把比赛直播出去。"
+  },
+  {
+   "i": 42,
+   "en": "Put the phone next to the sink.",
+   "zh": "把手机放在水槽旁边。"
+  },
+  {
+   "i": 43,
+   "en": "And great!",
+   "zh": "然后就搞定！"
+  },
+  {
+   "i": 44,
+   "en": "Off we go.",
+   "zh": "开始啦。"
+  },
+  {
+   "i": 45,
+   "en": "And the game’s starting.",
+   "zh": "比赛开始了。"
+  },
+  {
+   "i": 46,
+   "en": "Come on United.",
+   "zh": "加油，联队！"
+  },
+  {
+   "i": 47,
+   "en": "Argh, no!",
+   "zh": "啊，不要！"
+  },
+  {
+   "i": 48,
+   "en": "That’s my new phone!",
+   "zh": "那是我的新手机！"
+  }
+ ]
+}

@@ -1,0 +1,299 @@
+{
+ "unit": "U5",
+ "passage_key": "u5_54",
+ "page": "p054",
+ "title": "Making and responding to suggestions",
+ "type": "口语",
+ "n_sent": 41,
+ "duration_s": 114.76,
+ "source": "Think 1 重建底座 06_TAA/字幕/对齐_p054.json；2026-12-05 口语上线；译文 R1–R4",
+ "sentences": [
+  {
+   "i": 0,
+   "start_s": 7.9,
+   "end_s": 8.9,
+   "dur_s": 1.0,
+   "text": "I’m tired."
+  },
+  {
+   "i": 1,
+   "start_s": 9.58,
+   "end_s": 10.8,
+   "dur_s": 1.22,
+   "text": "Let’s stop now, Mandy."
+  },
+  {
+   "i": 2,
+   "start_s": 11.26,
+   "end_s": 14.14,
+   "dur_s": 2.88,
+   "text": "I’m not so sure why we’re doing this, to be honest."
+  },
+  {
+   "i": 3,
+   "start_s": 14.54,
+   "end_s": 16.0,
+   "dur_s": 1.46,
+   "text": "You know why, John."
+  },
+  {
+   "i": 4,
+   "start_s": 16.8,
+   "end_s": 21.52,
+   "dur_s": 4.72,
+   "text": "We’re going to houses to sell these biscuits and the money goes to help homeless people."
+  },
+  {
+   "i": 5,
+   "start_s": 21.92,
+   "end_s": 22.36,
+   "dur_s": 0.44,
+   "text": "I know."
+  },
+  {
+   "i": 6,
+   "start_s": 23.51,
+   "end_s": 24.23,
+   "dur_s": 0.72,
+   "text": "Hang on!"
+  },
+  {
+   "i": 7,
+   "start_s": 24.99,
+   "end_s": 27.17,
+   "dur_s": 2.18,
+   "text": "This is Mrs Grundy’s house."
+  },
+  {
+   "i": 8,
+   "start_s": 27.97,
+   "end_s": 29.89,
+   "dur_s": 1.92,
+   "text": "Let’s not waste our time here."
+  },
+  {
+   "i": 9,
+   "start_s": 29.89,
+   "end_s": 32.29,
+   "dur_s": 2.4,
+   "text": "I don’t think she’ll give us any money."
+  },
+  {
+   "i": 10,
+   "start_s": 32.67,
+   "end_s": 34.21,
+   "dur_s": 1.54,
+   "text": "She’s really unfriendly."
+  },
+  {
+   "i": 11,
+   "start_s": 34.47,
+   "end_s": 35.37,
+   "dur_s": 0.9,
+   "text": "I know what you mean."
+  },
+  {
+   "i": 12,
+   "start_s": 35.87,
+   "end_s": 41.11,
+   "dur_s": 5.24,
+   "text": "Last week, she shouted at me and Ben because we were ‘being noisy’ in the street!"
+  },
+  {
+   "i": 13,
+   "start_s": 41.79,
+   "end_s": 43.71,
+   "dur_s": 1.92,
+   "text": "Maybe she’s just a bit lonely."
+  },
+  {
+   "i": 14,
+   "start_s": 44.27,
+   "end_s": 47.05,
+   "dur_s": 2.78,
+   "text": "I know, but it’s not really our problem."
+  },
+  {
+   "i": 15,
+   "start_s": 47.65,
+   "end_s": 48.13,
+   "dur_s": 0.48,
+   "text": "Come on."
+  },
+  {
+   "i": 16,
+   "start_s": 49.03,
+   "end_s": 49.46,
+   "dur_s": 0.43,
+   "text": "Hello!"
+  },
+  {
+   "i": 17,
+   "start_s": 50.46,
+   "end_s": 51.68,
+   "dur_s": 1.22,
+   "text": "Can I help you?"
+  },
+  {
+   "i": 18,
+   "start_s": 52.42,
+   "end_s": 53.72,
+   "dur_s": 1.3,
+   "text": "Um, hello."
+  },
+  {
+   "i": 19,
+   "start_s": 54.54,
+   "end_s": 58.76,
+   "dur_s": 4.22,
+   "text": "Well, we’re selling biscuits, to help homeless people."
+  },
+  {
+   "i": 20,
+   "start_s": 60.46,
+   "end_s": 61.88,
+   "dur_s": 1.42,
+   "text": "What a good idea."
+  },
+  {
+   "i": 21,
+   "start_s": 62.94,
+   "end_s": 64.26,
+   "dur_s": 1.32,
+   "text": "Can I buy some?"
+  },
+  {
+   "i": 22,
+   "start_s": 64.88,
+   "end_s": 66.18,
+   "dur_s": 1.3,
+   "text": "Erm … sure."
+  },
+  {
+   "i": 23,
+   "start_s": 67.06,
+   "end_s": 68.94,
+   "dur_s": 1.88,
+   "text": "They’re two pounds for a bag."
+  },
+  {
+   "i": 24,
+   "start_s": 69.8,
+   "end_s": 70.3,
+   "dur_s": 0.5,
+   "text": "OK."
+  },
+  {
+   "i": 25,
+   "start_s": 71.06,
+   "end_s": 72.84,
+   "dur_s": 1.78,
+   "text": "Give me two bags."
+  },
+  {
+   "i": 26,
+   "start_s": 73.64,
+   "end_s": 74.78,
+   "dur_s": 1.14,
+   "text": "And here’s ten pounds."
+  },
+  {
+   "i": 27,
+   "start_s": 75.8,
+   "end_s": 77.99,
+   "dur_s": 2.19,
+   "text": "Don’t worry about any change, though."
+  },
+  {
+   "i": 28,
+   "start_s": 78.39,
+   "end_s": 79.1,
+   "dur_s": 0.71,
+   "text": "Bye!"
+  },
+  {
+   "i": 29,
+   "start_s": 80.78,
+   "end_s": 81.7,
+   "dur_s": 0.92,
+   "text": "Wow."
+  },
+  {
+   "i": 30,
+   "start_s": 81.7,
+   "end_s": 85.86,
+   "dur_s": 4.16,
+   "text": "So, Mrs Grundy isn’t so unfriendly after all."
+  },
+  {
+   "i": 31,
+   "start_s": 86.36,
+   "end_s": 87.84,
+   "dur_s": 1.48,
+   "text": "I was completely wrong!"
+  },
+  {
+   "i": 32,
+   "start_s": 88.59,
+   "end_s": 89.95,
+   "dur_s": 1.36,
+   "text": "Yes, we were wrong."
+  },
+  {
+   "i": 33,
+   "start_s": 90.78,
+   "end_s": 92.04,
+   "dur_s": 1.26,
+   "text": "But it’s not a big deal."
+  },
+  {
+   "i": 34,
+   "start_s": 92.68,
+   "end_s": 94.28,
+   "dur_s": 1.6,
+   "text": "Anyway, that’s ten pounds."
+  },
+  {
+   "i": 35,
+   "start_s": 95.12,
+   "end_s": 96.42,
+   "dur_s": 1.3,
+   "text": "We could stop now!"
+  },
+  {
+   "i": 36,
+   "start_s": 96.96,
+   "end_s": 99.2,
+   "dur_s": 2.24,
+   "text": "I don’t think that’s a good idea, John."
+  },
+  {
+   "i": 37,
+   "start_s": 99.82,
+   "end_s": 101.76,
+   "dur_s": 1.94,
+   "text": "We’ve still got six bags to sell."
+  },
+  {
+   "i": 38,
+   "start_s": 102.82,
+   "end_s": 104.84,
+   "dur_s": 2.02,
+   "text": "Why don’t we do another six houses?"
+  },
+  {
+   "i": 39,
+   "start_s": 105.76,
+   "end_s": 107.9,
+   "dur_s": 2.14,
+   "text": "Then, how about playing tennis?"
+  },
+  {
+   "i": 40,
+   "start_s": 109.16,
+   "end_s": 109.9,
+   "dur_s": 0.74,
+   "text": "Great idea!"
+  }
+ ]
+}

@@ -1,0 +1,215 @@
+{
+ "passage_key": "u5_54",
+ "page": "p054",
+ "unit": 5,
+ "standard": "course-sentence-translation R1–R4：一句一译；键取对齐原串；音译专名统一；儿童友好自然意译；舞台提示随所在句译出。",
+ "n_sent": 41,
+ "n_unique_keys": 41,
+ "entries": [
+  {
+   "i": 0,
+   "en": "I’m tired.",
+   "zh": "我累了。"
+  },
+  {
+   "i": 1,
+   "en": "Let’s stop now, Mandy.",
+   "zh": "曼迪，我们现在停下来吧。"
+  },
+  {
+   "i": 2,
+   "en": "I’m not so sure why we’re doing this, to be honest.",
+   "zh": "说实话，我不太明白我们为什么要做这个。"
+  },
+  {
+   "i": 3,
+   "en": "You know why, John.",
+   "zh": "你知道为什么的，约翰。"
+  },
+  {
+   "i": 4,
+   "en": "We’re going to houses to sell these biscuits and the money goes to help homeless people.",
+   "zh": "我们挨家挨户卖饼干，钱是用来帮助无家可归的人的。"
+  },
+  {
+   "i": 5,
+   "en": "I know.",
+   "zh": "我知道。"
+  },
+  {
+   "i": 6,
+   "en": "Hang on!",
+   "zh": "等一下！"
+  },
+  {
+   "i": 7,
+   "en": "This is Mrs Grundy’s house.",
+   "zh": "这是格伦迪太太家。"
+  },
+  {
+   "i": 8,
+   "en": "Let’s not waste our time here.",
+   "zh": "我们别在这儿浪费时间了。"
+  },
+  {
+   "i": 9,
+   "en": "I don’t think she’ll give us any money.",
+   "zh": "我觉得她不会给我们钱的。"
+  },
+  {
+   "i": 10,
+   "en": "She’s really unfriendly.",
+   "zh": "她真的很不友好。"
+  },
+  {
+   "i": 11,
+   "en": "I know what you mean.",
+   "zh": "我明白你的意思。"
+  },
+  {
+   "i": 12,
+   "en": "Last week, she shouted at me and Ben because we were ‘being noisy’ in the street!",
+   "zh": "上周，就因为我和本在街上“太吵”，她冲我们大喊大叫！"
+  },
+  {
+   "i": 13,
+   "en": "Maybe she’s just a bit lonely.",
+   "zh": "也许她只是有点孤单。"
+  },
+  {
+   "i": 14,
+   "en": "I know, but it’s not really our problem.",
+   "zh": "我知道，不过这不太关我们的事。"
+  },
+  {
+   "i": 15,
+   "en": "Come on.",
+   "zh": "走吧。"
+  },
+  {
+   "i": 16,
+   "en": "Hello!",
+   "zh": "您好！"
+  },
+  {
+   "i": 17,
+   "en": "Can I help you?",
+   "zh": "需要帮忙吗？"
+  },
+  {
+   "i": 18,
+   "en": "Um, hello.",
+   "zh": "呃，您好。"
+  },
+  {
+   "i": 19,
+   "en": "Well, we’re selling biscuits, to help homeless people.",
+   "zh": "嗯，我们在卖饼干，为了帮助无家可归的人。"
+  },
+  {
+   "i": 20,
+   "en": "What a good idea.",
+   "zh": "真是个好主意。"
+  },
+  {
+   "i": 21,
+   "en": "Can I buy some?",
+   "zh": "我能买一些吗？"
+  },
+  {
+   "i": 22,
+   "en": "Erm … sure.",
+   "zh": "呃……当然可以。"
+  },
+  {
+   "i": 23,
+   "en": "They’re two pounds for a bag.",
+   "zh": "两英镑一袋。"
+  },
+  {
+   "i": 24,
+   "en": "OK.",
+   "zh": "好的。"
+  },
+  {
+   "i": 25,
+   "en": "Give me two bags.",
+   "zh": "给我来两袋。"
+  },
+  {
+   "i": 26,
+   "en": "And here’s ten pounds.",
+   "zh": "这是十英镑。"
+  },
+  {
+   "i": 27,
+   "en": "Don’t worry about any change, though.",
+   "zh": "不过不用找零了。"
+  },
+  {
+   "i": 28,
+   "en": "Bye!",
+   "zh": "再见！"
+  },
+  {
+   "i": 29,
+   "en": "Wow.",
+   "zh": "哇。"
+  },
+  {
+   "i": 30,
+   "en": "So, Mrs Grundy isn’t so unfriendly after all.",
+   "zh": "这么看来，格伦迪太太其实没那么不友好。"
+  },
+  {
+   "i": 31,
+   "en": "I was completely wrong!",
+   "zh": "我完全想错了！"
+  },
+  {
+   "i": 32,
+   "en": "Yes, we were wrong.",
+   "zh": "是啊，我们错了。"
+  },
+  {
+   "i": 33,
+   "en": "But it’s not a big deal.",
+   "zh": "不过没什么大不了的。"
+  },
+  {
+   "i": 34,
+   "en": "Anyway, that’s ten pounds.",
+   "zh": "不管怎样，我们有十英镑了。"
+  },
+  {
+   "i": 35,
+   "en": "We could stop now!",
+   "zh": "我们现在可以收工了！"
+  },
+  {
+   "i": 36,
+   "en": "I don’t think that’s a good idea, John.",
+   "zh": "我觉得这可不是个好主意，约翰。"
+  },
+  {
+   "i": 37,
+   "en": "We’ve still got six bags to sell.",
+   "zh": "我们还有六袋要卖呢。"
+  },
+  {
+   "i": 38,
+   "en": "Why don’t we do another six houses?",
+   "zh": "我们再去六户人家试试怎么样？"
+  },
+  {
+   "i": 39,
+   "en": "Then, how about playing tennis?",
+   "zh": "然后去打网球好不好？"
+  },
+  {
+   "i": 40,
+   "en": "Great idea!",
+   "zh": "好主意！"
+  }
+ ]
+}

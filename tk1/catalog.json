@@ -1,30 +1,32 @@
 {
-  "v": 1,
-  "updatedAt": "2026-11-21",
-  "note": "Think 1 按 Think F 站点数据契约重制的自洽子树（tk1/）；引擎沿用四阶段，数据层为 Think F 4 层格式。与根站独立命名空间，页码/音频全带 tk1_ 前缀。",
-  "codes": [
-    {
-      "code": "TK1F",
-      "add": ["tk1f"],
-      "note": "Think 1（Think F 数据格式版）课程码"
-    }
-  ],
-  "courses": [
-    {
-      "id": "tk1f",
-      "name": "Think 1 · Think F 数据版",
-      "short": "TK1F",
-      "tag": "Cambridge TH!NK",
-      "cover": "../covers/tk1_s.jpg",
-      "lessons": 42,
-      "ready": true,
-      "default": true,
-      "sizeMB": 0,
-      "desc": "7 课 ready（U1 三篇 + U2 四篇）· 按 Think F 4 层数据契约重制 · 盲听/跟读/精听/复述",
-      "dataPat": "data/L/{ID}.json",
-      "audioPat": "assets/tk1_{ID}.mp3",
-      "pad": 2,
-      "note": "{ID}=课号 U1-1..U2-4；本课数据仍用原 data/L（含 zh），归档层/timeline/字幕/音频为 tk1_ 前缀 Think F 格式"
-    }
-  ]
+ "v": 1,
+ "updatedAt": "2026-12-05",
+ "note": "Think 1 按 Think F 站点数据契约重制的自洽子树（tk1/）；引擎沿用四阶段，数据层为 Think F 4 层格式。与根站独立命名空间，页码/音频全带 tk1_ 前缀。",
+ "codes": [
+  {
+   "code": "TK1F",
+   "add": [
+    "tk1f"
+   ],
+   "note": "Think 1（Think F 数据格式版）课程码"
+  }
+ ],
+ "courses": [
+  {
+   "id": "tk1f",
+   "name": "Think 1 · Think F 数据版",
+   "short": "TK1F",
+   "tag": "Cambridge TH!NK",
+   "cover": "../covers/tk1_s.jpg",
+   "lessons": 48,
+   "ready": true,
+   "default": true,
+   "sizeMB": 0,
+   "desc": "48 课（12 单元 × 4）· 42 篇阅读/听力/文化 + 6 篇口语 · 按 Think F 4 层数据契约",
+   "dataPat": "data/L/{ID}.json",
+   "audioPat": "assets/tk1_{ID}.mp3",
+   "pad": 2,
+   "note": "{ID}=课号 U1-1..U12-4；口语为 U1/U3/U5/U7/U9/U11 的 U*-4"
+  }
+ ]
 }

@@ -1,0 +1,411 @@
+{
+ "id": "SB_u03_p036_t09",
+ "no": 3.04,
+ "title": "Apologising",
+ "titleZh": "",
+ "audio": "assets/tk1_p036.mp3",
+ "duration": 97.8,
+ "question": null,
+ "unit": 3,
+ "part": "口语",
+ "bookPage": "p036",
+ "srcKey": "SB_u03_p036_t09",
+ "sentences": [
+  {
+   "i": 0,
+   "t": 8.33,
+   "t2": 8.97,
+   "en": "Hi, Jordan!",
+   "zh": "嗨，乔丹！",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 1,
+   "t": 9.69,
+   "t2": 10.25,
+   "en": "I’m home.",
+   "zh": "我回来了。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 2,
+   "t": 10.81,
+   "t2": 11.33,
+   "en": "Hi, Dad!",
+   "zh": "嗨，爸爸！",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 3,
+   "t": 12.1,
+   "t2": 13.16,
+   "en": "So, what are you doing?",
+   "zh": "那么，你在做什么？",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 4,
+   "t": 13.78,
+   "t2": 16.76,
+   "en": "I’m making pizza – for me and my friends.",
+   "zh": "我在做披萨——给我和我的朋友们。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 5,
+   "t": 17.1,
+   "t2": 17.6,
+   "en": "Hmmm …",
+   "zh": "嗯……",
+   "conf": 0.0,
+   "src": "taa"
+  },
+  {
+   "i": 6,
+   "t": 18.0,
+   "t2": 18.92,
+   "en": "What about me?",
+   "zh": "那我呢？",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 7,
+   "t": 19.6,
+   "t2": 22.52,
+   "en": "I’m really sorry, Dad, it’s just for us.",
+   "zh": "真的很抱歉，爸爸，这份只够我们吃。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 8,
+   "t": 22.8,
+   "t2": 23.54,
+   "en": "Oh right.",
+   "zh": "哦，这样啊。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 9,
+   "t": 24.54,
+   "t2": 26.48,
+   "en": "Look at this kitchen!",
+   "zh": "你看看这厨房！",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 10,
+   "t": 27.54,
+   "t2": 28.46,
+   "en": "What a mess!",
+   "zh": "真是一团糟！",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 11,
+   "t": 29.22,
+   "t2": 30.36,
+   "en": "Sorry, Dad.",
+   "zh": "对不起，爸爸。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 12,
+   "t": 30.94,
+   "t2": 31.8,
+   "en": "But don’t worry.",
+   "zh": "不过别担心。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 13,
+   "t": 31.8,
+   "t2": 33.44,
+   "en": "I’m finishing now!",
+   "zh": "我马上就弄好了！",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 14,
+   "t": 33.84,
+   "t2": 34.64,
+   "en": "OK then.",
+   "zh": "那好吧。",
+   "conf": 0.5,
+   "src": "taa"
+  },
+  {
+   "i": 15,
+   "t": 35.32,
+   "t2": 37.18,
+   "en": "Now, how can I help?",
+   "zh": "那我来帮点什么？",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 16,
+   "t": 37.64,
+   "t2": 39.24,
+   "en": "Actually, I’m OK.",
+   "zh": "其实我自己可以。",
+   "conf": 0.667,
+   "src": "taa"
+  },
+  {
+   "i": 17,
+   "t": 39.84,
+   "t2": 40.99,
+   "en": "It’s just a pizza.",
+   "zh": "不过是个披萨而已。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 18,
+   "t": 41.8,
+   "t2": 42.48,
+   "en": "Onion?",
+   "zh": "要洋葱吗？",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 19,
+   "t": 43.44,
+   "t2": 44.36,
+   "en": "Red pepper?",
+   "zh": "红椒呢？",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 20,
+   "t": 45.0,
+   "t2": 45.74,
+   "en": "Just that?",
+   "zh": "就这些？",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 21,
+   "t": 46.32,
+   "t2": 48.96,
+   "en": "We can make that better, I’m sure.",
+   "zh": "我敢肯定，我们能做得更好。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 22,
+   "t": 49.44,
+   "t2": 49.92,
+   "en": "Really?",
+   "zh": "真的吗？",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 23,
+   "t": 50.67,
+   "t2": 52.37,
+   "en": "Let’s add a couple of mushrooms.",
+   "zh": "我们加几个蘑菇吧。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 24,
+   "t": 53.9,
+   "t2": 54.58,
+   "en": "There we are.",
+   "zh": "好了。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 25,
+   "t": 55.0,
+   "t2": 56.76,
+   "en": "But I don’t like mushrooms.",
+   "zh": "可我不喜欢蘑菇。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 26,
+   "t": 57.16,
+   "t2": 57.82,
+   "en": "So what?",
+   "zh": "那又怎样？",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 27,
+   "t": 58.44,
+   "t2": 59.9,
+   "en": "You can always take them off.",
+   "zh": "你随时可以把它们挑出来。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 28,
+   "t": 60.66,
+   "t2": 63.12,
+   "en": "I think you need some chilli pepper as well.",
+   "zh": "我觉得你还需要加点辣椒。",
+   "conf": 0.889,
+   "src": "taa"
+  },
+  {
+   "i": 29,
+   "t": 63.68,
+   "t2": 65.22,
+   "en": "Dad, stop it.",
+   "zh": "爸爸，别加了。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 30,
+   "t": 66.28,
+   "t2": 67.34,
+   "en": "It’s horrible.",
+   "zh": "太难吃了。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 31,
+   "t": 68.3,
+   "t2": 69.1,
+   "en": "Thanks a lot.",
+   "zh": "可真是谢谢你了。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 32,
+   "t": 69.64,
+   "t2": 71.08,
+   "en": "Are you upset with me?",
+   "zh": "你生我的气了？",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 33,
+   "t": 72.16,
+   "t2": 73.24,
+   "en": "Now I feel bad.",
+   "zh": "现在我心里不好受了。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 34,
+   "t": 74.0,
+   "t2": 75.68,
+   "en": "I just wanted to help.",
+   "zh": "我只是想帮忙。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 35,
+   "t": 76.28,
+   "t2": 77.12,
+   "en": "Don’t worry, Dad.",
+   "zh": "别担心，爸爸。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 36,
+   "t": 77.82,
+   "t2": 79.66,
+   "en": "We can just eat crisps.",
+   "zh": "我们吃薯片就行了。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 37,
+   "t": 79.98,
+   "t2": 80.8,
+   "en": "No, you can’t.",
+   "zh": "不行，不能那么吃。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 38,
+   "t": 81.39,
+   "t2": 82.73,
+   "en": "You can eat pizza.",
+   "zh": "你们可以吃披萨。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 39,
+   "t": 83.86,
+   "t2": 86.18,
+   "en": "Get me the phone and I’ll order one.",
+   "zh": "把电话递给我，我订一个。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 40,
+   "t": 86.92,
+   "t2": 88.0,
+   "en": "Ice cream, too!",
+   "zh": "还要冰淇淋！",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 41,
+   "t": 88.68,
+   "t2": 89.54,
+   "en": "Really, Dad?",
+   "zh": "真的吗，爸爸？",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 42,
+   "t": 90.1,
+   "t2": 90.58,
+   "en": "Thanks!",
+   "zh": "谢谢！",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 43,
+   "t": 91.32,
+   "t2": 93.28,
+   "en": "And I can eat this one here!",
+   "zh": "还有，这个我可以自己吃！",
+   "conf": 1.0,
+   "src": "taa"
+  }
+ ]
+}

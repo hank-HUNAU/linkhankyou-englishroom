@@ -1,5 +1,5 @@
 {
- "note": "Think 1 题库（U1/U2 7 课）· 100% 教师用书书内答案。完整版 L1 TB p25-40 + Unit 2 教师用书 PDF；答案行经版面坐标还原（_tk1_tb_u1u2_layout.txt）。题型：tf / choice / match。answer 行在文字层丢失的题不收（p016 Ex2-4 待精读补）。用户名保留原串。",
+ "note": "Think 1 题库 · 100% 教师用书书内答案。42 篇阅读/听力/文化共 449 题；6 篇口语 Developing Speaking 无客观答案键，设空题数组并留痕，不臆造题目。",
  "p012": {
   "title": "Quiz: Do you enjoy life?",
   "src": "书内答案 TB p26（SB p13 Ex6）：a7 b5 c4 d3 e6 f1 g2",
@@ -5138,5 +5138,35 @@
     "src": "book U12TB T116 Ex2 = C Indonesia"
    }
   ]
+ },
+ "p018": {
+  "title": "Talking about free time activities",
+  "src": "TB p018 Developing Speaking 无客观答案键；本题库仅收书内明确答案，口语篇不收题（2026-12-05 上线说明）",
+  "quiz": []
+ },
+ "p036": {
+  "title": "Apologising",
+  "src": "TB p036 Developing Speaking 无客观答案键；本题库仅收书内明确答案，口语篇不收题（2026-12-05 上线说明）",
+  "quiz": []
+ },
+ "p054": {
+  "title": "Making and responding to suggestions",
+  "src": "TB p054 Developing Speaking 无客观答案键；本题库仅收书内明确答案，口语篇不收题（2026-12-05 上线说明）",
+  "quiz": []
+ },
+ "p072": {
+  "title": "Asking for repetition and clarification",
+  "src": "TB p072 Developing Speaking 无客观答案键；本题库仅收书内明确答案，口语篇不收题（2026-12-05 上线说明）",
+  "quiz": []
+ },
+ "p090": {
+  "title": "Paying compliments",
+  "src": "TB p090 Developing Speaking 无客观答案键；本题库仅收书内明确答案，口语篇不收题（2026-12-05 上线说明）",
+  "quiz": []
+ },
+ "p108": {
+  "title": "Sympathising with people",
+  "src": "TB p108 Developing Speaking 无客观答案键；本题库仅收书内明确答案，口语篇不收题（2026-12-05 上线说明）",
+  "quiz": []
  }
 }

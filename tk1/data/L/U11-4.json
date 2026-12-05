@@ -1,0 +1,438 @@
+{
+ "id": "SB_u11_p108_t08",
+ "no": 11.04,
+ "title": "Sympathising with people",
+ "titleZh": "",
+ "audio": "assets/tk1_p108.mp3",
+ "duration": 119.77,
+ "question": null,
+ "unit": 11,
+ "part": "口语",
+ "bookPage": "p108",
+ "srcKey": "SB_u11_p108_t08",
+ "sentences": [
+  {
+   "i": 0,
+   "t": 10.24,
+   "t2": 11.58,
+   "en": "Jessica, hi.",
+   "zh": "杰西卡，嗨。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 1,
+   "t": 12.26,
+   "t2": 13.16,
+   "en": "Oh no!",
+   "zh": "哦不！",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 2,
+   "t": 13.64,
+   "t2": 14.88,
+   "en": "What happened to you?",
+   "zh": "你怎么了？",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 3,
+   "t": 15.32,
+   "t2": 15.96,
+   "en": "Hi, Luke.",
+   "zh": "嗨，卢克。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 4,
+   "t": 16.52,
+   "t2": 17.98,
+   "en": "Oh, it’s so silly.",
+   "zh": "唉，太傻了。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 5,
+   "t": 18.7,
+   "t2": 21.7,
+   "en": "Yesterday, I slipped and fell on the stairs at home.",
+   "zh": "昨天我在家里的楼梯上滑倒摔了一跤。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 6,
+   "t": 22.34,
+   "t2": 24.0,
+   "en": "It was my own fault, of course.",
+   "zh": "当然，是我自己的错。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 7,
+   "t": 24.7,
+   "t2": 28.62,
+   "en": "I mean, I was looking at my phone and not looking where I was going.",
+   "zh": "我是说，我光顾着看手机，没看路。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 8,
+   "t": 29.18,
+   "t2": 30.0,
+   "en": "And now look.",
+   "zh": "现在你看看。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 9,
+   "t": 30.56,
+   "t2": 31.6,
+   "en": "A broken leg.",
+   "zh": "腿摔断了。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 10,
+   "t": 31.6,
+   "t2": 33.02,
+   "en": "Poor you!",
+   "zh": "你真可怜！",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 11,
+   "t": 33.72,
+   "t2": 36.02,
+   "en": "You’re lucky it wasn’t worse than that.",
+   "zh": "你很幸运，没比这更糟。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 12,
+   "t": 36.36,
+   "t2": 37.76,
+   "en": "I know, you’re right.",
+   "zh": "我知道，你说得对。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 13,
+   "t": 38.44,
+   "t2": 39.96,
+   "en": "But I’m so disappointed.",
+   "zh": "可我特别失望。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 14,
+   "t": 40.78,
+   "t2": 41.8,
+   "en": "And angry, too.",
+   "zh": "还有点生气。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 15,
+   "t": 42.42,
+   "t2": 46.32,
+   "en": "It’s our cup final match on Saturday, and now I can’t play.",
+   "zh": "周六是我们的杯赛决赛，现在我却不能上场了。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 16,
+   "t": 46.7,
+   "t2": 47.8,
+   "en": "That’s a shame.",
+   "zh": "太遗憾了。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 17,
+   "t": 48.44,
+   "t2": 50.6,
+   "en": "But hey, don’t be so hard on yourself.",
+   "zh": "不过嘿，别太责怪自己。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 18,
+   "t": 51.2,
+   "t2": 53.32,
+   "en": "Everyone makes mistakes now and again.",
+   "zh": "每个人都会时不时犯错。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 19,
+   "t": 53.68,
+   "t2": 54.82,
+   "en": "I suppose so.",
+   "zh": "大概吧。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 20,
+   "t": 55.43,
+   "t2": 57.53,
+   "en": "But I’m really upset about it anyway.",
+   "zh": "可我还是很难过。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 21,
+   "t": 58.29,
+   "t2": 58.71,
+   "en": "Listen.",
+   "zh": "听着。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 22,
+   "t": 59.41,
+   "t2": 60.31,
+   "en": "I’ve got an idea.",
+   "zh": "我有个主意。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 23,
+   "t": 60.89,
+   "t2": 63.41,
+   "en": "Can you wait here for a minute or two?",
+   "zh": "你能在这儿等我一两分钟吗？",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 24,
+   "t": 63.77,
+   "t2": 64.17,
+   "en": "Sure.",
+   "zh": "当然。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 25,
+   "t": 64.53,
+   "t2": 64.95,
+   "en": "Whatever.",
+   "zh": "随便吧。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 26,
+   "t": 65.63,
+   "t2": 67.57,
+   "en": "But what are you going to do?",
+   "zh": "可你要去做什么？",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 27,
+   "t": 68.01,
+   "t2": 71.47,
+   "en": "Wait and see! two minutes later …",
+   "zh": "等着瞧！两分钟后……",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 28,
+   "t": 72.63,
+   "t2": 74.58,
+   "en": "Right, done, all fixed.",
+   "zh": "好了，搞定了，都安排好了。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 29,
+   "t": 75.34,
+   "t2": 79.62,
+   "en": "How about watching the FA Cup semi‒final on Sunday?",
+   "zh": "周日去看足总杯半决赛怎么样？",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 30,
+   "t": 80.28,
+   "t2": 81.78,
+   "en": "You know, the match in London.",
+   "zh": "就是伦敦的那场比赛。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 31,
+   "t": 82.3,
+   "t2": 82.84,
+   "en": "Wembley.",
+   "zh": "温布利。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 32,
+   "t": 83.04,
+   "t2": 84.64,
+   "en": "What, on TV somewhere?",
+   "zh": "什么，在电视上看？",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 33,
+   "t": 84.64,
+   "t2": 86.86,
+   "en": "No, the real thing.",
+   "zh": "不，是现场看。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 34,
+   "t": 87.62,
+   "t2": 90.64,
+   "en": "My dad won three tickets to go and see it.",
+   "zh": "我爸爸赢了三张去现场看的票。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 35,
+   "t": 91.02,
+   "t2": 93.0,
+   "en": "He says he can give me two.",
+   "zh": "他说可以给我两张。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 36,
+   "t": 93.54,
+   "t2": 95.16,
+   "en": "So how about it?",
+   "zh": "所以怎么样？",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 37,
+   "t": 95.66,
+   "t2": 96.64,
+   "en": "Want to go with us?",
+   "zh": "想和我们一起去吗？",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 38,
+   "t": 97.02,
+   "t2": 97.54,
+   "en": "Seriously?",
+   "zh": "真的吗？",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 39,
+   "t": 98.42,
+   "t2": 100.02,
+   "en": "Luke, that’s brilliant!",
+   "zh": "卢克，太棒了！",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 40,
+   "t": 100.78,
+   "t2": 101.58,
+   "en": "I can’t wait!",
+   "zh": "我等不及了！",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 41,
+   "t": 102.04,
+   "t2": 103.32,
+   "en": "Thank you so much!",
+   "zh": "太谢谢你了！",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 42,
+   "t": 103.62,
+   "t2": 104.3,
+   "en": "No problem.",
+   "zh": "不客气。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 43,
+   "t": 104.96,
+   "t2": 105.86,
+   "en": "Tell you what, though.",
+   "zh": "不过我跟你说哦。",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 44,
+   "t": 106.28,
+   "t2": 106.62,
+   "en": "What?",
+   "zh": "什么？",
+   "conf": 1.0,
+   "src": "taa"
+  },
+  {
+   "i": 45,
+   "t": 107.14,
+   "t2": 111.88,
+   "en": "When we go into the stadium, don’t start looking at your phone, OK?",
+   "zh": "我们进球场的时候，别又开始看手机，好吗？",
+   "conf": 0.923,
+   "src": "taa"
+  },
+  {
+   "i": 46,
+   "t": 111.88,
+   "t2": 115.82,
+   "en": "I don’t want you to fall again and break your other leg!",
+   "zh": "我可不想你再摔倒，把另一条腿也摔断！",
+   "conf": 1.0,
+   "src": "taa"
+  }
+ ]
+}

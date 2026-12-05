@@ -1,6 +1,6 @@
 {
  "schema": "tk1_tfdata_adapt_v1",
- "source": "think1-echoloop 7 ready + U3 3 + U4 4 + U5 3 + U6 4 + U7 3 + U8 4 + U9 3 + U10 4 + U11 3 + U12 4 增量课",
+ "source": "Think 1 42 课 + 重建底座 6 篇口语（2026-12-05 上线，timeline 48 篇 1634 句）",
  "authority": {
   "timeline_text": "alignment/<srcKey>.json",
   "zh": "data/zh/英中句对齐_pXXX_*.json（按 en 原串 join）",
@@ -754,6 +754,120 @@
    "n_sent": 29,
    "n_zh": 29,
    "audio_md5": "3839b5daa381509bfa3600e44ecd4f0d",
+   "gates": {
+    "G1_sent_count": true,
+    "G2_timeline_exact": true,
+    "G3_text_exact": true,
+    "G3_zh_complete": true,
+    "G4_audio_md5": true,
+    "G5_namespace": true
+   }
+  },
+  {
+   "lid": "U1-4",
+   "srcKey": "SB_u01_p018_t06",
+   "page": "p018",
+   "key": "u1_18",
+   "board": "口语",
+   "n_sent": 41,
+   "n_zh": 41,
+   "audio_md5": "4d2b91c021a3758e29e516a05794f020",
+   "source": "重建底座 06_TAA/字幕 + 译文表_口语_20261205；2026-12-05 上线",
+   "gates": {
+    "G1_sent_count": true,
+    "G2_timeline_exact": true,
+    "G3_text_exact": true,
+    "G3_zh_complete": true,
+    "G4_audio_md5": true,
+    "G5_namespace": true
+   }
+  },
+  {
+   "lid": "U3-4",
+   "srcKey": "SB_u03_p036_t09",
+   "page": "p036",
+   "key": "u3_36",
+   "board": "口语",
+   "n_sent": 44,
+   "n_zh": 44,
+   "audio_md5": "de168be1f939bc2db1c1272053c1ab11",
+   "source": "重建底座 06_TAA/字幕 + 译文表_口语_20261205；2026-12-05 上线",
+   "gates": {
+    "G1_sent_count": true,
+    "G2_timeline_exact": true,
+    "G3_text_exact": true,
+    "G3_zh_complete": true,
+    "G4_audio_md5": true,
+    "G5_namespace": true
+   }
+  },
+  {
+   "lid": "U5-4",
+   "srcKey": "SB_u05_p054_t08",
+   "page": "p054",
+   "key": "u5_54",
+   "board": "口语",
+   "n_sent": 41,
+   "n_zh": 41,
+   "audio_md5": "6f998a72b6988bb0bb3568026ffb899c",
+   "source": "重建底座 06_TAA/字幕 + 译文表_口语_20261205；2026-12-05 上线",
+   "gates": {
+    "G1_sent_count": true,
+    "G2_timeline_exact": true,
+    "G3_text_exact": true,
+    "G3_zh_complete": true,
+    "G4_audio_md5": true,
+    "G5_namespace": true
+   }
+  },
+  {
+   "lid": "U7-4",
+   "srcKey": "SB_u07_p072_t10",
+   "page": "p072",
+   "key": "u7_72",
+   "board": "口语",
+   "n_sent": 49,
+   "n_zh": 49,
+   "audio_md5": "44c30ffb20b45a8359a04782c4f59b79",
+   "source": "重建底座 06_TAA/字幕 + 译文表_口语_20261205；2026-12-05 上线",
+   "gates": {
+    "G1_sent_count": true,
+    "G2_timeline_exact": true,
+    "G3_text_exact": true,
+    "G3_zh_complete": true,
+    "G4_audio_md5": true,
+    "G5_namespace": true
+   }
+  },
+  {
+   "lid": "U9-4",
+   "srcKey": "SB_u09_p090_t08",
+   "page": "p090",
+   "key": "u9_90",
+   "board": "口语",
+   "n_sent": 50,
+   "n_zh": 50,
+   "audio_md5": "7fe1bfa34d49390603df06f8f982a50a",
+   "source": "重建底座 06_TAA/字幕 + 译文表_口语_20261205；2026-12-05 上线",
+   "gates": {
+    "G1_sent_count": true,
+    "G2_timeline_exact": true,
+    "G3_text_exact": true,
+    "G3_zh_complete": true,
+    "G4_audio_md5": true,
+    "G5_namespace": true
+   }
+  },
+  {
+   "lid": "U11-4",
+   "srcKey": "SB_u11_p108_t08",
+   "page": "p108",
+   "key": "u11_108",
+   "board": "口语",
+   "n_sent": 47,
+   "n_zh": 47,
+   "audio_md5": "c3465fd158304ca9986c015da98c5747",
+   "source": "重建底座 06_TAA/字幕 + 译文表_口语_20261205；2026-12-05 上线",
    "gates": {
     "G1_sent_count": true,
     "G2_timeline_exact": true,

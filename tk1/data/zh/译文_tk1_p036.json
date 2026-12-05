@@ -1,0 +1,230 @@
+{
+ "passage_key": "u3_36",
+ "page": "p036",
+ "unit": 3,
+ "standard": "course-sentence-translation R1–R4：一句一译；键取对齐原串；音译专名统一；儿童友好自然意译；舞台提示随所在句译出。",
+ "n_sent": 44,
+ "n_unique_keys": 44,
+ "entries": [
+  {
+   "i": 0,
+   "en": "Hi, Jordan!",
+   "zh": "嗨，乔丹！"
+  },
+  {
+   "i": 1,
+   "en": "I’m home.",
+   "zh": "我回来了。"
+  },
+  {
+   "i": 2,
+   "en": "Hi, Dad!",
+   "zh": "嗨，爸爸！"
+  },
+  {
+   "i": 3,
+   "en": "So, what are you doing?",
+   "zh": "那么，你在做什么？"
+  },
+  {
+   "i": 4,
+   "en": "I’m making pizza – for me and my friends.",
+   "zh": "我在做披萨——给我和我的朋友们。"
+  },
+  {
+   "i": 5,
+   "en": "Hmmm …",
+   "zh": "嗯……"
+  },
+  {
+   "i": 6,
+   "en": "What about me?",
+   "zh": "那我呢？"
+  },
+  {
+   "i": 7,
+   "en": "I’m really sorry, Dad, it’s just for us.",
+   "zh": "真的很抱歉，爸爸，这份只够我们吃。"
+  },
+  {
+   "i": 8,
+   "en": "Oh right.",
+   "zh": "哦，这样啊。"
+  },
+  {
+   "i": 9,
+   "en": "Look at this kitchen!",
+   "zh": "你看看这厨房！"
+  },
+  {
+   "i": 10,
+   "en": "What a mess!",
+   "zh": "真是一团糟！"
+  },
+  {
+   "i": 11,
+   "en": "Sorry, Dad.",
+   "zh": "对不起，爸爸。"
+  },
+  {
+   "i": 12,
+   "en": "But don’t worry.",
+   "zh": "不过别担心。"
+  },
+  {
+   "i": 13,
+   "en": "I’m finishing now!",
+   "zh": "我马上就弄好了！"
+  },
+  {
+   "i": 14,
+   "en": "OK then.",
+   "zh": "那好吧。"
+  },
+  {
+   "i": 15,
+   "en": "Now, how can I help?",
+   "zh": "那我来帮点什么？"
+  },
+  {
+   "i": 16,
+   "en": "Actually, I’m OK.",
+   "zh": "其实我自己可以。"
+  },
+  {
+   "i": 17,
+   "en": "It’s just a pizza.",
+   "zh": "不过是个披萨而已。"
+  },
+  {
+   "i": 18,
+   "en": "Onion?",
+   "zh": "要洋葱吗？"
+  },
+  {
+   "i": 19,
+   "en": "Red pepper?",
+   "zh": "红椒呢？"
+  },
+  {
+   "i": 20,
+   "en": "Just that?",
+   "zh": "就这些？"
+  },
+  {
+   "i": 21,
+   "en": "We can make that better, I’m sure.",
+   "zh": "我敢肯定，我们能做得更好。"
+  },
+  {
+   "i": 22,
+   "en": "Really?",
+   "zh": "真的吗？"
+  },
+  {
+   "i": 23,
+   "en": "Let’s add a couple of mushrooms.",
+   "zh": "我们加几个蘑菇吧。"
+  },
+  {
+   "i": 24,
+   "en": "There we are.",
+   "zh": "好了。"
+  },
+  {
+   "i": 25,
+   "en": "But I don’t like mushrooms.",
+   "zh": "可我不喜欢蘑菇。"
+  },
+  {
+   "i": 26,
+   "en": "So what?",
+   "zh": "那又怎样？"
+  },
+  {
+   "i": 27,
+   "en": "You can always take them off.",
+   "zh": "你随时可以把它们挑出来。"
+  },
+  {
+   "i": 28,
+   "en": "I think you need some chilli pepper as well.",
+   "zh": "我觉得你还需要加点辣椒。"
+  },
+  {
+   "i": 29,
+   "en": "Dad, stop it.",
+   "zh": "爸爸，别加了。"
+  },
+  {
+   "i": 30,
+   "en": "It’s horrible.",
+   "zh": "太难吃了。"
+  },
+  {
+   "i": 31,
+   "en": "Thanks a lot.",
+   "zh": "可真是谢谢你了。"
+  },
+  {
+   "i": 32,
+   "en": "Are you upset with me?",
+   "zh": "你生我的气了？"
+  },
+  {
+   "i": 33,
+   "en": "Now I feel bad.",
+   "zh": "现在我心里不好受了。"
+  },
+  {
+   "i": 34,
+   "en": "I just wanted to help.",
+   "zh": "我只是想帮忙。"
+  },
+  {
+   "i": 35,
+   "en": "Don’t worry, Dad.",
+   "zh": "别担心，爸爸。"
+  },
+  {
+   "i": 36,
+   "en": "We can just eat crisps.",
+   "zh": "我们吃薯片就行了。"
+  },
+  {
+   "i": 37,
+   "en": "No, you can’t.",
+   "zh": "不行，不能那么吃。"
+  },
+  {
+   "i": 38,
+   "en": "You can eat pizza.",
+   "zh": "你们可以吃披萨。"
+  },
+  {
+   "i": 39,
+   "en": "Get me the phone and I’ll order one.",
+   "zh": "把电话递给我，我订一个。"
+  },
+  {
+   "i": 40,
+   "en": "Ice cream, too!",
+   "zh": "还要冰淇淋！"
+  },
+  {
+   "i": 41,
+   "en": "Really, Dad?",
+   "zh": "真的吗，爸爸？"
+  },
+  {
+   "i": 42,
+   "en": "Thanks!",
+   "zh": "谢谢！"
+  },
+  {
+   "i": 43,
+   "en": "And I can eat this one here!",
+   "zh": "还有，这个我可以自己吃！"
+  }
+ ]
+}

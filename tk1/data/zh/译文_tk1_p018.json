@@ -1,0 +1,215 @@
+{
+ "passage_key": "u1_18",
+ "page": "p018",
+ "unit": 1,
+ "standard": "course-sentence-translation R1–R4：一句一译；键取对齐原串；音译专名统一；儿童友好自然意译；舞台提示随所在句译出。",
+ "n_sent": 41,
+ "n_unique_keys": 39,
+ "entries": [
+  {
+   "i": 0,
+   "en": "So, have you got any hobbies at all, Ellie?",
+   "zh": "那么，埃莉，你到底有没有什么爱好？"
+  },
+  {
+   "i": 1,
+   "en": "Yes, actually.",
+   "zh": "有的，其实。"
+  },
+  {
+   "i": 2,
+   "en": "I really enjoy making model aeroplanes.",
+   "zh": "我特别喜欢做飞机模型。"
+  },
+  {
+   "i": 3,
+   "en": "Model aeroplanes?",
+   "zh": "飞机模型？"
+  },
+  {
+   "i": 4,
+   "en": "That sounds cool.",
+   "zh": "听起来真酷。"
+  },
+  {
+   "i": 5,
+   "en": "It is.",
+   "zh": "是很酷。"
+  },
+  {
+   "i": 6,
+   "en": "Do you want to see them?",
+   "zh": "你想看看吗？"
+  },
+  {
+   "i": 7,
+   "en": "Yes, please!!",
+   "zh": "想啊，太想了！！"
+  },
+  {
+   "i": 8,
+   "en": "OK.",
+   "zh": "好的。"
+  },
+  {
+   "i": 9,
+   "en": "Come on.",
+   "zh": "来吧。"
+  },
+  {
+   "i": 10,
+   "en": "They’re upstairs in my bedroom. moments later …",
+   "zh": "它们在我楼上的卧室里。片刻之后……"
+  },
+  {
+   "i": 11,
+   "en": "And here are my planes.",
+   "zh": "这就是我的飞机。"
+  },
+  {
+   "i": 12,
+   "en": "That’s my favourite.",
+   "zh": "那是我最喜欢的一架。"
+  },
+  {
+   "i": 13,
+   "en": "Cool!",
+   "zh": "酷！"
+  },
+  {
+   "i": 14,
+   "en": "Can I pick it up?",
+   "zh": "我能拿起来看看吗？"
+  },
+  {
+   "i": 15,
+   "en": "OK, but be careful.",
+   "zh": "可以，不过小心点。"
+  },
+  {
+   "i": 16,
+   "en": "No, please!",
+   "zh": "别，求你了！"
+  },
+  {
+   "i": 17,
+   "en": "Don’t do that!",
+   "zh": "别那样做！"
+  },
+  {
+   "i": 18,
+   "en": "They don’t fly!",
+   "zh": "它们不会飞的！"
+  },
+  {
+   "i": 19,
+   "en": "Oh, that’s right.",
+   "zh": "哦，对哦。"
+  },
+  {
+   "i": 20,
+   "en": "OK.",
+   "zh": "好的。"
+  },
+  {
+   "i": 21,
+   "en": "Sorry.",
+   "zh": "对不起。"
+  },
+  {
+   "i": 22,
+   "en": "Ellie?",
+   "zh": "埃莉？"
+  },
+  {
+   "i": 23,
+   "en": "What are you up to?",
+   "zh": "你在干什么？"
+  },
+  {
+   "i": 24,
+   "en": "Nothing, Mum.",
+   "zh": "没什么，妈妈。"
+  },
+  {
+   "i": 25,
+   "en": "My friend Zoey’s here.",
+   "zh": "我的朋友佐伊来了。"
+  },
+  {
+   "i": 26,
+   "en": "We’re looking at my planes.",
+   "zh": "我们在看我的飞机模型。"
+  },
+  {
+   "i": 27,
+   "en": "OK.",
+   "zh": "好的。"
+  },
+  {
+   "i": 28,
+   "en": "But hurry up!",
+   "zh": "不过快点儿！"
+  },
+  {
+   "i": 29,
+   "en": "Dinner’s almost ready.",
+   "zh": "晚饭快做好了。"
+  },
+  {
+   "i": 30,
+   "en": "OK, Mum.",
+   "zh": "好的，妈妈。"
+  },
+  {
+   "i": 31,
+   "en": "Look out, Zoey!",
+   "zh": "小心，佐伊！"
+  },
+  {
+   "i": 32,
+   "en": "It’s very …",
+   "zh": "它非常……"
+  },
+  {
+   "i": 33,
+   "en": "Oh no.",
+   "zh": "哦不。"
+  },
+  {
+   "i": 34,
+   "en": "It’s broken!",
+   "zh": "它坏了！"
+  },
+  {
+   "i": 35,
+   "en": "Yes, I know!",
+   "zh": "是啊，我知道！"
+  },
+  {
+   "i": 36,
+   "en": "I’m really sorry, Ellie.",
+   "zh": "我真的很抱歉，埃莉。"
+  },
+  {
+   "i": 37,
+   "en": "And it’s your favourite, too.",
+   "zh": "而且它还是你最喜欢的。"
+  },
+  {
+   "i": 38,
+   "en": "That’s OK.",
+   "zh": "没关系。"
+  },
+  {
+   "i": 39,
+   "en": "I know it’s an accident.",
+   "zh": "我知道那是意外。"
+  },
+  {
+   "i": 40,
+   "en": "I’m sure I can fix it.",
+   "zh": "我肯定能修好它。"
+  }
+ ]
+}
