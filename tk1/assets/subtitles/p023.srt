@@ -1,5 +1,5 @@
 1
-00:00:09,140 --> 00:00:10,460
+00:00:09,140 --> 00:00:10,480
 Hello. Can I help you?
 
 2
@@ -7,12 +7,12 @@ Hello. Can I help you?
 Hi. Yes, where can I find toothbrushes?
 
 3
-00:00:15,320 --> 00:00:17,220
+00:00:15,280 --> 00:00:17,240
 They’re just there on your right.
 
 4
 00:00:17,640 --> 00:00:21,940
-Oh yes. I didn’t see them. OK, I’ll take this one.
+Oh yes. I didn’t see them. OK, I’ll take this one.
 
 5
 00:00:22,680 --> 00:00:23,360
@@ -23,7 +23,7 @@ Is that all?
 No, there’s this toothpaste, too.
 
 7
-00:00:26,560 --> 00:00:29,380
+00:00:26,900 --> 00:00:30,220
 OK. So that’s £4.30.
 
 8
@@ -31,27 +31,27 @@ OK. So that’s £4.30.
 Here you are.
 
 9
-00:00:31,250 --> 00:00:35,330
+00:00:31,250 --> 00:00:35,340
 And that’s 70p change. Have a nice day.
 
 10
-00:00:35,630 --> 00:00:36,130
+00:00:35,720 --> 00:00:36,140
 Thank you.
 
 11
-00:00:41,800 --> 00:00:43,060
+00:00:41,810 --> 00:00:43,070
 Are you all right there?
 
 12
-00:00:43,580 --> 00:00:48,940
-Yes, thanks. I just want a cover for my new phone. Have you got this one in red?
+00:00:43,590 --> 00:00:48,950
+Yes, thanks. I just want a cover for my new phone. Have you got this one in red?
 
 13
-00:00:49,500 --> 00:00:51,160
+00:00:49,510 --> 00:00:51,190
 Sorry, only black.
 
 14
-00:00:51,700 --> 00:00:54,280
+00:00:51,710 --> 00:00:54,280
 OK, black’s fine. I’ll take it.
 
 15
@@ -59,59 +59,59 @@ OK, black’s fine. I’ll take it.
 Right. That’s twelve ninety-nine please.
 
 16
-00:00:58,580 --> 00:01:00,680
+00:00:58,580 --> 00:01:00,690
 Can I pay with my contactless card?
 
 17
-00:01:01,080 --> 00:01:04,300
+00:01:01,090 --> 00:01:04,330
 Of course. Just place it over here.
 
 18
-00:01:04,960 --> 00:01:05,280
+00:01:04,970 --> 00:01:05,270
 OK.
 
 19
-00:01:06,200 --> 00:01:10,260
+00:01:06,270 --> 00:01:10,250
 Great. That’s gone through. Would you like your receipt?
 
 20
-00:01:10,860 --> 00:01:11,760
+00:01:10,850 --> 00:01:11,750
 No, it’s OK.
 
 21
-00:01:17,940 --> 00:01:19,300
+00:01:17,920 --> 00:01:19,280
 Do you need any help?
 
 22
-00:01:20,060 --> 00:01:24,060
+00:01:19,880 --> 00:01:24,060
 Hi. These trousers – can I try them on, please?
 
 23
-00:01:24,720 --> 00:01:26,740
+00:01:24,700 --> 00:01:26,740
 Sure. What size do you take?
 
 24
-00:01:28,020 --> 00:01:31,980
+00:01:27,540 --> 00:01:31,970
 Not sure. 28 or 30.
 
 25
-00:01:32,540 --> 00:01:36,480
+00:01:32,570 --> 00:01:36,470
 And do you want them in red? We’ve got other colours, too.
 
 26
-00:01:36,960 --> 00:01:41,160
+00:01:37,010 --> 00:01:41,170
 Yes, I saw them but it’s the red ones I’m interested in.
 
 27
-00:01:41,160 --> 00:01:47,990
+00:01:41,170 --> 00:01:48,000
 No problem. So why don’t you try both sizes? The changing rooms are in the corner.
 
 28
-00:01:48,630 --> 00:01:49,030
+00:01:48,660 --> 00:01:49,020
 Thanks!
 
 29
-00:01:55,520 --> 00:01:56,440
+00:01:55,500 --> 00:01:56,440
 Can I help you?
 
 30
@@ -123,21 +123,21 @@ Yeah. These football socks. How much are they? I can’t find the price.
 Just a moment. They’re eight ninety-nine.
 
 32
-00:02:07,040 --> 00:02:08,370
+00:02:07,040 --> 00:02:08,360
 Fine. I’ll take them.
 
 33
-00:02:08,670 --> 00:02:11,230
+00:02:08,680 --> 00:02:11,260
 OK, is that cash or card?
 
 34
-00:02:11,830 --> 00:02:12,170
+00:02:11,820 --> 00:02:12,180
 Cash.
 
 35
-00:02:12,890 --> 00:02:16,700
+00:02:12,880 --> 00:02:16,700
 That’s great and here’s your change and receipt.
 
 36
-00:02:17,220 --> 00:02:17,600
+00:02:16,700 --> 00:02:17,520
 Thanks.

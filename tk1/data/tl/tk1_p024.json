@@ -6,20 +6,20 @@
  "type": "阅读B",
  "n_sent": 26,
  "duration_s": 166.74,
- "source": "Think 1 alignment/SB_u02_p024_t08（句级对齐，双写 data/tl+alignment）；译文取自 data/zh 英中句对齐",
+ "source": "Think 1 alignment/SB_u02_p024_t08（句级对齐，双写 data/tl+alignment）；译文取自 data/zh 英中句对齐；2026-12-05 TAA 高置信边界合并上线；2026-12-05 TAA 高置信边界合并上线",
  "sentences": [
   {
    "i": 0,
-   "start_s": 6.63,
+   "start_s": 6.23,
    "end_s": 9.68,
-   "dur_s": 3.05,
+   "dur_s": 3.45,
    "text": "It’s Sunday afternoon. What can I do?"
   },
   {
    "i": 1,
    "start_s": 10.82,
-   "end_s": 13.05,
-   "dur_s": 2.23,
+   "end_s": 12.98,
+   "dur_s": 2.16,
    "text": "Annie 7 May"
   },
   {
@@ -31,85 +31,85 @@
   },
   {
    "i": 3,
-   "start_s": 20.54,
-   "end_s": 27.1,
-   "dur_s": 6.56,
+   "start_s": 20.64,
+   "end_s": 27.12,
+   "dur_s": 6.48,
    "text": "This time is valuable, but I’m sitting here with nothing to do and no money to spend!"
   },
   {
    "i": 4,
-   "start_s": 27.78,
+   "start_s": 27.74,
    "end_s": 30.48,
-   "dur_s": 2.7,
+   "dur_s": 2.74,
    "text": "So I need ideas for things to do."
   },
   {
    "i": 5,
-   "start_s": 30.48,
-   "end_s": 34.26,
-   "dur_s": 3.78,
+   "start_s": 31.0,
+   "end_s": 34.3,
+   "dur_s": 3.3,
    "text": "Important: they need to be fun and free."
   },
   {
    "i": 6,
-   "start_s": 34.98,
+   "start_s": 35.12,
    "end_s": 38.02,
-   "dur_s": 3.04,
+   "dur_s": 2.9,
    "text": "I’m asking for help because time is running out!"
   },
   {
    "i": 7,
-   "start_s": 39.84,
-   "end_s": 43.131,
-   "dur_s": 3.291,
+   "start_s": 40.8,
+   "end_s": 43.04,
+   "dur_s": 2.24,
    "text": "Austin08 (Five minutes ago)"
   },
   {
    "i": 8,
    "start_s": 44.0,
-   "end_s": 51.59,
-   "dur_s": 7.59,
+   "end_s": 51.61,
+   "dur_s": 7.61,
    "text": "Go for a walk. I always go for a walk on Sunday. I like going on my own."
   },
   {
    "i": 9,
-   "start_s": 52.29,
+   "start_s": 52.31,
    "end_s": 60.59,
-   "dur_s": 8.3,
+   "dur_s": 8.28,
    "text": "It’s the perfect time to think about all the things I don’t normally have time to think about and I never think about things I need to do."
   },
   {
    "i": 10,
-   "start_s": 60.59,
-   "end_s": 65.527,
-   "dur_s": 4.937,
+   "start_s": 61.05,
+   "end_s": 65.5,
+   "dur_s": 4.45,
    "text": "I like forgetting all about them just for a few hours every week."
   },
   {
    "i": 11,
-   "start_s": 68.02,
-   "end_s": 72.191,
-   "dur_s": 4.171,
+   "start_s": 68.68,
+   "end_s": 72.12,
+   "dur_s": 3.44,
    "text": "MonsterMunch4342 (20 minutes ago)"
   },
   {
    "i": 12,
    "start_s": 73.32,
-   "end_s": 80.55,
-   "dur_s": 7.23,
+   "end_s": 80.53,
+   "dur_s": 7.21,
    "text": "I’m writing my weekly poetry blog post. Well, I was – now I’m writing to you."
   },
   {
    "i": 13,
-   "start_s": 81.58,
-   "end_s": 83.56,
-   "dur_s": 1.98,
+   "start_s": 81.57,
+   "end_s": 83.59,
+   "dur_s": 2.02,
    "text": "I upload a post every Sunday."
   },
   {
    "i": 14,
-   "start_s": 84.64,
-   "end_s": 89.68,
+   "start_s": 84.65,
+   "end_s": 89.69,
    "dur_s": 5.04,
    "text": "At the moment, I’m finishing poem number 15. Five more to go!"
   },
@@ -129,65 +129,65 @@
   },
   {
    "i": 17,
-   "start_s": 103.0,
-   "end_s": 106.928,
-   "dur_s": 3.928,
+   "start_s": 104.16,
+   "end_s": 106.82,
+   "dur_s": 2.66,
    "text": "Cool656Carl (25 minutes ago)"
   },
   {
    "i": 18,
    "start_s": 107.96,
-   "end_s": 114.85,
-   "dur_s": 6.89,
+   "end_s": 114.86,
+   "dur_s": 6.9,
    "text": "I’m lucky. I live in Liverpool and we have the best museums and they’re all free."
   },
   {
    "i": 19,
-   "start_s": 115.81,
-   "end_s": 123.41,
-   "dur_s": 7.6,
+   "start_s": 115.84,
+   "end_s": 123.4,
+   "dur_s": 7.56,
    "text": "They’re too big for just one visit, so one Sunday every month I go and check out a different room."
   },
   {
    "i": 20,
-   "start_s": 124.21,
-   "end_s": 130.218,
-   "dur_s": 6.008,
+   "start_s": 124.24,
+   "end_s": 130.18,
+   "dur_s": 5.94,
    "text": "Today it’s the insect room – I want to see what unusual bugs they have!"
   },
   {
    "i": 21,
-   "start_s": 131.68,
-   "end_s": 135.663,
-   "dur_s": 3.983,
+   "start_s": 132.66,
+   "end_s": 135.54,
+   "dur_s": 2.88,
    "text": "SillyMilly (32 minutes ago)"
   },
   {
    "i": 22,
    "start_s": 136.91,
-   "end_s": 140.89,
-   "dur_s": 3.98,
+   "end_s": 140.86,
+   "dur_s": 3.95,
    "text": "Read something. Sunday is my reading day."
   },
   {
    "i": 23,
    "start_s": 142.18,
-   "end_s": 152.19,
-   "dur_s": 10.01,
+   "end_s": 152.2,
+   "dur_s": 10.02,
    "text": "I read for at least four hours on a Sunday – books, magazines, websites, newspapers – anything."
   },
   {
    "i": 24,
-   "start_s": 153.53,
-   "end_s": 157.47,
+   "start_s": 153.54,
+   "end_s": 157.48,
    "dur_s": 3.94,
    "text": "It’s free and best of all – you can do it anywhere."
   },
   {
    "i": 25,
-   "start_s": 157.47,
-   "end_s": 163.42,
-   "dur_s": 5.95,
+   "start_s": 158.87,
+   "end_s": 163.45,
+   "dur_s": 4.58,
    "text": "And sometimes, when I’m really lucky, Dad brings me a drink, too."
   }
  ]

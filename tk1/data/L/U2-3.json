@@ -14,7 +14,7 @@
  "sentences": [
   {
    "i": 0,
-   "t": 6.63,
+   "t": 6.23,
    "t2": 9.68,
    "en": "It’s Sunday afternoon. What can I do?",
    "zh": "周日午后。我能做点什么呢？",
@@ -23,7 +23,7 @@
   {
    "i": 1,
    "t": 10.82,
-   "t2": 13.05,
+   "t2": 12.98,
    "en": "Annie 7 May",
    "zh": "安妮 5 月 7 日",
    "conf": 1.0
@@ -38,15 +38,15 @@
   },
   {
    "i": 3,
-   "t": 20.54,
-   "t2": 27.1,
+   "t": 20.64,
+   "t2": 27.12,
    "en": "This time is valuable, but I’m sitting here with nothing to do and no money to spend!",
    "zh": "这段时间很宝贵，可我坐在这里，无事可做，也没钱可花！",
    "conf": 1.0
   },
   {
    "i": 4,
-   "t": 27.78,
+   "t": 27.74,
    "t2": 30.48,
    "en": "So I need ideas for things to do.",
    "zh": "所以我需要一些点子，找点事做。",
@@ -54,15 +54,15 @@
   },
   {
    "i": 5,
-   "t": 30.48,
-   "t2": 34.26,
+   "t": 31.0,
+   "t2": 34.3,
    "en": "Important: they need to be fun and free.",
    "zh": "重要的是：要有意思，还不花钱。",
    "conf": 1.0
   },
   {
    "i": 6,
-   "t": 34.98,
+   "t": 35.12,
    "t2": 38.02,
    "en": "I’m asking for help because time is running out!",
    "zh": "我在求助，因为时间不多了！",
@@ -70,8 +70,8 @@
   },
   {
    "i": 7,
-   "t": 39.84,
-   "t2": 43.131,
+   "t": 40.8,
+   "t2": 43.04,
    "en": "Austin08 (Five minutes ago)",
    "zh": "Austin08（5 分钟前）",
    "conf": 1.0
@@ -79,14 +79,14 @@
   {
    "i": 8,
    "t": 44.0,
-   "t2": 51.59,
+   "t2": 51.61,
    "en": "Go for a walk. I always go for a walk on Sunday. I like going on my own.",
    "zh": "去散散步吧。我每周日都去散步。我喜欢一个人走。",
    "conf": 1.0
   },
   {
    "i": 9,
-   "t": 52.29,
+   "t": 52.31,
    "t2": 60.59,
    "en": "It’s the perfect time to think about all the things I don’t normally have time to think about and I never think about things I need to do.",
    "zh": "那是思考那些平时没时间想的事情的最佳时机，而我从不去想那些必须做的事。",
@@ -94,16 +94,16 @@
   },
   {
    "i": 10,
-   "t": 60.59,
-   "t2": 65.527,
+   "t": 61.05,
+   "t2": 65.5,
    "en": "I like forgetting all about them just for a few hours every week.",
    "zh": "我喜欢每周有那么几个小时，把这些全都忘掉。",
    "conf": 1.0
   },
   {
    "i": 11,
-   "t": 68.02,
-   "t2": 72.191,
+   "t": 68.68,
+   "t2": 72.12,
    "en": "MonsterMunch4342 (20 minutes ago)",
    "zh": "MonsterMunch4342（20 分钟前）",
    "conf": 1.0
@@ -111,23 +111,23 @@
   {
    "i": 12,
    "t": 73.32,
-   "t2": 80.55,
+   "t2": 80.53,
    "en": "I’m writing my weekly poetry blog post. Well, I was – now I’m writing to you.",
    "zh": "我正在写我每周的诗歌博客。嗯，刚才在写——现在我在给你回信。",
    "conf": 1.0
   },
   {
    "i": 13,
-   "t": 81.58,
-   "t2": 83.56,
+   "t": 81.57,
+   "t2": 83.59,
    "en": "I upload a post every Sunday.",
    "zh": "我每个周日都会发一篇博文。",
    "conf": 1.0
   },
   {
    "i": 14,
-   "t": 84.64,
-   "t2": 89.68,
+   "t": 84.65,
+   "t2": 89.69,
    "en": "At the moment, I’m finishing poem number 15. Five more to go!",
    "zh": "现在我正在写第 15 首诗。还有 5 首就写完了！",
    "conf": 1.0
@@ -150,8 +150,8 @@
   },
   {
    "i": 17,
-   "t": 103.0,
-   "t2": 106.928,
+   "t": 104.16,
+   "t2": 106.82,
    "en": "Cool656Carl (25 minutes ago)",
    "zh": "Cool656Carl（25 分钟前）",
    "conf": 1.0
@@ -159,31 +159,31 @@
   {
    "i": 18,
    "t": 107.96,
-   "t2": 114.85,
+   "t2": 114.86,
    "en": "I’m lucky. I live in Liverpool and we have the best museums and they’re all free.",
    "zh": "我很幸运。我住在利物浦，这里有最棒的博物馆，而且都免费。",
    "conf": 1.0
   },
   {
    "i": 19,
-   "t": 115.81,
-   "t2": 123.41,
+   "t": 115.84,
+   "t2": 123.4,
    "en": "They’re too big for just one visit, so one Sunday every month I go and check out a different room.",
    "zh": "它们太大了，一次看不完，所以我每个月挑一个周日，去看看不同的展厅。",
    "conf": 1.0
   },
   {
    "i": 20,
-   "t": 124.21,
-   "t2": 130.218,
+   "t": 124.24,
+   "t2": 130.18,
    "en": "Today it’s the insect room – I want to see what unusual bugs they have!",
    "zh": "今天是昆虫展厅——我想看看那里有什么奇怪的虫子！",
    "conf": 1.0
   },
   {
    "i": 21,
-   "t": 131.68,
-   "t2": 135.663,
+   "t": 132.66,
+   "t2": 135.54,
    "en": "SillyMilly (32 minutes ago)",
    "zh": "SillyMilly（32 分钟前）",
    "conf": 1.0
@@ -191,7 +191,7 @@
   {
    "i": 22,
    "t": 136.91,
-   "t2": 140.89,
+   "t2": 140.86,
    "en": "Read something. Sunday is my reading day.",
    "zh": "读点东西吧。周日是我的阅读日。",
    "conf": 1.0
@@ -199,23 +199,23 @@
   {
    "i": 23,
    "t": 142.18,
-   "t2": 152.19,
+   "t2": 152.2,
    "en": "I read for at least four hours on a Sunday – books, magazines, websites, newspapers – anything.",
    "zh": "周日我至少读 4 个小时——书、杂志、网站、报纸——什么都读。",
    "conf": 1.0
   },
   {
    "i": 24,
-   "t": 153.53,
-   "t2": 157.47,
+   "t": 153.54,
+   "t2": 157.48,
    "en": "It’s free and best of all – you can do it anywhere.",
    "zh": "这不用花钱，而且最重要的是——你在哪儿都能读。",
    "conf": 1.0
   },
   {
    "i": 25,
-   "t": 157.47,
-   "t2": 163.42,
+   "t": 158.87,
+   "t2": 163.45,
    "en": "And sometimes, when I’m really lucky, Dad brings me a drink, too.",
    "zh": "有时候我特别走运，爸爸还会给我送一杯饮料来。",
    "conf": 1.0

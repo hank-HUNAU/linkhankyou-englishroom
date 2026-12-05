@@ -6,90 +6,90 @@
  "type": "阅读A",
  "n_sent": 30,
  "duration_s": 165.25,
- "source": "Think 1 U7 增量：alignment/SB_u07_p066_t03 + 译文_tk1_p066.json（R2/R3 已过）",
+ "source": "Think 1 U7 增量：alignment/SB_u07_p066_t03 + 译文_tk1_p066.json（R2/R3 已过）；2026-12-05 TAA 高置信边界合并上线；2026-12-05 TAA 高置信边界合并上线",
  "sentences": [
   {
    "i": 0,
    "start_s": 11.02,
-   "end_s": 23.522,
-   "dur_s": 12.502,
+   "end_s": 23.44,
+   "dur_s": 12.42,
    "text": "Ludwick Marishane, a young man from South Africa, was with his friends in Limpopo when they started talking about inventing something to put on your skin so you don’t have to take a bath."
   },
   {
    "i": 1,
    "start_s": 24.28,
-   "end_s": 26.9,
-   "dur_s": 2.62,
+   "end_s": 26.75,
+   "dur_s": 2.47,
    "text": "Ludwick thought that this was a great idea."
   },
   {
    "i": 2,
-   "start_s": 26.9,
-   "end_s": 33.518,
-   "dur_s": 6.618,
+   "start_s": 27.92,
+   "end_s": 33.4,
+   "dur_s": 5.48,
    "text": "He used his mobile to do some research on the internet, and he found some shocking facts."
   },
   {
    "i": 3,
-   "start_s": 34.58,
-   "end_s": 38.568,
-   "dur_s": 3.988,
+   "start_s": 34.91,
+   "end_s": 38.45,
+   "dur_s": 3.54,
    "text": "Millions of people around the world haven’t got clean water."
   },
   {
    "i": 4,
-   "start_s": 39.32,
-   "end_s": 44.6,
-   "dur_s": 5.28,
+   "start_s": 39.55,
+   "end_s": 44.61,
+   "dur_s": 5.06,
    "text": "This is a huge problem because dirty water can create terrible illnesses."
   },
   {
    "i": 5,
-   "start_s": 45.64,
-   "end_s": 52.465,
-   "dur_s": 6.825,
+   "start_s": 45.82,
+   "end_s": 52.43,
+   "dur_s": 6.61,
    "text": "One of them is trachoma: thousands of people all over the world get trachoma every year."
   },
   {
    "i": 6,
-   "start_s": 53.22,
-   "end_s": 59.72,
-   "dur_s": 6.5,
+   "start_s": 53.52,
+   "end_s": 59.66,
+   "dur_s": 6.14,
    "text": "They wash their faces with dirty water, get an infection and sometimes become blind."
   },
   {
    "i": 7,
-   "start_s": 60.76,
-   "end_s": 65.55,
-   "dur_s": 4.79,
+   "start_s": 61.35,
+   "end_s": 65.39,
+   "dur_s": 4.04,
    "text": "To stop trachoma, people don’t have to take expensive medication."
   },
   {
    "i": 8,
-   "start_s": 65.84,
-   "end_s": 67.36,
-   "dur_s": 1.52,
+   "start_s": 65.96,
+   "end_s": 67.38,
+   "dur_s": 1.42,
    "text": "They don’t have to take pills."
   },
   {
    "i": 9,
-   "start_s": 67.84,
-   "end_s": 69.46,
-   "dur_s": 1.62,
+   "start_s": 67.98,
+   "end_s": 69.48,
+   "dur_s": 1.5,
    "text": "They don’t have to have injections."
   },
   {
    "i": 10,
-   "start_s": 70.44,
-   "end_s": 73.747,
-   "dur_s": 3.307,
+   "start_s": 70.58,
+   "end_s": 73.62,
+   "dur_s": 3.04,
    "text": "They have to wash their faces with clean water."
   },
   {
    "i": 11,
-   "start_s": 74.26,
-   "end_s": 74.815,
-   "dur_s": 0.555,
+   "start_s": 74.32,
+   "end_s": 74.78,
+   "dur_s": 0.46,
    "text": "That’s it."
   },
   {
@@ -102,22 +102,22 @@
   {
    "i": 13,
    "start_s": 78.5,
-   "end_s": 85.148,
-   "dur_s": 6.648,
+   "end_s": 85.06,
+   "dur_s": 6.56,
    "text": "He wanted to make something to help people in parts of the world where it’s difficult to find clean water."
   },
   {
    "i": 14,
-   "start_s": 85.96,
+   "start_s": 86.38,
    "end_s": 90.22,
-   "dur_s": 4.26,
+   "dur_s": 3.84,
    "text": "He did more research on his mobile, and he did more thinking."
   },
   {
    "i": 15,
    "start_s": 91.38,
-   "end_s": 92.787,
-   "dur_s": 1.407,
+   "end_s": 92.64,
+   "dur_s": 1.26,
    "text": "Ludwick had a plan."
   },
   {
@@ -129,93 +129,93 @@
   },
   {
    "i": 17,
-   "start_s": 100.12,
-   "end_s": 103.44,
-   "dur_s": 3.32,
+   "start_s": 100.51,
+   "end_s": 103.45,
+   "dur_s": 2.94,
    "text": "He wrote the formula for the gel on his mobile phone."
   },
   {
    "i": 18,
-   "start_s": 103.44,
-   "end_s": 109.34,
-   "dur_s": 5.9,
+   "start_s": 105.09,
+   "end_s": 109.35,
+   "dur_s": 4.26,
    "text": "When he was at university, he never stopped thinking about his invention."
   },
   {
    "i": 19,
-   "start_s": 110.12,
-   "end_s": 117.087,
-   "dur_s": 6.967,
+   "start_s": 110.49,
+   "end_s": 116.98,
+   "dur_s": 6.49,
    "text": "He started to talk to other people about it, and three years later the dream came true."
   },
   {
    "i": 20,
-   "start_s": 117.98,
-   "end_s": 120.9,
-   "dur_s": 2.92,
+   "start_s": 118.08,
+   "end_s": 120.16,
+   "dur_s": 2.08,
    "text": "He made the gel and called it ‘DryBath’."
   },
   {
    "i": 21,
-   "start_s": 122.08,
-   "end_s": 125.434,
-   "dur_s": 3.354,
+   "start_s": 122.31,
+   "end_s": 125.42,
+   "dur_s": 3.11,
    "text": "It looks like any other gel, but it isn’t."
   },
   {
    "i": 22,
-   "start_s": 126.003,
+   "start_s": 126.0,
    "end_s": 127.78,
-   "dur_s": 1.777,
+   "dur_s": 1.78,
    "text": "This gel saves lives!"
   },
   {
    "i": 23,
    "start_s": 129.72,
-   "end_s": 133.224,
-   "dur_s": 3.504,
+   "end_s": 133.1,
+   "dur_s": 3.38,
    "text": "Ludwick Marishane is the winner of lots of prizes."
   },
   {
    "i": 24,
    "start_s": 133.97,
-   "end_s": 137.799,
-   "dur_s": 3.829,
+   "end_s": 137.71,
+   "dur_s": 3.74,
    "text": "People call him ‘one of the brightest young men in the world’."
   },
   {
    "i": 25,
-   "start_s": 138.76,
-   "end_s": 140.64,
-   "dur_s": 1.88,
+   "start_s": 138.86,
+   "end_s": 140.62,
+   "dur_s": 1.76,
    "text": "He is very happy about his success."
   },
   {
    "i": 26,
-   "start_s": 141.8,
-   "end_s": 144.463,
-   "dur_s": 2.663,
+   "start_s": 142.39,
+   "end_s": 144.31,
+   "dur_s": 1.92,
    "text": "DryBath is helping people to be healthy."
   },
   {
    "i": 27,
-   "start_s": 144.463,
-   "end_s": 148.167,
-   "dur_s": 3.704,
+   "start_s": 145.31,
+   "end_s": 148.05,
+   "dur_s": 2.74,
    "text": "And DryBath also helps to save water."
   },
   {
    "i": 28,
-   "start_s": 148.78,
-   "end_s": 154.111,
-   "dur_s": 5.331,
+   "start_s": 149.12,
+   "end_s": 154.0,
+   "dur_s": 4.88,
    "text": "That’s important in many parts of the world where it’s difficult to find clean water."
   },
   {
    "i": 29,
-   "start_s": 155.26,
-   "end_s": 161.98,
-   "dur_s": 6.72,
+   "start_s": 155.44,
+   "end_s": 161.96,
+   "dur_s": 6.52,
    "text": "Now he wants to invent other things, and he wants to help other young people to become inventors, too."
   }
  ]

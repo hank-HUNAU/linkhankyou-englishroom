@@ -6,20 +6,20 @@
  "type": "阅读A",
  "n_sent": 36,
  "duration_s": 182.47,
- "source": "Think 1 U4 增量：alignment/SB_u04_p038_t01 + 译文_tk1_p038.json（R2/R3 已过）",
+ "source": "Think 1 U4 增量：alignment/SB_u04_p038_t01 + 译文_tk1_p038.json（R2/R3 已过）；2026-12-05 TAA 高置信边界合并上线；2026-12-05 TAA 高置信边界合并上线",
  "sentences": [
   {
    "i": 0,
-   "start_s": 9.73,
-   "end_s": 14.048,
-   "dur_s": 4.318,
+   "start_s": 9.91,
+   "end_s": 13.93,
+   "dur_s": 4.02,
    "text": "I love old films and my family loves them, too."
   },
   {
    "i": 1,
-   "start_s": 14.62,
+   "start_s": 14.73,
    "end_s": 28.22,
-   "dur_s": 13.6,
+   "dur_s": 13.49,
    "text": "My mum and dad always talk about a really old film called Swiss Family Robinson, also a book, about a Swiss family who find themselves on a desert island when their boat sinks."
   },
   {
@@ -38,226 +38,226 @@
   },
   {
    "i": 4,
-   "start_s": 32.38,
-   "end_s": 34.78,
-   "dur_s": 2.4,
+   "start_s": 32.39,
+   "end_s": 34.77,
+   "dur_s": 2.38,
    "text": "So guys – here’s today’s topic."
   },
   {
    "i": 5,
-   "start_s": 35.5,
-   "end_s": 37.32,
-   "dur_s": 1.82,
+   "start_s": 35.53,
+   "end_s": 37.33,
+   "dur_s": 1.8,
    "text": "Old films about families."
   },
   {
    "i": 6,
-   "start_s": 38.12,
+   "start_s": 38.32,
    "end_s": 41.2,
-   "dur_s": 3.08,
+   "dur_s": 2.88,
    "text": "So you know my opinion, what about yours?"
   },
   {
    "i": 7,
-   "start_s": 42.34,
-   "end_s": 50.32,
-   "dur_s": 7.98,
+   "start_s": 43.18,
+   "end_s": 50.3,
+   "dur_s": 7.12,
    "text": "How about the Home Alone films in the 1990s, all about 8-year-old Kevin McCallister?"
   },
   {
    "i": 8,
-   "start_s": 50.88,
-   "end_s": 53.48,
-   "dur_s": 2.6,
+   "start_s": 51.1,
+   "end_s": 53.66,
+   "dur_s": 2.56,
    "text": "The first one is definitely the best."
   },
   {
    "i": 9,
-   "start_s": 54.64,
-   "end_s": 59.16,
-   "dur_s": 4.52,
+   "start_s": 54.75,
+   "end_s": 59.03,
+   "dur_s": 4.28,
    "text": "Kevin’s parents forget to take him on the family Christmas holiday."
   },
   {
    "i": 10,
-   "start_s": 59.88,
-   "end_s": 68.708,
-   "dur_s": 8.828,
+   "start_s": 60.05,
+   "end_s": 68.61,
+   "dur_s": 8.56,
    "text": "Kevin is happy at first because he’s got the whole house to himself and his brothers and sisters aren’t there to annoy him."
   },
   {
    "i": 11,
-   "start_s": 69.58,
-   "end_s": 75.198,
-   "dur_s": 5.618,
+   "start_s": 69.63,
+   "end_s": 75.09,
+   "dur_s": 5.46,
    "text": "He has lots of fun stopping two silly criminals from robbing the family home."
   },
   {
    "i": 12,
-   "start_s": 75.96,
-   "end_s": 85.66,
-   "dur_s": 9.7,
+   "start_s": 76.03,
+   "end_s": 85.68,
+   "dur_s": 9.65,
    "text": "But he starts to miss his family and on Christmas morning he gets the best present of all – everyone comes back home!"
   },
   {
    "i": 13,
-   "start_s": 86.44,
+   "start_s": 86.56,
    "end_s": 89.74,
-   "dur_s": 3.3,
+   "dur_s": 3.18,
    "text": "It was funny then and it’s still funny now."
   },
   {
    "i": 14,
-   "start_s": 91.2,
+   "start_s": 91.56,
    "end_s": 95.36,
-   "dur_s": 4.16,
+   "dur_s": 3.8,
    "text": "Whose favourite family is the Parrs in The Incredibles?"
   },
   {
    "i": 15,
-   "start_s": 96.12,
+   "start_s": 96.14,
    "end_s": 96.9,
-   "dur_s": 0.78,
+   "dur_s": 0.76,
    "text": "Remember them?"
   },
   {
    "i": 16,
-   "start_s": 97.6,
+   "start_s": 97.62,
    "end_s": 99.5,
-   "dur_s": 1.9,
+   "dur_s": 1.88,
    "text": "The Parrs are like most families."
   },
   {
    "i": 17,
-   "start_s": 100.16,
-   "end_s": 103.38,
-   "dur_s": 3.22,
+   "start_s": 100.14,
+   "end_s": 103.32,
+   "dur_s": 3.18,
    "text": "You know, they fight and argue and have fun."
   },
   {
    "i": 18,
-   "start_s": 103.86,
-   "end_s": 106.34,
-   "dur_s": 2.48,
+   "start_s": 103.84,
+   "end_s": 106.5,
+   "dur_s": 2.66,
    "text": "But they’re also a family of superheroes."
   },
   {
    "i": 19,
-   "start_s": 107.62,
-   "end_s": 109.24,
-   "dur_s": 1.62,
+   "start_s": 107.44,
+   "end_s": 109.28,
+   "dur_s": 1.84,
    "text": "Dad is super strong."
   },
   {
    "i": 20,
-   "start_s": 109.842,
-   "end_s": 111.92,
-   "dur_s": 2.078,
+   "start_s": 109.96,
+   "end_s": 111.9,
+   "dur_s": 1.94,
    "text": "Mum is super stretchy."
   },
   {
    "i": 21,
-   "start_s": 112.72,
-   "end_s": 118.82,
-   "dur_s": 6.1,
+   "start_s": 112.74,
+   "end_s": 118.86,
+   "dur_s": 6.12,
    "text": "Violet, their eldest child, can turn invisible, and then nobody can see her."
   },
   {
    "i": 22,
-   "start_s": 119.54,
-   "end_s": 127.106,
-   "dur_s": 7.566,
+   "start_s": 119.56,
+   "end_s": 126.96,
+   "dur_s": 7.4,
    "text": "Her younger brother Dash is super fast and her baby brother Jack-Jack has laser eyes."
   },
   {
    "i": 23,
-   "start_s": 127.62,
-   "end_s": 130.821,
-   "dur_s": 3.201,
+   "start_s": 127.77,
+   "end_s": 130.67,
+   "dur_s": 2.9,
    "text": "I think those films are great, old or not."
   },
   {
    "i": 24,
-   "start_s": 131.86,
-   "end_s": 134.62,
-   "dur_s": 2.76,
+   "start_s": 130.67,
+   "end_s": 134.61,
+   "dur_s": 3.94,
    "text": "I like your comments, Max and Emma."
   },
   {
    "i": 25,
-   "start_s": 134.62,
-   "end_s": 136.22,
-   "dur_s": 1.6,
+   "start_s": 134.61,
+   "end_s": 136.19,
+   "dur_s": 1.58,
    "text": "And here is mine."
   },
   {
    "i": 26,
-   "start_s": 136.9,
-   "end_s": 137.82,
+   "start_s": 136.89,
+   "end_s": 137.81,
    "dur_s": 0.92,
    "text": "The Addams Family!"
   },
   {
    "i": 27,
-   "start_s": 138.56,
-   "end_s": 142.629,
-   "dur_s": 4.069,
+   "start_s": 138.62,
+   "end_s": 142.42,
+   "dur_s": 3.8,
    "text": "They’re a really strange family who live in a normal town."
   },
   {
    "i": 28,
-   "start_s": 142.629,
+   "start_s": 142.94,
    "end_s": 144.2,
-   "dur_s": 1.571,
+   "dur_s": 1.26,
    "text": "They all wear black."
   },
   {
    "i": 29,
-   "start_s": 144.84,
-   "end_s": 146.76,
-   "dur_s": 1.92,
+   "start_s": 144.82,
+   "end_s": 146.68,
+   "dur_s": 1.86,
    "text": "They live in a huge old house."
   },
   {
    "i": 30,
-   "start_s": 147.22,
-   "end_s": 152.34,
+   "start_s": 147.18,
+   "end_s": 152.3,
    "dur_s": 5.12,
    "text": "Other families think they’re a little bit scary, but the Addams family don’t care."
   },
   {
    "i": 31,
-   "start_s": 153.159,
-   "end_s": 160.46,
-   "dur_s": 7.301,
+   "start_s": 153.16,
+   "end_s": 160.4,
+   "dur_s": 7.24,
    "text": "The parents, Gomez and Morticia, and their children, Wednesday and Pugsley, are happy being different."
   },
   {
    "i": 32,
-   "start_s": 160.46,
+   "start_s": 160.4,
    "end_s": 163.18,
-   "dur_s": 2.72,
+   "dur_s": 2.78,
    "text": "And there’s Cousin It, too."
   },
   {
    "i": 33,
-   "start_s": 163.86,
-   "end_s": 168.34,
-   "dur_s": 4.48,
+   "start_s": 163.9,
+   "end_s": 168.36,
+   "dur_s": 4.46,
    "text": "He (or she – no one is sure) is covered in fur."
   },
   {
    "i": 34,
-   "start_s": 168.34,
+   "start_s": 168.36,
    "end_s": 173.12,
-   "dur_s": 4.78,
+   "dur_s": 4.76,
    "text": "And finally there is Uncle Fester, Gomez’s brother."
   },
   {
    "i": 35,
-   "start_s": 173.66,
-   "end_s": 179.08,
-   "dur_s": 5.42,
+   "start_s": 173.99,
+   "end_s": 179.03,
+   "dur_s": 5.04,
    "text": "They’re one of the best loved screen families of all time – in my house, anyway!"
   }
  ]

@@ -6,7 +6,7 @@
  "type": "听力",
  "n_sent": 31,
  "duration_s": 170.11,
- "source": "Think 1 alignment/SB_u01_p015_t04（句级对齐，双写 data/tl+alignment）；译文取自 data/zh 英中句对齐",
+ "source": "Think 1 alignment/SB_u01_p015_t04（句级对齐，双写 data/tl+alignment）；译文取自 data/zh 英中句对齐；2026-12-05 TAA 高置信边界合并上线；2026-12-05 TAA 高置信边界合并上线",
  "sentences": [
   {
    "i": 0,
@@ -25,50 +25,50 @@
   {
    "i": 2,
    "start_s": 21.21,
-   "end_s": 26.77,
-   "dur_s": 5.56,
+   "end_s": 26.79,
+   "dur_s": 5.58,
    "text": "I’ve got English and Geography homework. And you’re playing the guitar – badly!"
   },
   {
    "i": 3,
-   "start_s": 27.47,
+   "start_s": 27.49,
    "end_s": 32.37,
-   "dur_s": 4.9,
+   "dur_s": 4.88,
    "text": "Well, it’s my hobby and I have a good time when I practise. I love it."
   },
   {
    "i": 4,
    "start_s": 32.37,
-   "end_s": 35.7,
-   "dur_s": 3.33,
+   "end_s": 35.71,
+   "dur_s": 3.34,
    "text": "Sure. But right now?"
   },
   {
    "i": 5,
-   "start_s": 36.34,
-   "end_s": 41.0,
-   "dur_s": 4.66,
+   "start_s": 36.25,
+   "end_s": 40.99,
+   "dur_s": 4.74,
    "text": "Well, yes! I’m practising now, then I can do my homework later."
   },
   {
    "i": 6,
-   "start_s": 41.54,
-   "end_s": 48.93,
-   "dur_s": 7.39,
+   "start_s": 41.53,
+   "end_s": 48.94,
+   "dur_s": 7.41,
    "text": "Well, can you do your homework now, please? The same time as me? And then practise the guitar later?"
   },
   {
    "i": 7,
-   "start_s": 49.55,
+   "start_s": 50.28,
    "end_s": 55.54,
-   "dur_s": 5.99,
+   "dur_s": 5.26,
    "text": "Erm … well, yes, why not? But help me with my Maths homework, OK?"
   },
   {
    "i": 8,
    "start_s": 56.2,
-   "end_s": 58.003,
-   "dur_s": 1.803,
+   "end_s": 61.76,
+   "dur_s": 5.56,
    "text": "Oh, all right!"
   },
   {
@@ -94,23 +94,23 @@
   },
   {
    "i": 12,
-   "start_s": 77.82,
+   "start_s": 77.76,
    "end_s": 79.32,
-   "dur_s": 1.5,
+   "dur_s": 1.56,
    "text": "I think it’s a great idea."
   },
   {
    "i": 13,
-   "start_s": 79.82,
-   "end_s": 82.75,
+   "start_s": 79.8,
+   "end_s": 82.73,
    "dur_s": 2.93,
    "text": "Really? Judo for girls?"
   },
   {
    "i": 14,
-   "start_s": 83.35,
-   "end_s": 83.85,
-   "dur_s": 0.5,
+   "start_s": 83.33,
+   "end_s": 83.87,
+   "dur_s": 0.54,
    "text": "Mum!!"
   },
   {
@@ -123,29 +123,29 @@
   {
    "i": 16,
    "start_s": 92.43,
-   "end_s": 97.61,
-   "dur_s": 5.18,
+   "end_s": 97.62,
+   "dur_s": 5.19,
    "text": "That’s right, Dad. And maybe I can make some new friends, too."
   },
   {
    "i": 17,
-   "start_s": 98.38,
-   "end_s": 101.06,
-   "dur_s": 2.68,
+   "start_s": 98.3,
+   "end_s": 101.08,
+   "dur_s": 2.78,
    "text": "Oh. Well. OK."
   },
   {
    "i": 18,
-   "start_s": 101.82,
+   "start_s": 101.74,
    "end_s": 103.78,
-   "dur_s": 1.96,
+   "dur_s": 2.04,
    "text": "Thanks, Mum! Thanks, Dad!"
   },
   {
    "i": 19,
-   "start_s": 104.3,
-   "end_s": 108.402,
-   "dur_s": 4.102,
+   "start_s": 105.34,
+   "end_s": 108.36,
+   "dur_s": 3.02,
    "text": "Jade! I think that’s kung fu, not judo!"
   },
   {
@@ -165,63 +165,63 @@
   {
    "i": 22,
    "start_s": 122.8,
-   "end_s": 126.5,
-   "dur_s": 3.7,
+   "end_s": 126.48,
+   "dur_s": 3.68,
    "text": "Just a minute, Mum. I’m finishing something."
   },
   {
    "i": 23,
-   "start_s": 126.5,
-   "end_s": 131.62,
+   "start_s": 126.48,
+   "end_s": 131.6,
    "dur_s": 5.12,
    "text": "Harry, it’s dinnertime. Come and eat, we’re having dinner!"
   },
   {
    "i": 24,
-   "start_s": 132.26,
-   "end_s": 133.26,
+   "start_s": 132.32,
+   "end_s": 133.32,
    "dur_s": 1.0,
    "text": "OK, Mum."
   },
   {
    "i": 25,
-   "start_s": 136.02,
-   "end_s": 139.34,
-   "dur_s": 3.32,
+   "start_s": 136.0,
+   "end_s": 139.35,
+   "dur_s": 3.35,
    "text": "You’re always on your phone. Playing games."
   },
   {
    "i": 26,
-   "start_s": 139.8,
-   "end_s": 145.1,
-   "dur_s": 5.3,
+   "start_s": 139.79,
+   "end_s": 145.11,
+   "dur_s": 5.32,
    "text": "No, not games, Mum. Puzzles. I’m doing a crossword."
   },
   {
    "i": 27,
-   "start_s": 145.62,
-   "end_s": 150.68,
+   "start_s": 145.61,
+   "end_s": 150.67,
    "dur_s": 5.06,
    "text": "A crossword? Oh, I hate crosswords. They’re too difficult."
   },
   {
    "i": 28,
-   "start_s": 151.18,
-   "end_s": 154.56,
-   "dur_s": 3.38,
+   "start_s": 151.17,
+   "end_s": 154.59,
+   "dur_s": 3.42,
    "text": "I love them. They’re great exercise for my brain."
   },
   {
    "i": 29,
-   "start_s": 154.56,
-   "end_s": 160.51,
-   "dur_s": 5.95,
+   "start_s": 154.59,
+   "end_s": 160.52,
+   "dur_s": 5.93,
    "text": "Are they? Well, OK. You know, you have to look after your brain, right?"
   },
   {
    "i": 30,
-   "start_s": 161.11,
-   "end_s": 164.43,
+   "start_s": 161.08,
+   "end_s": 164.4,
    "dur_s": 3.32,
    "text": "That’s right. Just like you look after me, Mum."
   }
