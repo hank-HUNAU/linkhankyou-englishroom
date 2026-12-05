@@ -129,11 +129,7 @@ body{font-family:var(--font);color:var(--ink);overflow:hidden;background:var(--b
 #shelfRoot .crumb{display:inline-flex;align-items:center;gap:8px;padding:12px 0 4px;font-size:13px;font-weight:700;color:#64748b}
 #shelfRoot .crumb button{appearance:none;border:none;background:none;cursor:pointer;color:#7C3AED;font-weight:800;font-family:inherit;font-size:13px;padding:4px 8px;border-radius:var(--r-xs)}
 #shelfRoot .crumb button:hover{background:rgba(124,58,237,.08)}
-#shelfRoot .unit-head{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;flex-wrap:wrap;padding:6px 0 18px}
-#shelfRoot .unit-title{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
-#shelfRoot .unit-num{font-weight:900;font-size:30px;line-height:1;letter-spacing:-.04em;background:linear-gradient(135deg,#312e81,#7C3AED);-webkit-background-clip:text;background-clip:text;color:transparent}
-#shelfRoot .unit-name{font-weight:900;font-size:clamp(22px,3vw,30px);letter-spacing:-.02em;color:#1d1d1f}
-#shelfRoot .unit-sub{font-size:13px;font-weight:700;color:#64748b}
+#shelfRoot .crumb-sub{margin-left:9px;padding-left:9px;border-left:1px solid rgba(100,116,139,.3);font-size:11.5px;font-weight:700;color:#94a3b8}
 #shelfRoot .sec{margin:20px 0 8px;display:flex;align-items:center;gap:10px}
 #shelfRoot .sec-h{font-size:16px;font-weight:900;letter-spacing:-.01em;color:#1e1b4b}
 #shelfRoot .sec-n{font-size:10.5px;font-weight:800;letter-spacing:.03em;color:#7C3AED;background:rgba(124,58,237,.1);padding:3px 8px;border-radius:var(--r-pill)}
@@ -488,14 +484,7 @@ body{font-family:var(--font);color:var(--ink);overflow:hidden;background:var(--b
   <!-- ═══ 单元页 ═══ -->
   <section class="view" id="view-unit">
     <div class="wrap">
-      <div class="crumb"><button id="unitBack"><svg class="ico sm"><use href="#i-left"/></svg> 书架</button><span>/</span><span id="unitCrumb"></span></div>
-      <div class="unit-head">
-        <div class="unit-title">
-          <span class="unit-num" id="unitNum"></span>
-          <span class="unit-name" id="unitName"></span>
-        </div>
-        <span class="unit-sub" id="unitSub"></span>
-      </div>
+      <div class="crumb"><button id="unitBack"><svg class="ico sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h5v14H4z"/><path d="M12 8h8v11h-8z"/><path d="M3 21h18"/></svg> 书架</button><span>/</span><span id="unitCrumb"></span><span class="crumb-sub" id="unitSub"></span></div>
       <div class="taskzone" id="taskzone"></div>
       <div class="sec"><span class="sec-h">单元主题词汇</span><span class="sec-n" id="vwCount"></span></div>
       <div id="vwEntry"></div>
@@ -760,8 +749,6 @@ function openUnit(key){
   var s = loadState();
   if(s.visited.indexOf(key)===-1){ s.visited.push(key); saveState(s); }
   currentUnitKey = key;
-  $('unitNum').textContent = 'Unit ' + u.n;
-  $('unitName').textContent = u.title;
   $('unitSub').textContent = u.sub;
   $('unitCrumb').textContent = 'Unit ' + u.n + ' · ' + u.title;
   renderThemeVocab(key);

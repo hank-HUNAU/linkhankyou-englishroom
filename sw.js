@@ -8,7 +8,7 @@
  *
  * 版本：改动缓存清单或策略时**必须**改 V（activate 会清掉旧版本缓存）。
  */
-const V = '2026-12-05.3';
+const V = '2026-12-05.4';
 const SHELL = 'think-shell-' + V;      // 应用外壳（预缓存）
 const RUNTIME = 'think-pages-' + V;    // 页面/静态资源运行时缓存
 const MEDIA = 'think-media-' + V;      // 音频
