@@ -541,12 +541,12 @@ body{font-family:var(--font);color:var(--ink);overflow:hidden;background:var(--b
       </section>
       <section class="set-sec">
         <div class="set-sec-h">课本音频下载</div>
-        <p class="set-sec-p" id="setAudioCopy">只打包词汇音频与篇章跟读音频，附离线播放器；解压后双击 offline-player.html 即可离线播放。音频较大，下载可能需要几分钟，请保持页面打开。</p>
+        <p class="set-sec-p" id="setAudioCopy">只下载 MP3 音频文件，不含播放器；保存到平板 / 手机 / 电脑后，用系统音乐或播放器直接播放。音频较大，下载可能需要几分钟，请保持页面打开。</p>
         <label class="set-select-label">选择单元<select id="setUnit"></select></label>
-        <button class="set-audio-btn" id="dlAudio" type="button">
-          <span class="sa-ic">↓</span>
-          <span class="sa-bd">下载本单元音频包<small>ZIP · 词汇 + 篇章跟读 · 离线播放</small></span>
-        </button>
+        <div class="set-dl-grid" id="audioGrid">
+          <button class="set-dl primary" id="dlVocab" type="button">词汇音频<small>MP3 · ZIP</small></button>
+          <button class="set-dl primary" id="dlPassages" type="button">篇章跟读<small>MP3 · ZIP</small></button>
+        </div>
         <div class="set-hint" id="dlMsg"></div>
       </section>
     </div>
@@ -1252,6 +1252,9 @@ function settingsVoiceMap(u){
     return {voice:voice,raw:raw};
   }).catch(function(){ return {voice:{},raw:[]}; });
 }
+function settingsSafeName(s){
+  return String(s||'').replace(/[\\/:*?"<>|]/g,'').replace(/\s+/g,'_').slice(0,48) || 'audio';
+}
 function settingsVocabPlan(u, pack){
   var out=[], seenFile={}, seenWord={};
   pack=pack||{};
@@ -1259,7 +1262,7 @@ function settingsVocabPlan(u, pack){
     w=String(w||'').trim(); if(!w||seenWord[w]) return;
     var v=(pack.voice||{})[w]||(pack.voice||{})[w.toLowerCase()]; if(!v||!v.f||seenFile[v.f]) return;
     seenWord[w]=1; seenFile[v.f]=1;
-    out.push({word:w,file:'assets/word_audio/'+v.f,zip:'audio/vocab/'+v.f});
+    out.push({word:w,file:'assets/word_audio/'+v.f,zip:'vocab/'+settingsSafeName(w)+'.mp3'});
   }
   (THEME[u]||[]).forEach(function(x){ add(x&&(x.w||x.word)); });
   (pack.raw||[]).forEach(add);
@@ -1269,7 +1272,7 @@ function settingsPassagePlan(u){
   return (PASSAGES[u]||[]).map(function(p){
     var pg=pgOfKey(p.key), p3=setPad3(pg);
     var file=settingsCourse()==='Think 1' ? 'assets/tk1_p'+p3+'.mp3' : 'assets/p'+p3+'.mp3';
-    return {p:p.p,title:p.title,kind:p.kind,file:file,zip:'audio/passages/'+p3+'.mp3'};
+    return {p:p.p,title:p.title,kind:p.kind,file:file,zip:'passages/U'+u+'_p'+p3+'.mp3'};
   });
 }
 function settingsSaveBlob(name, blob){
@@ -1313,55 +1316,31 @@ function settingsZipStore(files){
   ev.setUint32(12,cdSize,true); ev.setUint32(16,offset,true); ev.setUint16(20,0,true);
   return new Blob(chunks.concat(central,[end]),{type:'application/zip'});
 }
-var settingsPlayerTpl='', settingsPlayerTplPromise=fetch('assets/offline-player-template.html',{cache:'force-cache'}).then(function(r){return r.ok?r.text():'';}).catch(function(){return '';});
-function settingsPlayerHTML(m, accent){
-  if(!settingsPlayerTpl) return '';
-  var data=JSON.stringify(m).replace(/</g,'\\u003c');
-  return settingsPlayerTpl.replace(/__ACCENT__/g,accent)
-    .replace(/__COURSE__/g,m.course).replace(/__UNIT__/g,m.unit)
-    .replace(/__TITLE__/g,m.unitTitle).replace('__PACKAGE_JSON__',data);
-}
-function settingsDownloadAudio(){
-  var btn=$('dlAudio'), u=setUnit?setUnit.value:'1';
+function settingsDownloadAudio(kind){
+  var btn=kind==='vocab'?$('dlVocab'):$('dlPassages'), u=setUnit?setUnit.value:'1';
   if(btn) btn.disabled=true;
-  settingsFlash('正在准备音频包… 音频较大，请保持页面打开', false);
-  settingsVoiceMap(u).then(function(voice){
-    var vocab=settingsVocabPlan(u,voice), passages=settingsPassagePlan(u);
-    var all=vocab.concat(passages);
-    if(!all.length) throw new Error('本单元没有可下载的音频');
+  settingsFlash('正在准备音频… 音频较大，请保持页面打开', false);
+  var plan=kind==='vocab'
+    ? settingsVoiceMap(u).then(function(pack){ return settingsVocabPlan(u,pack); })
+    : Promise.resolve(settingsPassagePlan(u));
+  plan.then(function(items){
+    if(!items.length) throw new Error(kind==='vocab'?'本课程暂无词汇音频':'本单元暂无篇章音频');
     var done=0;
     function grab(it){
       return fetch(it.file,{cache:'force-cache'}).then(function(r){
         if(!r.ok) throw new Error(it.file+' HTTP '+r.status);
         return r.blob();
       }).then(function(b){ return b.arrayBuffer(); }).then(function(ab){
-        done++; settingsFlash('正在读取音频 '+done+'/'+all.length+'…', false);
-        return {name:it.zip,data:new Uint8Array(ab),bytes:ab.byteLength,it:it};
-      }).catch(function(){ done++; settingsFlash('正在读取音频 '+done+'/'+all.length+'…', false); return null; });
+        done++; settingsFlash('正在读取音频 '+done+'/'+items.length+'…', false);
+        return {name:it.zip,data:new Uint8Array(ab)};
+      }).catch(function(){ done++; settingsFlash('正在读取音频 '+done+'/'+items.length+'…', false); return null; });
     }
-    return Promise.all(all.map(grab)).then(function(files){
-      var okFiles=files.filter(Boolean), vOk=[], pOk=[];
-      okFiles.forEach(function(f){ if(f.it.word) vOk.push(f); else pOk.push(f); });
-      if(!okFiles.length) throw new Error('音频文件读取失败');
-      var unitTitle=(UNITS.find(function(x){return x.key===u;})||{}).title||'';
-      var manifest={course:settingsCourse(),unit:u,unitTitle:unitTitle,generatedAt:new Date().toISOString(),
-        vocabulary:vOk.map(function(f){return {word:f.it.word,file:f.name,bytes:f.bytes};}),
-        passages:pOk.map(function(f){return {p:f.it.p,title:f.it.title,kind:f.it.kind,file:f.name,bytes:f.bytes};})};
-      var readme='离线音频包\r\n课程：'+manifest.course+'\r\n单元：Unit '+u+' '+unitTitle+'\r\n'+
-        '词汇音频：'+manifest.vocabulary.length+' 个\r\n篇章音频：'+manifest.passages.length+' 个\r\n\r\n'+
-        '使用方法：解压后双击 offline-player.html，选择“词汇音频”或“篇章跟读”播放。\r\n'+
-        '请保持 offline-player.html、manifest.json 与 audio 文件夹的相对位置不变。\r\n'+
-        '本包不含视频、文本与网页课程数据。\r\n';
-      return settingsPlayerTplPromise.then(function(tpl){
-        settingsPlayerTpl=tpl;
-        if(!settingsPlayerTpl) throw new Error('播放器模板加载失败');
-        var accent=settingsCourse()==='Think 1'?'#7C3AED':'#10B981';
-        var filesOut=[{name:'offline-player.html',data:new TextEncoder().encode(settingsPlayerHTML(manifest,accent))},
-                      {name:'manifest.json',data:new TextEncoder().encode(JSON.stringify(manifest,null,1))},
-                      {name:'README.txt',data:new TextEncoder().encode(readme)}].concat(okFiles.map(function(f){return {name:f.name,data:f.data};}));
-        settingsSaveBlob(settingsCourse().replace(/\s+/g,'')+'_Unit_'+u+'_音频包.zip', settingsZipStore(filesOut));
-        settingsFlash('已导出 '+okFiles.length+' 个音频'+(vOk.length?'（词汇 '+vOk.length+'）':'')+'（篇章 '+pOk.length+'）', true);
-      });
+    return Promise.all(items.map(grab)).then(function(files){
+      var ok=files.filter(Boolean);
+      if(!ok.length) throw new Error('音频文件读取失败');
+      var label=kind==='vocab'?'词汇音频':'篇章音频';
+      settingsSaveBlob(settingsCourse().replace(/\s+/g,'')+'_Unit_'+u+'_'+label+'.zip', settingsZipStore(ok));
+      settingsFlash('已导出 '+ok.length+' 个 MP3（'+label+'）', true);
     });
   }).catch(function(e){ settingsFlash('导出失败：'+e.message, false); })
   .then(function(){ if(btn) btn.disabled=false; });
@@ -1372,8 +1351,13 @@ if(setScrim) setScrim.addEventListener('click', settingsClose);
 document.addEventListener('keydown', function(e){ if(e.key==='Escape') settingsClose(); });
 if($('setNameSave')) $('setNameSave').addEventListener('click', settingsSaveName);
 if(setName) setName.addEventListener('keydown', function(e){ if(e.key==='Enter') settingsSaveName(); });
-if($('dlAudio')) $('dlAudio').addEventListener('click', settingsDownloadAudio);
-if(settingsCourse()==='Think 1' && $('setAudioCopy')) $('setAudioCopy').textContent='本课程词汇音频尚未制作，当前只打包篇章跟读音频；解压后双击 offline-player.html 即可离线播放。音频较大，下载可能需要几分钟，请保持页面打开。';
+if($('dlVocab')) $('dlVocab').addEventListener('click', function(){ settingsDownloadAudio('vocab'); });
+if($('dlPassages')) $('dlPassages').addEventListener('click', function(){ settingsDownloadAudio('passages'); });
+if(settingsCourse()==='Think 1'){
+  if($('dlVocab')) $('dlVocab').style.display='none';
+  if($('audioGrid')) $('audioGrid').style.gridTemplateColumns='1fr';
+  if($('setAudioCopy')) $('setAudioCopy').textContent='本课程词汇音频尚未制作，当前只提供篇章跟读 MP3；保存到平板 / 手机 / 电脑后，用系统播放器直接播放。音频较大，下载可能需要几分钟，请保持页面打开。';
+}
 settingsUnits();
 
 /* ═══════════ 返回 / 入口 ═══════════ */
