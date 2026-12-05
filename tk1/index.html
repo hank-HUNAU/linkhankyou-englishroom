@@ -539,13 +539,11 @@ body{font-family:var(--font);color:var(--ink);overflow:hidden;background:var(--b
     <div class="set-body">
       <section class="set-sec">
         <div class="set-sec-h">学习者</div>
-        <p class="set-sec-p">姓名只保存在本机浏览器，用于记录预习 / 复习进度。</p>
         <div class="set-name-row"><input id="setName" type="text" maxlength="12" placeholder="输入姓名" autocomplete="off"><button id="setNameSave" type="button">保存</button></div>
         <div class="set-hint" id="setNameMsg"></div>
       </section>
       <section class="set-sec">
         <div class="set-sec-h">学习统计</div>
-        <p class="set-sec-p">按本机已完成的篇章听读与词汇掌握情况统计。</p>
         <div class="set-stats">
           <div class="set-stat"><b id="stDone">0</b><span>已完成篇章</span><em id="stDoneSub">/ 0</em></div>
           <div class="set-stat"><b id="stUnits">0</b><span>已完成单元</span><em id="stUnitsSub">/ 0</em></div>
@@ -557,7 +555,6 @@ body{font-family:var(--font);color:var(--ink);overflow:hidden;background:var(--b
       </section>
       <section class="set-sec">
         <div class="set-sec-h">离线模式</div>
-        <p class="set-sec-p" id="setOfflineCopy">把整本书下载到本机缓存；之后断网也能打开网站、进入单元与篇章并播放音频。首次下载约 97MB，请保持页面打开。</p>
         <div class="set-offline">
           <div class="ol-bd"><b id="olStatus">未下载</b><span id="olSize">正在读取离线清单…</span></div>
           <button id="olBtn" type="button">下载离线包</button>
@@ -568,7 +565,6 @@ body{font-family:var(--font);color:var(--ink);overflow:hidden;background:var(--b
         <button class="set-remove" id="olRemove" type="button" style="display:none">移除离线包</button>
       </section>
     </div>
-    <div class="set-foot">进度保存在本机浏览器 · 换设备不自动同步</div>
   </aside>
 </div>
 
@@ -1296,10 +1292,7 @@ function olPaint(){
   $('olBar').style.width=pct+'%';
   $('olPct').textContent=pct+'%';
   $('olMsg').textContent=done+' / '+(totalFiles||0)+' 文件';
-  if(st && st.state==='done' && st.v===((m&&m.v)||'')) $('olHint').textContent='断网后从主屏幕或同一浏览器打开本页即可。';
-  else if(st && st.state==='pause') $('olHint').textContent='已暂停，可稍后继续；已下载的文件会保留。';
-  else if(st && st.state==='fail') $('olHint').textContent='有文件读取失败，可再次点击继续补齐。';
-  else $('olHint').textContent='首次下载文件较多，请保持页面打开，可随时暂停。';
+  if(!st || st.state==='done') $('olHint').textContent='';
 }
 async function olInit(){
   try{
@@ -1322,30 +1315,44 @@ async function olDownload(){
   if(!OL_MANIFEST) return;
   if(OL_RUNNING){ OL_STOP=1; return; }
   if(!window.caches){ $('olHint').textContent='当前浏览器不支持离线缓存。'; return; }
-  var files=OL_MANIFEST.files||[], btn=$('olBtn');
+  var files=OL_MANIFEST.files||[];
   OL_STOP=0; OL_RUNNING=true;
   OL_PROG={done:0,total:files.length,doneBytes:0,totalBytes:OL_MANIFEST.totalBytes||0};
-  olSet({v:OL_MANIFEST.v,done:0,total:files.length,doneBytes:0,totalBytes:OL_PROG.totalBytes,state:'run'});
   olPaint();
   if(navigator.storage && navigator.storage.persist){ try{ await navigator.storage.persist(); }catch(e){} }
   var cache;
   try{ cache=await caches.open(OL_CACHE); }
   catch(e){ OL_RUNNING=false; olSet({v:OL_MANIFEST.v,state:'fail'}); olPaint(); $('olHint').textContent='无法打开离线缓存：'+e.message; return; }
-  var idx=0, done=0, bytes=0, fail=0;
+
+  /* 断点扫描：已缓存的文件直接计入进度，只补缺失文件 */
+  var cached=new Array(files.length), done=0, bytes=0;
+  for(var i=0;i<files.length;i++){
+    if(OL_STOP) break;
+    try{ if(await cache.match(files[i].path,{ignoreSearch:true})){ cached[i]=1; done++; bytes+=files[i].bytes||0; } }catch(e){}
+    if(i%20===0){ OL_PROG.done=done; OL_PROG.doneBytes=bytes; olPaint(); }
+  }
+  OL_PROG.done=done; OL_PROG.doneBytes=bytes;
+  olSet({v:OL_MANIFEST.v,done:done,total:files.length,doneBytes:bytes,totalBytes:OL_PROG.totalBytes,state:'run'});
+  olPaint();
+  if(OL_STOP){ OL_RUNNING=false; var p=olGet()||{}; p.state='pause'; p.v=OL_MANIFEST.v; olSet(p); olPaint(); return; }
+  var missing=[];
+  for(var j=0;j<files.length;j++){ if(!cached[j]) missing.push(files[j]); }
+  if(!missing.length){
+    OL_RUNNING=false;
+    olSet({v:OL_MANIFEST.v,done:files.length,total:files.length,doneBytes:OL_PROG.totalBytes,totalBytes:OL_PROG.totalBytes,state:'done'});
+    olPaint(); toast('离线包已就绪 · 断网也能打开'); return;
+  }
+
+  var idx=0, fail=0;
   async function worker(){
     while(true){
       if(OL_STOP) return;
-      var i=idx++; if(i>=files.length) return;
-      var f=files[i];
+      var f=missing[idx++]; if(!f) return;
       try{
-        var hit=await cache.match(f.path,{ignoreSearch:true});
-        if(!hit){
-          var resp=await fetch(f.path,{cache:'no-store',headers:{'x-offline-pack':'1'}});
-          if(resp && resp.ok) await cache.put(f.path,resp);
-          else fail++;
-        }
+        var resp=await fetch(f.path,{cache:'no-store',headers:{'x-offline-pack':'1'}});
+        if(resp && resp.ok){ await cache.put(f.path,resp); done++; bytes+=f.bytes||0; }
+        else fail++;
       }catch(e){ fail++; }
-      done++; bytes+=f.bytes||0;
       OL_PROG.done=done; OL_PROG.doneBytes=bytes;
       if(done%4===0 || done===files.length){
         olSet({v:OL_MANIFEST.v,done:done,total:files.length,doneBytes:bytes,totalBytes:OL_PROG.totalBytes,state:'run'});
@@ -1356,10 +1363,9 @@ async function olDownload(){
   await Promise.all([worker(),worker(),worker(),worker()]);
   OL_RUNNING=false;
   if(OL_STOP){
-    var st=olGet()||{};
-    st.state='pause'; st.v=OL_MANIFEST.v; olSet(st); olPaint(); return;
+    var st=olGet()||{}; st.state='pause'; st.v=OL_MANIFEST.v; olSet(st); olPaint(); return;
   }
-  olSet({v:OL_MANIFEST.v,done:files.length,total:files.length,doneBytes:OL_PROG.totalBytes,totalBytes:OL_PROG.totalBytes,state:fail?'fail':'done'});
+  olSet({v:OL_MANIFEST.v,done:done,total:files.length,doneBytes:bytes,totalBytes:OL_PROG.totalBytes,state:fail?'fail':'done'});
   olPaint();
   if(!fail) toast('离线包下载完成 · 断网也能打开');
   else $('olHint').textContent='完成，但有 '+fail+' 个文件失败；可再次点击继续补齐。';
@@ -1383,8 +1389,6 @@ if($('setNameSave')) $('setNameSave').addEventListener('click', settingsSaveName
 if(setName) setName.addEventListener('keydown', function(e){ if(e.key==='Enter') settingsSaveName(); });
 if($('olBtn')) $('olBtn').addEventListener('click', olDownload);
 if($('olRemove')) $('olRemove').addEventListener('click', olRemove);
-if(settingsCourse()==='Think 1' && $('setOfflineCopy')) $('setOfflineCopy').textContent='把 Think 1 整本书下载到本机缓存；之后断网也能打开网站、进入单元与篇章并播放音频。首次下载约 78MB，请保持页面打开。';
-if(settingsCourse()==='Think F' && $('setOfflineCopy')) $('setOfflineCopy').textContent='把 Think F 整本书下载到本机缓存；之后断网也能打开网站、进入单元与篇章并播放音频。首次下载约 98MB，请保持页面打开。';
 settingsUnits();
 olInit();
 
