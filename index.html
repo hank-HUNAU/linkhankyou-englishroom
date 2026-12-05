@@ -353,6 +353,12 @@ body{font-family:var(--font);color:var(--ink);overflow:hidden;background:var(--b
 #shelfRoot .set-sec{background:#fff;border:1px solid rgba(60,60,67,.09);border-radius:18px;padding:16px;margin-bottom:13px;
   box-shadow:0 10px 26px -24px rgba(15,23,42,.4)}
 #shelfRoot .set-sec-h{font-size:14px;font-weight:900;letter-spacing:-.01em;color:#111827}
+#shelfRoot .set-course-row{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:11px}
+#shelfRoot .set-course-row button{appearance:none;border:1.5px solid #e2e8f0;background:#fff;border-radius:12px;
+  min-height:46px;cursor:pointer;font:900 13px var(--font);color:#475569;transition:.18s}
+#shelfRoot .set-course-row button:hover{border-color:var(--set-accent);background:var(--set-accent-soft)}
+#shelfRoot .set-course-row button.on{border-color:transparent;color:#fff;background:linear-gradient(135deg,var(--set-accent),var(--set-accent-2));
+  box-shadow:0 10px 20px -14px var(--set-accent)}
 #shelfRoot .set-sec-p{margin-top:4px;font-size:11.5px;font-weight:600;color:#64748b;line-height:1.65}
 #shelfRoot .set-name-row{display:flex;gap:8px;margin-top:11px}
 #shelfRoot .set-name-row input{flex:1;min-width:0;height:42px;border:1.5px solid #e2e8f0;border-radius:12px;
@@ -425,43 +431,33 @@ body{font-family:var(--font);color:var(--ink);overflow:hidden;background:var(--b
 </style><script>
 (function(){
   var COURSES={thinkf:{label:'Think F',color:'#10B981'},think1:{label:'Think 1',color:'#7C3AED'}};
+  var CKEY='think_current_course';
   var path=(location.pathname||'').toLowerCase();
   var here=path.indexOf('/tk1/')>=0?'think1':'thinkf';
+  function getSaved(){ try{ var v=localStorage.getItem(CKEY); return v==='thinkf'||v==='think1'?v:null; }catch(e){ return null; } }
+  function setSaved(c){ try{ localStorage.setItem(CKEY,c); }catch(e){} }
   var q=(location.search||'').match(/[?&]course=(thinkf|think1)(?:[&#]|$)/);
   var want=q?q[1]:null;
-  if(want&&want!==here){
+  if(!want){
+    want=getSaved()||'thinkf';
+    try{ history.replaceState(null,'',location.pathname+'?course='+want+location.hash); }catch(e){}
+  }
+  setSaved(want);
+  if(want!==here){
     var target=want==='think1'?'tk1/index.html':'index.html';
     if(here==='think1'&&want==='thinkf') target='../index.html';
     location.replace(target+'?course='+want);
     return;
   }
-  if(!want){ try{ history.replaceState(null,'',location.pathname+'?course='+here+location.hash); }catch(e){} }
   function go(c){
     if(c===here) return;
+    setSaved(c);
     var base;
     if(c==='think1') base=(here==='think1'?'index.html':'tk1/index.html');
     else base=(here==='think1'?'../index.html':'index.html');
     location.href=base+'?course='+c;
   }
-  function mount(){
-    if(document.getElementById('tfCourseSwitcher')) return;
-    var bar=document.createElement('div');
-    bar.id='tfCourseSwitcher';
-    bar.setAttribute('aria-label','课程切换');
-    bar.style.cssText='position:fixed;top:8px;left:50%;transform:translateX(-50%);z-index:2147483000;display:flex;align-items:center;gap:6px;padding:4px;border-radius:999px;background:rgba(255,255,255,.94);border:.5px solid rgba(15,23,42,.16);box-shadow:0 6px 20px -10px rgba(15,23,42,.35);font-family:inherit;';
-    ['thinkf','think1'].forEach(function(c){
-      var b=document.createElement('button');
-      b.type='button';
-      b.textContent=COURSES[c].label;
-      b.setAttribute('data-course',c);
-      var on=(c===here);
-      b.style.cssText='appearance:none;border:0;cursor:pointer;padding:6px 13px;border-radius:999px;font-family:inherit;font-size:12px;font-weight:500;line-height:1.2;color:'+(on?'#ffffff':'#475569')+';background:'+(on?COURSES[c].color:'transparent')+';';
-      b.onclick=function(){ go(c); };
-      bar.appendChild(b);
-    });
-    (document.body||document.documentElement).appendChild(bar);
-  }
-  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',mount); else mount();
+  window.thinkGoCourse=go;
 })();
 </script></head><body>
 <div id="toast" class="toast"></div>
@@ -539,6 +535,13 @@ body{font-family:var(--font);color:var(--ink);overflow:hidden;background:var(--b
       <button class="set-close" id="setClose" type="button" aria-label="关闭设置">×</button>
     </div>
     <div class="set-body">
+      <section class="set-sec">
+        <div class="set-sec-h">教材</div>
+        <div class="set-course-row" role="group" aria-label="切换教材">
+          <button type="button" data-course="thinkf" aria-pressed="false">TH!NK F</button>
+          <button type="button" data-course="think1" aria-pressed="false">TH!NK 1</button>
+        </div>
+      </section>
       <section class="set-sec">
         <div class="set-sec-h">学习者</div>
         <div class="set-name-row"><input id="setName" type="text" maxlength="12" placeholder="输入姓名" autocomplete="off"><button id="setNameSave" type="button">保存</button></div>
@@ -1308,7 +1311,6 @@ function settingsStats(){
 function settingsOpen(){
   if(!setPanel) return;
   setPanel.classList.add('on'); setScrim.classList.add('on');
-  var cb=document.querySelector('[aria-label="课程切换"]'); if(cb) cb.style.visibility='hidden';
   setPanel.setAttribute('aria-hidden','false'); if(setBtn) setBtn.setAttribute('aria-expanded','true');
   var n=getStudent(); if(setName) setName.value=(n && n!=='访客')?n:'';
   settingsToast('', false);
@@ -1318,7 +1320,6 @@ function settingsOpen(){
 function settingsClose(){
   if(!setPanel) return;
   setPanel.classList.remove('on'); setScrim.classList.remove('on');
-  var cb2=document.querySelector('[aria-label="课程切换"]'); if(cb2) cb2.style.visibility='';
   setPanel.setAttribute('aria-hidden','true'); if(setBtn) setBtn.setAttribute('aria-expanded','false');
 }
 function settingsSaveName(){
@@ -1326,6 +1327,27 @@ function settingsSaveName(){
   if(!v){ settingsToast('请输入姓名', false); if(setName) setName.focus(); return; }
   setStudent(v); refreshWho();
   settingsToast('已保存：'+v, true); toast('姓名已保存');
+}
+function settingsPaintCourse(){
+  var c=(settingsCourse()==='Think 1')?'think1':'thinkf';
+  var bs=document.querySelectorAll('.set-course-row [data-course]');
+  for(var i=0;i<bs.length;i++){
+    var on=bs[i].getAttribute('data-course')===c;
+    bs[i].classList.toggle('on',on);
+    bs[i].setAttribute('aria-pressed',on?'true':'false');
+  }
+}
+function settingsBindCourse(){
+  var bs=document.querySelectorAll('.set-course-row [data-course]');
+  for(var i=0;i<bs.length;i++){
+    bs[i].addEventListener('click',function(){
+      var c=this.getAttribute('data-course');
+      var now=(settingsCourse()==='Think 1')?'think1':'thinkf';
+      if(c===now) return;
+      if(window.thinkGoCourse) window.thinkGoCourse(c);
+    });
+  }
+  settingsPaintCourse();
 }
 function settingsDownload(name, obj){
   var blob=new Blob([JSON.stringify(obj,null,1)],{type:'application/json;charset=utf-8'});
@@ -1428,6 +1450,7 @@ async function olDownload(){
   var missing=[];
   for(var j=0;j<files.length;j++){ if(!cached[j]) missing.push(files[j]); }
   if(!missing.length){
+    await olCacheCrossShell(cache);
     OL_RUNNING=false;
     olSet({v:OL_MANIFEST.v,done:files.length,total:files.length,doneBytes:OL_PROG.totalBytes,totalBytes:OL_PROG.totalBytes,state:'done'});
     olPaint(); toast('离线包已就绪 · 断网也能打开'); return;
@@ -1451,6 +1474,7 @@ async function olDownload(){
     }
   }
   await Promise.all([worker(),worker(),worker(),worker()]);
+  await olCacheCrossShell(cache);
   OL_RUNNING=false;
   if(OL_STOP){
     var st=olGet()||{}; st.state='pause'; st.v=OL_MANIFEST.v; olSet(st); olPaint(); return;
@@ -1459,6 +1483,19 @@ async function olDownload(){
   olPaint();
   if(!fail) toast('离线包下载完成 · 断网也能打开');
   else $('olHint').textContent='完成，但有 '+fail+' 个文件失败；可再次点击继续补齐。';
+}
+async function olCacheCrossShell(cache){
+  /* 离线包只列本书文件；这里额外缓存另一本书的外壳，保证断网也能从设置切教材 */
+  var cross=(OL_MANIFEST && OL_MANIFEST.course==='Think 1')
+    ? ['../index.html','../manifest.webmanifest','../ui.css','../ui.js','../sw.js']
+    : ['tk1/index.html','tk1/manifest.webmanifest','tk1/ui.css','tk1/ui.js','tk1/sw.js'];
+  for(var i=0;i<cross.length;i++){
+    try{
+      if(await cache.match(cross[i],{ignoreSearch:true})) continue;
+      var r=await fetch(cross[i],{cache:'no-store',headers:{'x-offline-pack':'1'}});
+      if(r && r.ok) await cache.put(cross[i],r);
+    }catch(e){}
+  }
 }
 async function olRemove(){
   if(!OL_MANIFEST || !confirm('移除离线包？只会释放本机缓存，学习进度保留。')) return;
@@ -1476,6 +1513,7 @@ if(setClose) setClose.addEventListener('click', settingsClose);
 if(setScrim) setScrim.addEventListener('click', settingsClose);
 document.addEventListener('keydown', function(e){ if(e.key==='Escape') settingsClose(); });
 if($('setNameSave')) $('setNameSave').addEventListener('click', settingsSaveName);
+settingsBindCourse();
 if(setName) setName.addEventListener('keydown', function(e){ if(e.key==='Enter') settingsSaveName(); });
 if($('olBtn')) $('olBtn').addEventListener('click', olDownload);
 if($('olRemove')) $('olRemove').addEventListener('click', olRemove);

@@ -8,7 +8,7 @@
  *
  * 版本：改动缓存清单或策略时**必须**改 V（activate 会清掉旧版本缓存）。
  */
-const V = '2026-12-05.2';
+const V = '2026-12-05.3';
 const SHELL = 'think-shell-' + V;      // 应用外壳（预缓存）
 const RUNTIME = 'think-pages-' + V;    // 页面/静态资源运行时缓存
 const MEDIA = 'think-media-' + V;      // 音频
@@ -100,8 +100,13 @@ async function netFirst(req) {
     }
     return resp;
   } catch (_) {
-    const hit = await caches.match(req, { ignoreSearch: true });
-    if (hit) return hit;
+    // 先查外壳/运行时缓存，最后才查整本书离线包，避免旧版首页盖住新版 UI
+    let hit = null;
+    for (const name of [RUNTIME, SHELL, CONTENT]) {
+      const c = await caches.open(name);
+      hit = await c.match(req, { ignoreSearch: true });
+      if (hit) return hit;
+    }
     const shell = await caches.match('./index.html', { ignoreSearch: true });
     if (shell) return shell;
     return new Response('<h1>离线</h1><p>本页尚未缓存，请联网后再试。</p>',
