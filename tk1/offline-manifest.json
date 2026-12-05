@@ -1,14 +1,14 @@
 {
- "v": "2026-12-05.1",
+ "v": "2026-12-05.2",
  "course": "Think 1",
  "updatedAt": "2026-12-05",
  "note": "整本书离线包：页面/音频/字幕/词汇数据；由设置区下载进 think-content 缓存，断网可用。",
  "totalFiles": 451,
- "totalBytes": 81783825,
+ "totalBytes": 81785017,
  "files": [
   {
    "path": "index.html",
-   "bytes": 162845,
+   "bytes": 163807,
    "kind": "shell"
   },
   {
@@ -23,12 +23,12 @@
   },
   {
    "path": "manifest.webmanifest",
-   "bytes": 989,
+   "bytes": 985,
    "kind": "shell"
   },
   {
    "path": "sw.js",
-   "bytes": 6554,
+   "bytes": 6788,
    "kind": "shell"
   },
   {

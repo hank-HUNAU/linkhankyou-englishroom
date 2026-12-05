@@ -1,14 +1,14 @@
 {
- "v": "2026-12-05.1",
+ "v": "2026-12-05.2",
  "course": "Think F",
  "updatedAt": "2026-12-05",
  "note": "整本书离线包：页面/音频/字幕/词汇数据；由设置区下载进 think-content 缓存，断网可用。",
  "totalFiles": 1446,
- "totalBytes": 102253614,
+ "totalBytes": 102254819,
  "files": [
   {
    "path": "index.html",
-   "bytes": 167952,
+   "bytes": 168923,
    "kind": "shell"
   },
   {
@@ -28,7 +28,7 @@
   },
   {
    "path": "sw.js",
-   "bytes": 6554,
+   "bytes": 6788,
    "kind": "shell"
   },
   {

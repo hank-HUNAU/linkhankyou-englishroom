@@ -2,7 +2,7 @@
 <html lang="zh-CN"><head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-<title>TH!NK One · Think 1 英语学习中心</title>
+<title>TH!NK 1 · Think 1 英语学习中心</title>
 <meta name="theme-color" content="#10B981">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -475,9 +475,9 @@ body{font-family:var(--font);color:var(--ink);overflow:hidden;background:var(--b
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06A1.65 1.65 0 0 0 15 19.4a1.65 1.65 0 0 0-1 .6 1.65 1.65 0 0 0-.4 1.1V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.6 15a1.65 1.65 0 0 0-.6-1 1.65 1.65 0 0 0-1.1-.4H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.6c.38-.1.73-.36 1-.6.3-.3.4-.7.4-1.1V3a2 2 0 1 1 4 0v.09c0 .4.1.8.4 1.1.27.24.62.5 1 .6a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9c.1.38.36.73.6 1 .3.3.7.4 1.1.4H21a2 2 0 1 1 0 4h-.09c-.4 0-.8.1-1.1.4-.24.27-.5.62-.6 1z"/></svg>
             <span>设置</span>
           </button>
-          <div class="logo" aria-label="TH!NK One · Think 1">
+          <div class="logo" aria-label="TH!NK 1 · Think 1">
           <span class="think" aria-hidden="true">TH<span class="bang"></span>NK</span>
-          <span class="foundation" aria-hidden="true">One</span>
+          <span class="foundation" aria-hidden="true">1</span>
           <span class="edition" aria-hidden="true">SECOND EDITION</span>
         </div>
         </div>
@@ -1323,6 +1323,13 @@ async function olDownload(){
   var cache;
   try{ cache=await caches.open(OL_CACHE); }
   catch(e){ OL_RUNNING=false; olSet({v:OL_MANIFEST.v,state:'fail'}); olPaint(); $('olHint').textContent='无法打开离线缓存：'+e.message; return; }
+
+  /* 清单版本变了：清掉本课程旧缓存，强制更新 */
+  var old=olGet();
+  if(old && old.v && old.v!==OL_MANIFEST.v){
+    for(var z=0;z<files.length;z++){ try{ await cache.delete(files[z].path); }catch(e){} }
+    olSet(null);
+  }
 
   /* 断点扫描：已缓存的文件直接计入进度，只补缺失文件 */
   var cached=new Array(files.length), done=0, bytes=0;
