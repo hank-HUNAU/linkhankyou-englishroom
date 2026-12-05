@@ -1366,7 +1366,12 @@ async function olDownload(){
 }
 async function olRemove(){
   if(!OL_MANIFEST || !confirm('移除离线包？只会释放本机缓存，学习进度保留。')) return;
-  try{ await caches.delete(OL_CACHE); }catch(e){}
+  try{
+    var cache=await caches.open(OL_CACHE);
+    for(var i=0;i<(OL_MANIFEST.files||[]).length;i++){
+      try{ await cache.delete(OL_MANIFEST.files[i].path); }catch(e){}
+    }
+  }catch(e){}
   olSet(null); olPaint();
   toast('离线包已移除');
 }
