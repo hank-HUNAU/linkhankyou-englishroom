@@ -60,9 +60,13 @@ expect = "DB.TL=" + json.dumps({str(int(pg[1:])): timeline[pg] for pg in pages},
 htmls = [SITE / "index.html"] + sorted((SITE / "篇章页").glob("*.html"))
 for h in htmls:
     t = h.read_text(encoding="utf-8")
-    m = re.search(r"DB\.TL=\{.*?\};", t, re.S)
+    m = re.search(r"DB\.TL=.*", t)
     if not m or m.group(0) != expect:
         errs.append((h.name, "内联 DB.TL"))
+    if "/* ==TL-DATA-END== */" not in t:
+        errs.append((h.name, "TL-DATA-END 缺失"))
+    if h.name == "index.html" and "书架首页 / 单元页" not in t:
+        errs.append((h.name, "首页主脚本被吞"))
 
 result = {"pages": stat["pages"], "sentences": stat["sentences"],
           "html_checked": len(htmls), "errors": errs}

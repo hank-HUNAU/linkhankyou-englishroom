@@ -6,7 +6,7 @@
  "type": "听力",
  "n_sent": 36,
  "duration_s": 143.05,
- "source": "Think 1 alignment/SB_u02_p023_t04（句级对齐，双写 data/tl+alignment）；译文取自 data/zh 英中句对齐；2026-12-05 TAA 高置信边界合并上线；2026-12-05 TAA 高置信边界合并上线",
+ "source": "Think 1 alignment/SB_u02_p023_t04（句级对齐，双写 data/tl+alignment）；译文取自 data/zh 英中句对齐；2026-12-05 TAA 高置信边界合并上线；2026-12-05 TAA 高置信边界合并上线；2026-12-05 TAA 高置信边界合并上线",
  "sentences": [
   {
    "i": 0,

@@ -108,7 +108,7 @@ json.dump(new_timeline, open(SITE / "assets/timeline.json", "w", encoding="utf-8
 dbtl = "DB.TL=" + json.dumps(
     {str(int(pg[1:])): new_timeline[pg] for pg in pages},
     separators=(",", ":"), ensure_ascii=False) + ";"
-pat = re.compile(r"DB\.TL=\{.*?\};", re.S)
+pat = re.compile(r"DB\.TL=.*")
 html_files = [SITE / "index.html"] + sorted((SITE / "篇章页").glob("*.html"))
 changed_html = []
 for h in html_files:
