@@ -534,10 +534,10 @@ body{font-family:var(--font);color:var(--ink);overflow:hidden;background:var(--b
         <p class="set-sec-p">导出 JSON：课程目录、时间轴、课文分段与可用译文；音频不包含在内。</p>
         <label class="set-select-label">选择单元<select id="setUnit"></select></label>
         <div class="set-dl-grid">
-          <button class="set-dl primary" id="dlUnit" type="button">本单元数据<small>目录 + 时间轴 + 译文</small></button>
+          <button class="set-dl primary" id="dlUnit" type="button">本单元数据<small>目录 + 时间轴 + 课文分段</small></button>
           <button class="set-dl" id="dlBook" type="button">全书目录<small>12 单元结构 + 时间轴</small></button>
-          <button class="set-dl" id="dlQuiz" type="button">题库 JSON<small>Think 1 全量题库</small></button>
-          <button class="set-dl" id="dlCatalog" type="button">课程目录<small>catalog.json（Think 1）</small></button>
+          <button class="set-dl" id="dlQuiz" type="button">题库 JSON<small>课程题库</small></button>
+          <button class="set-dl" id="dlCatalog" type="button">课程目录<small>catalog.json</small></button>
         </div>
         <div class="set-hint" id="dlMsg"></div>
       </section>
@@ -1236,7 +1236,10 @@ function settingsUnitPayload(u){
   var list=PASSAGES[u]||[];
   return Promise.all([settingsFetchJSON('_book_extra.json'), Promise.all(list.map(function(p){
     var pg=pgOfKey(p.key), p3=setPad3(pg), tl=(DB.TL&&(DB.TL[pg]||DB.TL[String(pg)]))||[];
-    return settingsFetchJSON('data/zh/译文_tk1_p'+p3+'.json').then(function(z){
+    var zhP = settingsCourse()==='Think 1'
+      ? settingsFetchJSON('data/zh/译文_tk1_p'+p3+'.json')
+      : Promise.resolve(null);
+    return zhP.then(function(z){
       return {key:p.key,p:p.p,kind:p.kind,title:p.title,intro:p.intro,timeline:tl,
               translation:(z&&z.entries)||[]};
     });
@@ -1291,6 +1294,7 @@ if($('dlQuiz')) $('dlQuiz').addEventListener('click', function(){
     settingsFlash('已导出题库', true);
   });
 });
+if(settingsCourse()!=='Think 1' && $('dlCatalog')) $('dlCatalog').style.display='none';
 if($('dlCatalog')) $('dlCatalog').addEventListener('click', function(){
   settingsFlash('正在读取课程目录…', false);
   settingsFetchJSON('catalog.json').then(function(d){
