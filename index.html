@@ -1292,7 +1292,6 @@ function settingsOpen(){
   settingsToast('', false);
   if(setUnit && currentUnit) setUnit.value=String(currentUnit);
   settingsStats();
-  setTimeout(function(){ if(setName) setName.focus(); }, 180);
 }
 function settingsClose(){
   if(!setPanel) return;
