@@ -543,7 +543,7 @@ body{font-family:var(--font);color:var(--ink);overflow:hidden;background:var(--b
       </section>
       <section class="set-sec">
         <div class="set-sec-h">课本音频下载</div>
-        <p class="set-sec-p" id="setAudioCopy">只打包词汇音频与篇章跟读音频，附离线播放器；解压后双击 offline-player.html 即可离线播放。</p>
+        <p class="set-sec-p" id="setAudioCopy">只打包词汇音频与篇章跟读音频，附离线播放器；解压后双击 offline-player.html 即可离线播放。音频较大，下载可能需要几分钟，请保持页面打开。</p>
         <label class="set-select-label">选择单元<select id="setUnit"></select></label>
         <button class="set-audio-btn" id="dlAudio" type="button">
           <span class="sa-ic">↓</span>
@@ -1407,7 +1407,7 @@ function settingsPlayerHTML(m, accent){
 function settingsDownloadAudio(){
   var btn=$('dlAudio'), u=setUnit?setUnit.value:'1';
   if(btn) btn.disabled=true;
-  settingsFlash('正在准备音频包…', false);
+  settingsFlash('正在准备音频包… 音频较大，请保持页面打开', false);
   settingsVoiceMap(u).then(function(voice){
     var vocab=settingsVocabPlan(u,voice), passages=settingsPassagePlan(u);
     var all=vocab.concat(passages);
@@ -1456,7 +1456,7 @@ document.addEventListener('keydown', function(e){ if(e.key==='Escape') settingsC
 if($('setNameSave')) $('setNameSave').addEventListener('click', settingsSaveName);
 if(setName) setName.addEventListener('keydown', function(e){ if(e.key==='Enter') settingsSaveName(); });
 if($('dlAudio')) $('dlAudio').addEventListener('click', settingsDownloadAudio);
-if(settingsCourse()==='Think 1' && $('setAudioCopy')) $('setAudioCopy').textContent='本课程词汇音频尚未制作，当前只打包篇章跟读音频；解压后双击 offline-player.html 即可离线播放。';
+if(settingsCourse()==='Think 1' && $('setAudioCopy')) $('setAudioCopy').textContent='本课程词汇音频尚未制作，当前只打包篇章跟读音频；解压后双击 offline-player.html 即可离线播放。音频较大，下载可能需要几分钟，请保持页面打开。';
 settingsUnits();
 
 /* ═══════════ 返回 / 入口 ═══════════ */
