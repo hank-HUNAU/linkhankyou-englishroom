@@ -89,7 +89,7 @@
 <body>
 <header>
   <div class="hd">
-    <button class="back" id="backBtn" type="button">← 返回</button>
+    <button class="back" id="backBtn" type="button" data-vocab-back="1">← 返回单元页</button>
     <div class="hd-t">
       <h1 id="pageTitle">单元词汇</h1>
       <p id="pageSub">加载中…</p>
@@ -140,10 +140,9 @@ document.getElementById('pageTitle').textContent = 'Unit ' + u.n + (u.title ? ' 
 document.getElementById('pageSub').textContent = (u.sub ? u.sub + ' · ' : '') + '预习词表';
 document.getElementById('unitChip').textContent = 'Unit ' + u.n;
 
-/* 返回：能回退就回退（保留原书架/单元视图），否则回 Think 1 书架 */
+/* 返回单元页：直接定位到「单元词汇」模块，避免新标签页 history.back 回空白 */
 document.getElementById('backBtn').addEventListener('click', function(){
-  if(history.length > 1){ history.back(); }
-  else { location.href = 'index.html?course=think1'; }
+  location.href = 'index.html?course=think1&unit=' + encodeURIComponent(u.n) + '#vwEntry';
 });
 
 /* 中文遮罩开关 */

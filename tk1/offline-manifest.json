@@ -4,11 +4,11 @@
  "updatedAt": "2026-12-05",
  "note": "整本书离线包：页面/音频/字幕/词汇数据；由设置区下载进 think-content 缓存，断网可用。",
  "totalFiles": 451,
- "totalBytes": 81785892,
+ "totalBytes": 81847923,
  "files": [
   {
    "path": "index.html",
-   "bytes": 164285,
+   "bytes": 164585,
    "kind": "shell"
   },
   {
@@ -68,7 +68,7 @@
   },
   {
    "path": "主题词汇.html",
-   "bytes": 8550,
+   "bytes": 8583,
    "kind": "theme"
   },
   {
@@ -1333,212 +1333,212 @@
   },
   {
    "path": "词汇诊断/词汇诊断_u10_p092_experiencesabroad.html",
-   "bytes": 171062,
+   "bytes": 172531,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u10_p095_teensmakingplans.html",
-   "bytes": 163523,
+   "bytes": 164992,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u10_p096_improveourtown.html",
-   "bytes": 171882,
+   "bytes": 173351,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u10_p098_mythicalplaces.html",
-   "bytes": 166002,
+   "bytes": 167471,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u11_p102_changingbodies.html",
-   "bytes": 168725,
+   "bytes": 170194,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u11_p105_physicalproblems.html",
-   "bytes": 162282,
+   "bytes": 163751,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u11_p106_oldwivestales.html",
-   "bytes": 171519,
+   "bytes": 172988,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u12_p110_worldrecordbreaker.html",
-   "bytes": 179203,
+   "bytes": 180672,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u12_p113_travellingwell.html",
-   "bytes": 165087,
+   "bytes": 166556,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u12_p114_sofatravel.html",
-   "bytes": 173734,
+   "bytes": 175203,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u12_p116_hardjourneys.html",
-   "bytes": 176444,
+   "bytes": 177913,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u1_p012_doenjoylife.html",
-   "bytes": 160216,
+   "bytes": 161685,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u1_p015_hobbiesfamily.html",
-   "bytes": 158656,
+   "bytes": 160125,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u1_p016_freetimeblog.html",
-   "bytes": 168324,
+   "bytes": 169793,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u2_p020_messages.html",
-   "bytes": 160989,
+   "bytes": 162458,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u2_p023_shoppingtalks.html",
-   "bytes": 156259,
+   "bytes": 157728,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u2_p024_sundayforum.html",
-   "bytes": 162688,
+   "bytes": 164157,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u2_p026_banknotes.html",
-   "bytes": 162533,
+   "bytes": 164002,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u3_p030_superfoodinsects.html",
-   "bytes": 163473,
+   "bytes": 164942,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u3_p033_cafefood.html",
-   "bytes": 158300,
+   "bytes": 159769,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u3_p034_eatingworld.html",
-   "bytes": 163461,
+   "bytes": 164930,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u4_p038_oldfilms.html",
-   "bytes": 169108,
+   "bytes": 170577,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u4_p041_permission.html",
-   "bytes": 159430,
+   "bytes": 160899,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u4_p042_suziesaves.html",
-   "bytes": 162070,
+   "bytes": 163539,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u4_p044_familytraditions.html",
-   "bytes": 164810,
+   "bytes": 166279,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u5_p048_caveman.html",
-   "bytes": 169210,
+   "bytes": 170679,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u5_p051_rooms.html",
-   "bytes": 163127,
+   "bytes": 164596,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u5_p052_holidaycastle.html",
-   "bytes": 165311,
+   "bytes": 166780,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u6_p056_specialfriendship.html",
-   "bytes": 166151,
+   "bytes": 167620,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u6_p059_friendshipadvice.html",
-   "bytes": 165741,
+   "bytes": 167210,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u6_p060_penpals.html",
-   "bytes": 166335,
+   "bytes": 167804,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u6_p062_friendsinliterature.html",
-   "bytes": 166930,
+   "bytes": 168399,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u7_p066_drybath.html",
-   "bytes": 164902,
+   "bytes": 166371,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u7_p069_younginventors.html",
-   "bytes": 164468,
+   "bytes": 165937,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u7_p070_gadgetreviews.html",
-   "bytes": 166435,
+   "bytes": 167904,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u8_p074_sportingmoments.html",
-   "bytes": 171453,
+   "bytes": 172922,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u8_p077_teensandsport.html",
-   "bytes": 169000,
+   "bytes": 170469,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u8_p078_sportingfails.html",
-   "bytes": 167819,
+   "bytes": 169288,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u8_p080_unusualsports.html",
-   "bytes": 174520,
+   "bytes": 175989,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u9_p084_wildsideoflife.html",
-   "bytes": 168424,
+   "bytes": 169893,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u9_p087_kalaharibushman.html",
-   "bytes": 161782,
+   "bytes": 163251,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u9_p088_extremenature.html",
-   "bytes": 166572,
+   "bytes": 168041,
    "kind": "vocab"
   },
   {

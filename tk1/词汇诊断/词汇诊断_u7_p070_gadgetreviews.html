@@ -68,6 +68,14 @@ body {
 }
 
 /* ── 顶栏 ─────────────── */
+/* 返回单元页（诊断页统一入口） */
+.back-row{display:flex;align-items:center;margin:0 0 -2px}
+.back-home{appearance:none;display:inline-flex;align-items:center;gap:6px;padding:6px 11px;
+  border:1px solid rgba(124,58,237,.22);border-radius:999px;background:rgba(124,58,237,.08);
+  color:#7C3AED;font-family:inherit;font-size:11.5px;font-weight:800;line-height:1.2;cursor:pointer;
+  transition:all .18s ease}
+.back-home:hover{background:rgba(124,58,237,.14);border-color:rgba(124,58,237,.42);transform:translateY(-1px)}
+.back-home svg{flex:none}
 .topbar {
   flex-shrink: 0;
   padding: 14px 20px 12px;
@@ -1561,7 +1569,12 @@ td.dim-cell { font-size: 11px; color: #7C3AED; font-weight: 700; white-space: no
 <div class="app">
 
   <div class="topbar">
-    <div class="top-row">
+    <div class="back-row" data-vocab-back="1">
+    <button class="back-home" id="backBtn" type="button" title="返回单元词汇 / 篇章学习">
+      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M12 19l-7-7 7-7"/></svg><span>返回单元页</span>
+    </button>
+  </div>
+  <div class="top-row">
       <div class="top-title">Unit 7 · Website: Gadget reviews (year 2066)</div>
       <div class="top-sub" id="topSub">88 词</div>
     </div>
@@ -3847,5 +3860,18 @@ showTutorialIfNeeded();
    进度按篇存本机 localStorage；「档案」页提供 存档导出/恢复（JSON）做跨设备迁移。 */
 </script>
 <div style="text-align:center;color:#94a3b8;font-size:12px;padding:10px 0 26px">进度仅存本机浏览器 · 换设备请在「档案」页先「存档」再到新设备「恢复」</div>
+<script data-vocab-back-js>
+(function(){
+  var b=document.getElementById('backBtn');
+  if(!b) return;
+  var p=location.pathname||'';
+  var tm=p.match(/theme_u(\d+)\.html$/);
+  var pm=p.match(/_u(\d+)_p0*(\d+)_/);
+  var u=tm?tm[1]:(pm?pm[1]:'1');
+  var hash=tm?'#vwEntry':'#pgGrid';
+  var base=p.indexOf('tk1/')>=0?'../index.html?course=think1&unit=':'../index.html?unit=';
+  b.addEventListener('click',function(){ location.href=base+u+hash; });
+})();
+</script>
 </body>
 </html>

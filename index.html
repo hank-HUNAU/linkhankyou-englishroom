@@ -1557,6 +1557,14 @@ function boot(){
     var u = UNITS.find(function(x){ return x.key===um[1]; });
     if(u && u.live){
       openUnit(um[1]);
+      /* data-hash-scroll: 从诊断页返回时滚到对应模块 */
+      var h=location.hash;
+      if(h && h.length>1){
+        try{
+          var el=document.querySelector(h);
+          if(el) setTimeout(function(){ el.scrollIntoView({block:'start'}); },80);
+        }catch(e){}
+      }
     }
   }
   /* 未填姓名时引导填写，保证预习/复习进度可记录 */
