@@ -4,11 +4,11 @@
  "updatedAt": "2026-12-05",
  "note": "整本书离线包：页面/音频/字幕/词汇数据；由设置区下载进 think-content 缓存，断网可用。",
  "totalFiles": 451,
- "totalBytes": 81785017,
+ "totalBytes": 81785892,
  "files": [
   {
    "path": "index.html",
-   "bytes": 163807,
+   "bytes": 164285,
    "kind": "shell"
   },
   {
@@ -28,7 +28,7 @@
   },
   {
    "path": "sw.js",
-   "bytes": 6788,
+   "bytes": 7010,
    "kind": "shell"
   },
   {
@@ -68,7 +68,7 @@
   },
   {
    "path": "主题词汇.html",
-   "bytes": 8375,
+   "bytes": 8550,
    "kind": "theme"
   },
   {

@@ -4,11 +4,11 @@
  "updatedAt": "2026-12-05",
  "note": "整本书离线包：页面/音频/字幕/词汇数据；由设置区下载进 think-content 缓存，断网可用。",
  "totalFiles": 1446,
- "totalBytes": 102254819,
+ "totalBytes": 102255087,
  "files": [
   {
    "path": "index.html",
-   "bytes": 168923,
+   "bytes": 169401,
    "kind": "shell"
   },
   {
@@ -28,7 +28,7 @@
   },
   {
    "path": "sw.js",
-   "bytes": 6788,
+   "bytes": 7010,
    "kind": "shell"
   },
   {
@@ -878,62 +878,62 @@
   },
   {
    "path": "00_主题词汇/词汇诊断_theme_u1.html",
-   "bytes": 200030,
+   "bytes": 199994,
    "kind": "theme"
   },
   {
    "path": "00_主题词汇/词汇诊断_theme_u10.html",
-   "bytes": 200254,
+   "bytes": 200218,
    "kind": "theme"
   },
   {
    "path": "00_主题词汇/词汇诊断_theme_u11.html",
-   "bytes": 202327,
+   "bytes": 202291,
    "kind": "theme"
   },
   {
    "path": "00_主题词汇/词汇诊断_theme_u12.html",
-   "bytes": 199201,
+   "bytes": 199165,
    "kind": "theme"
   },
   {
    "path": "00_主题词汇/词汇诊断_theme_u2.html",
-   "bytes": 200118,
+   "bytes": 200082,
    "kind": "theme"
   },
   {
    "path": "00_主题词汇/词汇诊断_theme_u3.html",
-   "bytes": 200914,
+   "bytes": 200878,
    "kind": "theme"
   },
   {
    "path": "00_主题词汇/词汇诊断_theme_u4.html",
-   "bytes": 201080,
+   "bytes": 201044,
    "kind": "theme"
   },
   {
    "path": "00_主题词汇/词汇诊断_theme_u5.html",
-   "bytes": 200136,
+   "bytes": 200100,
    "kind": "theme"
   },
   {
    "path": "00_主题词汇/词汇诊断_theme_u6.html",
-   "bytes": 200957,
+   "bytes": 200921,
    "kind": "theme"
   },
   {
    "path": "00_主题词汇/词汇诊断_theme_u7.html",
-   "bytes": 201056,
+   "bytes": 201020,
    "kind": "theme"
   },
   {
    "path": "00_主题词汇/词汇诊断_theme_u8.html",
-   "bytes": 199884,
+   "bytes": 199848,
    "kind": "theme"
   },
   {
    "path": "00_主题词汇/词汇诊断_theme_u9.html",
-   "bytes": 201520,
+   "bytes": 201484,
    "kind": "theme"
   },
   {

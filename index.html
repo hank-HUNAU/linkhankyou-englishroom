@@ -163,7 +163,6 @@ body{font-family:var(--font);color:var(--ink);overflow:hidden;background:var(--b
 #shelfRoot .pg .kind{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.03em;padding:3px 8px;border-radius:var(--r-pill);
   background:rgba(124,58,237,.1);color:#7C3AED}
 #shelfRoot .pg .pt{margin-top:10px;font-weight:900;font-size:16.5px;letter-spacing:-.01em;color:#1e1b4b;line-height:1.3}
-#shelfRoot .pg .pps{margin-top:3px;font-size:11.5px;font-weight:700;color:#94a3b8}
 #shelfRoot .pg .acts{margin-top:13px;display:flex;flex-direction:column;gap:7px}
 #shelfRoot .pg .act{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 11px;border-radius:var(--r-sm);
   font-size:12.5px;font-weight:800;color:#4338ca;background:rgba(124,58,237,.07);border:1px solid transparent;transition:all .2s}
@@ -488,7 +487,7 @@ body{font-family:var(--font);color:var(--ink);overflow:hidden;background:var(--b
     <div class="wrap">
       <div class="crumb"><button id="unitBack"><svg class="ico sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h5v14H4z"/><path d="M12 8h8v11h-8z"/><path d="M3 21h18"/></svg> 书架</button><span>/</span><span id="unitCrumb"></span><span class="crumb-sub" id="unitSub"></span></div>
       <div class="taskzone" id="taskzone"></div>
-      <div class="sec"><span class="sec-h">单元主题词汇</span><span class="sec-n" id="vwCount"></span></div>
+      <div class="sec"><span class="sec-h">单元词汇</span><span class="sec-n" id="vwCount"></span></div>
       <div id="vwEntry"></div>
       <div class="sec" style="margin-top:30px;"><span class="sec-h">篇章学习</span><span class="sec-n" id="pgCount"></span></div>
       <div class="pg-grid" id="pgGrid"></div>
@@ -602,7 +601,7 @@ var UNITS = [
   { key:'12', n:12, title:'Moving about',     sub:'出行方式',    h:275, live:true  }
 ];
 
-/* 单元主题词汇（来源：Think Starter Wordlist.xlsx，按 UNIT NO 归类）
+/* 单元词汇（来源：Think Starter Wordlist.xlsx，按 UNIT NO 归类）
    字段：w 词/短语, ipa 音标, pos 词性, zh 释义, ex 例句 */
 var THEME = {
   "7": [
@@ -794,7 +793,7 @@ function stageProg(pg){
   var lg = followProg(pg);
   return { listen:!!lg.listen };
 }
-var THEME_TITLE = { '1':'单元主题词汇 · Unit 1 全书词表', '2':'单元主题词汇 · Unit 2 全书词表', '3':'单元主题词汇 · Unit 3 全书词表', '4':'单元主题词汇 · Unit 4 全书词表', '5':'单元主题词汇 · Unit 5 全书词表', '6':'单元主题词汇 · Unit 6 全书词表', '7':'单元主题词汇（运动·时间·月份·序数）', '8':'单元主题词汇 · Unit 8 全书词表', '9':'单元主题词汇 · Unit 9 全书词表', '10':'单元主题词汇 · Unit 10 全书词表', '11':'单元主题词汇 · Unit 11 全书词表', '12':'单元主题词汇（交通出行）' };
+var THEME_TITLE = { '1':'单元词汇 · Unit 1 全书词表', '2':'单元词汇 · Unit 2 全书词表', '3':'单元词汇 · Unit 3 全书词表', '4':'单元词汇 · Unit 4 全书词表', '5':'单元词汇 · Unit 5 全书词表', '6':'单元词汇 · Unit 6 全书词表', '7':'单元词汇（运动·时间·月份·序数）', '8':'单元词汇 · Unit 8 全书词表', '9':'单元词汇 · Unit 9 全书词表', '10':'单元词汇 · Unit 10 全书词表', '11':'单元词汇 · Unit 11 全书词表', '12':'单元词汇（交通出行）' };
 
 /* ── Toast ── */
 var toastEl = $('toast'), toastT = null;
@@ -851,13 +850,13 @@ function openUnit(key){
   showView('unit');
 }
 
-/* 单元主题词汇：入口卡 → 跳转独立词汇诊断页（与篇章词汇同一套三步流程）
+/* 单元词汇：入口卡 → 跳转独立词汇诊断页（与篇章词汇同一套三步流程）
    页面键 theme_u<单元号>，进度存 theme_u<单元号>_records_v2，任务区据此自动判定完成 */
 function themeKey(unitKey){ return 'theme_u' + unitKey; }
 function themeProgress(unitKey){ return vocabProgress(themeKey(unitKey)); }
 function openThemeVocabEngine(unitKey){
   var words = THEME[unitKey] || [];
-  if(!words.length){ toast('该单元主题词汇尚未整理'); return; }
+  if(!words.length){ toast('该单元词汇尚未整理'); return; }
   window.open('00_主题词汇/词汇诊断_' + themeKey(unitKey) + '.html','_blank');
 }
 
@@ -867,10 +866,10 @@ function renderThemeVocab(key){
   var vp = themeProgress(key);
   var pct = vp.pct;
   var done = vp.has && pct >= 100;
-  $('vwEntry').innerHTML = '<div class="tv'+(done?' done':'')+'" id="tvCard" tabindex="0" role="button" aria-label="进入单元主题词汇学习">'
+  $('vwEntry').innerHTML = '<div class="tv'+(done?' done':'')+'" id="tvCard" tabindex="0" role="button" aria-label="进入单元词汇学习">'
     + '<span class="tv-ic">'+ICON('book')+'</span>'
     + '<div class="tv-bd">'
-    +   '<div class="tv-t">'+esc(THEME_TITLE[key]||'单元主题词汇')+'</div>'
+    +   '<div class="tv-t">'+esc(THEME_TITLE[key]||'单元词汇')+'</div>'
     +   '<div class="tv-s">预习 · 复习 · 测试'+(vp.has?' · 已掌握 <b>'+vp.done+' / '+N+'</b>':'')+'</div>'
     +   '<div class="tv-bar"><i style="width:'+pct+'%"></i></div>'
     + '</div>'
@@ -901,7 +900,6 @@ function renderPassages(key){
     return '<div class="pg" data-key="'+p.key+'">'
       + '<span class="kind">'+esc(p.kind)+'</span>'
       + '<div class="pt">'+esc(p.title)+'</div>'
-      + '<div class="pps">'+p.p+' · '+esc(p.intro)+'</div>'
       + pgBadges(p)
       + '<div class="acts">'
       + '<div class="act" data-act="vocab"><span class="a-name">'+ICON('book','sm')+' 篇章词汇</span><span class="a-more">'+ICON('right','sm')+'</span></div>'
@@ -1039,7 +1037,7 @@ function launchTaskMaterial(unit, type, it){
   if(it.id==='theme'){
     report(name, unit, type, 'theme', 'start');
     openThemeVocabEngine(unit);
-    toast('已开始：'+(type==='preview'?'预习':'复习')+' · 单元主题词汇');
+    toast('已开始：'+(type==='preview'?'预习':'复习')+' · 单元词汇');
     return;
   }
   var meta = findPassageMeta(it.passageKey);
@@ -1120,7 +1118,7 @@ function renderTaskZone(unitKey){
         var tvx = (tv.has && tv.done) ? '<b> 已掌握 '+tv.done+'/'+tw+'</b>' : '';
         rows += '<div class="tz-row'+(doneThis?' done':'')+'" data-u="'+unitKey+'" data-t="'+g.type+'">'
           + '<span class="i-ic">'+ICON('folder')+'</span>'
-          + '<span class="i-bd"><span class="i-tl">'+esc(THEME_TITLE[unitKey]||'单元主题词汇')+'<span class="m">主题</span></span><span class="i-st">'+tw+' 词 · 预习 → 复习 → 测试'+tvx+'</span></span>'
+          + '<span class="i-bd"><span class="i-tl">'+esc(THEME_TITLE[unitKey]||'单元词汇')+'<span class="m">主题</span></span><span class="i-st">'+tw+' 词 · 预习 → 复习 → 测试'+tvx+'</span></span>'
           + '<span class="i-cta">'+(doneThis?'已完成':'开始 '+ICON('play','sm'))+'</span>'
           + mark + '</div>';
         return;

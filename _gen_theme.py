@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""单元主题词汇生成器：Think Starter Wordlist.xlsx → 词汇诊断_theme_uN.html（U1-U6/U8-U11 共 10 页）
+"""单元词汇生成器：Think Starter Wordlist.xlsx → 词汇诊断_theme_uN.html（U1-U6/U8-U11 共 10 页）
    + 回写主站 index.html 的 THEME/THEME_TITLE（U7/U12 保留现有手输版）。
    中文释义：_dict_cache.json 命中即用；缺失的联网查（有道）并写回缓存。
    用法：python _gen_theme.py [--offline]"""
@@ -92,8 +92,8 @@ for u in sorted(units):
     h = h[:_r0] + "const RAW = " + json.dumps(raw, ensure_ascii=False) + ";" + h[_r1:]
     h = re.sub(r"const TOTAL_COUNT = \d+;", "const TOTAL_COUNT = %d;" % len(raw), h, count=1)
     h = h.replace('key: "theme_u7",', 'key: "theme_u%d",' % u)
-    h = h.replace('title: "Unit 7 · 单元主题词汇"', 'title: "Unit %d · 单元主题词汇"' % u)
-    h = h.replace("<title>Unit 7 · 单元主题词汇 · 词汇诊断", "<title>Unit %d · 单元主题词汇 · 词汇诊断" % u)
+    h = h.replace('title: "Unit 7 · 单元词汇"', 'title: "Unit %d · 单元词汇"' % u)
+    h = h.replace("<title>Unit 7 · 单元词汇 · 词汇诊断", "<title>Unit %d · 单元词汇 · 词汇诊断" % u)
     fn = os.path.join(VD, "词汇诊断_theme_u%d.html" % u)
     open(fn, "w", encoding="utf-8").write(h)
     gen[u] = raw
@@ -114,7 +114,7 @@ new_theme = m.group(0)[:-2] + ",\n" + ",\n".join(add) + "\n};"
 site = site.replace(m.group(0), new_theme, 1)
 m2 = re.search(r"var THEME_TITLE = \{[^}]*\};", site)
 assert m2
-new_title = m2.group(0)[:-1] + "".join(", '%d':'单元主题词汇 · Unit %d 全书词表'" % (u, u) for u in sorted(gen)) + " };"
+new_title = m2.group(0)[:-1] + "".join(", '%d':'单元词汇 · Unit %d 全书词表'" % (u, u) for u in sorted(gen)) + " };"
 site = site.replace(m2.group(0), new_title, 1)
 open(IDX, "w", encoding="utf-8").write(site)
 print("主站 THEME/THEME_TITLE 扩充完成（+10 单元）")

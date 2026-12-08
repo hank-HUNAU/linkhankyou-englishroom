@@ -107,7 +107,7 @@ const CORRECT_OPT = { 'climb#unknown':'攀登，攀爬', 'board#unknown':'板，
   const csv = fs.readFileSync(path.join(__dirname, '词汇诊断', '干扰项审校工作表.csv'), 'utf8');
   const rows = csv.trim().split(/\r?\n/);
   ok('审校工作表已生成', rows.length > 100, '数据行=' + (rows.length - 1));
-  /* 篇章词汇页与单元主题词汇页共用同一套诊断模板，两处都要有覆盖表接线 */
+  /* 篇章词汇页与单元词汇页共用同一套诊断模板，两处都要有覆盖表接线 */
   const pageChecks = [
     ['词汇诊断', '词汇诊断_u12_p111_greatrace.html'],
     ['00_主题词汇', '词汇诊断_theme_u7.html']  /* 主题词汇页线上服务位置=库内 00_主题词汇/（2026-10-24 修：旧路径是仓库搬迁前的 ../Think F 教材资产/，已翻倍解析失败） */

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>单元主题词汇 · Think 1</title>
+<title>单元词汇 · Think 1</title>
 <style>
   :root{
     --pur:#7C3AED; --pur-d:#5B21B6; --pur-l:#EDE9FE;
@@ -91,7 +91,7 @@
   <div class="hd">
     <button class="back" id="backBtn" type="button">← 返回</button>
     <div class="hd-t">
-      <h1 id="pageTitle">单元主题词汇</h1>
+      <h1 id="pageTitle">单元词汇</h1>
       <p id="pageSub">加载中…</p>
     </div>
   </div>
@@ -158,7 +158,7 @@ function render(words){
   var list = document.getElementById('list');
   document.getElementById('cntChip').textContent = words.length + ' 词';
   if(!words.length){
-    list.outerHTML = '<div class="empty">该单元主题词汇尚未整理。</div>';
+    list.outerHTML = '<div class="empty">该单元词汇尚未整理。</div>';
     return;
   }
   list.innerHTML = words.map(function(x){
