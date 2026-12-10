@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "errors": [],
+  "checks": {
+    "index_total": 1970,
+    "cambridge_entries": 1962,
+    "cambridge_missing_files": 0,
+    "cambridge_bad_header": 0,
+    "archive_mp3": 1976,
+    "site_mp3": 1976,
+    "archive_site_diff": 0,
+    "shared_js_exists": true,
+    "shared_js_bytes": 97818,
+    "shared_js_has_helper": true,
+    "shared_js_youdao": false,
+    "pages": {
+      "total": 105,
+      "script": 105,
+      "prefix": 103,
+      "prefix_expected": 103,
+      "inline_voice": 12,
+      "youdao_inline": 0
+    },
+    "tk1_speak_button": true,
+    "tk1_term_leftover": false,
+    "thinkf_manifest_v": "2026-12-08.3",
+    "thinkf_manifest_files": 2213,
+    "thinkf_manifest_bytes": 100099805,
+    "thinkf_word_audio": 1977,
+    "thinkf_word_index": true,
+    "think1_manifest_v": "2026-12-08.3",
+    "think1_manifest_files": 2428,
+    "think1_manifest_bytes": 95955551,
+    "think1_word_audio": 1977,
+    "think1_word_index": true,
+    "thinkf_sw_v": "2026-12-08.3",
+    "think1_sw_v": "2026-12-08.3"
+  }
+}

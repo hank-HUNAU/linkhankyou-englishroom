@@ -1,5 +1,8 @@
 # -*- coding: utf-8 -*-
-"""词汇音频拉取器：剑桥真人发音（主）→ 有道（兜底）→ edge_tts（最终兜底，需依赖）。
+"""词汇音频拉取器：剑桥词典英音真人发音（主）→ 有道（仅剑桥缺失时兜底）→ edge_tts。
+   2026-12-08 订正：此前注释称「剑桥媒体带浏览器头也 403」已过时；实测加 User-Agent
+   即可直抓 dictionary.cambridge.org 词条页内 uk_pron mp3，完整升级见
+   _upgrade_vocab_audio_cambridge.py。
    词源 = 主题词汇 theme_uN.json（仓库 00_主题词汇/，含全部单元）+ 12 篇篇章词汇产出 json 的 tokens（kind=word 的 lemma）。
    落盘 = 正典 Think F 教材资产/00_词汇音频/<word>.mp3
    索引 = audio_index.json {word: {f, src}}（落归档 00_词汇音频/ 一份）。
@@ -14,9 +17,19 @@ def dictvoice_url(word, t="2"):
     return "https://dict.youdao.com/dictvoice?audio=" + urllib.parse.quote(word) + "&type=" + t  # type=2 英音
 
 def cambridge_uk(word):
-    """剑桥英汉词典（第三方 API）→ UK 真人音频 URL；无词条返回 ""。
-    2026-10-26 修：本脚本此前**根本没有剑桥调用**（docstring 声称剑桥主源但代码直接走有道，
-    还留着引用未定义变量 au 的死代码），U1-U4 词音频因此全是 Youdao 兜底。现补回剑桥主源。"""
+    """剑桥英音真人音频 URL；先直抓词条页，失败再走第三方 API；无词条返回 ""。
+    2026-12-08 修：直抓词条页内 /media/english/uk_pron/...mp3 已实测可用（需 UA），
+    不再因旧「403」判断熔断。"""
+    try:
+        page = "https://dictionary.cambridge.org/dictionary/english/" + urllib.parse.quote(word)
+        req = urllib.request.Request(page, headers=UA)
+        with urllib.request.urlopen(req, timeout=15) as r:
+            html = r.read().decode("utf-8", "ignore")
+        m = re.search(r'<source[^>]+src="(/media/english/uk_pron/[^"]+\.mp3)"', html)
+        if m:
+            return "https://dictionary.cambridge.org" + m.group(1)
+    except Exception:
+        pass
     try:
         url = "https://dictionary-api.eliaschen.dev/api/dictionary/en-cn/" + urllib.parse.quote(word)
         req = urllib.request.Request(url, headers={**UA, "Accept": "application/json"})
@@ -83,7 +96,6 @@ async def tts(word):
     return os.path.basename(out)
 
 import asyncio
-CAM_MEDIA_OK = True                            # 剑桥媒体防盗链熔断开关
 IDX_PATH = os.path.join(AUD, "audio_index.json")
 OLD = json.load(open(IDX_PATH, encoding="utf-8")) if os.path.exists(IDX_PATH) else {}
 idx = dict(OLD)                                    # 保留既有来源标注（cache 判定要读旧值）
@@ -98,19 +110,15 @@ for w in sorted(words):
         idx[w] = {"f": bn + ".mp3", "src": prev_src or "cache"}
         done += 1
         continue
-    # 主源：剑桥 UK 真人；兜底：有道英音；最终：edge_tts
-    # 实测：剑桥媒体 URL 有防盗链（带浏览器头也 403），故设熔断——首轮 403 后本轮回退有道，
-    #        不逐词空耗；音频真源因此为有道（真人英女），剑桥只稳定提供**音标**（见语音卡）。
+    # 主源：剑桥 UK 真人（直抓词条页 / 第三方 API 取剑桥媒体 URL）；兜底：有道英音；最终：edge_tts
+    # 2026-12-08：剑桥媒体加 User-Agent 即可下载，旧的「全局熔断」已移除。
     f = ""
     src = ""
-    global CAM_MEDIA_OK
-    cu = cambridge_uk(w) if CAM_MEDIA_OK else ""
+    cu = cambridge_uk(w)
     if cu:
         f = dl(cu, w, force=need_upgrade)
         if f:
             src = "cambridge"
-        else:
-            CAM_MEDIA_OK = False
     if not f:
         f = dl(dictvoice_url(w), w, force=need_upgrade)
         if f:

@@ -67,6 +67,8 @@
   .w-en{font-size:19px;font-weight:800;letter-spacing:.1px;line-height:1.25}
   .w-ipa{font-size:12.5px;color:var(--ink3);font-family:"Segoe UI",system-ui,sans-serif}
   .w-pos{font-size:11px;font-weight:700;color:var(--pur-d);background:var(--pur-l);border-radius:6px;padding:1px 7px}
+  .w-speak{margin-left:auto;flex:none;width:28px;height:28px;border:1px solid var(--pur-l);border-radius:8px;background:#fff;color:var(--pur-d);font-size:12px;font-weight:800;cursor:pointer}
+  .w-speak:active{transform:scale(.94)}
   .w-zh{font-size:15px;font-weight:700;color:var(--pur-d);line-height:1.5;cursor:pointer;user-select:none}
   .w-ex{font-size:13px;color:var(--ink2);line-height:1.6;padding-top:7px;border-top:1px dashed #EFECF9}
   .w-ex i{color:var(--ink3);font-style:normal;font-size:11.5px;margin-right:5px}
@@ -85,6 +87,8 @@
     .grid{grid-template-columns:1fr;gap:11px}
   }
 </style>
+<!-- CAMBRIDGE_AUDIO_JS -->
+<script src="../assets/word_audio_index.js"></script>
 </head>
 <body>
 <header>
@@ -135,8 +139,8 @@ function esc(s){
 var unitKey = qs('unit') || '12';
 var u = UNITS[unitKey] || {n:unitKey,title:'',sub:''};
 
-document.title = 'Unit ' + u.n + ' 主题词汇 · Think 1';
-document.getElementById('pageTitle').textContent = 'Unit ' + u.n + (u.title ? ' · ' + u.title : '') + ' · 主题词汇';
+document.title = 'Unit ' + u.n + ' 单元词汇 · Think 1';
+document.getElementById('pageTitle').textContent = 'Unit ' + u.n + (u.title ? ' · ' + u.title : '') + ' · 单元词汇';
 document.getElementById('pageSub').textContent = (u.sub ? u.sub + ' · ' : '') + '预习词表';
 document.getElementById('unitChip').textContent = 'Unit ' + u.n;
 
@@ -165,12 +169,18 @@ function render(words){
     var pos = x.pos ? '<span class="w-pos">' + esc(x.pos) + '</span>' : '';
     var ex  = x.ex ? '<div class="w-ex"><i>例</i>' + esc(x.ex) + '</div>' : '';
     return '<div class="w">'
-      + '<div class="w-top"><span class="w-en">' + esc(x.w) + '</span>' + ipa + pos + '</div>'
+      + '<div class="w-top"><span class="w-en">' + esc(x.w) + '</span>' + ipa + pos + '<button class="w-speak" type="button" data-w="' + esc(x.w) + '" aria-label="播放发音">听</button></div>'
       + '<div class="w-zh" title="点击可临时显示/隐藏">' + esc(x.zh || '—') + '</div>'
       + ex
       + '</div>';
   }).join('');
   /* 遮罩态下单卡点开中文 */
+  list.querySelectorAll('.w-speak').forEach(function(btn){
+    btn.addEventListener('click', function(e){
+      e.stopPropagation();
+      try { window.wordAudioSpeak(btn.getAttribute('data-w'), 0.85); } catch(err){}
+    });
+  });
   list.querySelectorAll('.w-zh').forEach(function(el){
     el.addEventListener('click', function(){
       if(!document.body.classList.contains('hidezh')) return;

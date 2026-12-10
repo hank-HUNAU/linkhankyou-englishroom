@@ -1,0 +1,634 @@
+{
+  "cambridge_entries": 1962,
+  "js": "assets\\word_audio_index.js",
+  "files": [
+    {
+      "path": "词汇诊断\\_模板_词汇诊断页.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "词汇诊断\\词汇诊断_u10_p092_firstwomaninspace.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "词汇诊断\\词汇诊断_u10_p095_prizegiving.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "词汇诊断\\词汇诊断_u10_p096_sportsachievers.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "词汇诊断\\词汇诊断_u10_p099_statues.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "词汇诊断\\词汇诊断_u11_p102_dolphins.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "词汇诊断\\词汇诊断_u11_p105_joshsholiday.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "词汇诊断\\词汇诊断_u11_p106_extinctanimals.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "词汇诊断\\词汇诊断_u11_p108_sequencing.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "词汇诊断\\词汇诊断_u12_p111_greatrace.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "词汇诊断\\词汇诊断_u12_p113_trainstation.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "词汇诊断\\词汇诊断_u12_p114_favjourney.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "词汇诊断\\词汇诊断_u12_p117_transport.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "词汇诊断\\词汇诊断_u1_p12_website.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "词汇诊断\\词汇诊断_u1_p15_quiz.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "词汇诊断\\词汇诊断_u1_p16_tshirt.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "词汇诊断\\词汇诊断_u1_p18_daniela.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "词汇诊断\\词汇诊断_u2_p027_masks.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "词汇诊断\\词汇诊断_u2_p20_messages.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "词汇诊断\\词汇诊断_u2_p23_dialogues.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "词汇诊断\\词汇诊断_u2_p24_birthday.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "词汇诊断\\词汇诊断_u3_p30_families.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "词汇诊断\\词汇诊断_u3_p33_family.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "词汇诊断\\词汇诊断_u3_p34_photo.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "词汇诊断\\词汇诊断_u3_p36_photos.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "词汇诊断\\词汇诊断_u4_p38_brochure.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "词汇诊断\\词汇诊断_u4_p41_directions.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "词汇诊断\\词汇诊断_u4_p42_shop.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "词汇诊断\\词汇诊断_u4_p45_parks.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "词汇诊断\\词汇诊断_u5_p048_robotics_club.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "词汇诊断\\词汇诊断_u5_p051_favourite_technology.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "词汇诊断\\词汇诊断_u5_p052_tech_break.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "词汇诊断\\词汇诊断_u5_p054_school_concert.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "词汇诊断\\词汇诊断_u6_p056_real_friend.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "词汇诊断\\词汇诊断_u6_p059_present_annie.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "词汇诊断\\词汇诊断_u6_p060_new_teacher.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "词汇诊断\\词汇诊断_u6_p063_welcoming_people.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "词汇诊断\\词汇诊断_u7_p67_sportwonders.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "词汇诊断\\词汇诊断_u7_p69_listening.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "词汇诊断\\词汇诊断_u7_p70_last4min.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "词汇诊断\\词汇诊断_u7_p72_rainyday.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "词汇诊断\\词汇诊断_u8_p075_musicintheforest.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "词汇诊断\\词汇诊断_u8_p077_musicians.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "词汇诊断\\词汇诊断_u8_p078_ateenagedj.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "词汇诊断\\词汇诊断_u8_p080_dances.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "词汇诊断\\词汇诊断_u9_p085_kitchenkids.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "词汇诊断\\词汇诊断_u9_p087_cooking.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "词汇诊断\\词汇诊断_u9_p088_inarestaurant.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "词汇诊断\\词汇诊断_u9_p090_offeringhelp.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "词汇诊断\\跟读听写_u8_p077_musicians.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "00_主题词汇\\词汇诊断_theme_u1.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": true
+    },
+    {
+      "path": "00_主题词汇\\词汇诊断_theme_u10.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": true
+    },
+    {
+      "path": "00_主题词汇\\词汇诊断_theme_u11.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": true
+    },
+    {
+      "path": "00_主题词汇\\词汇诊断_theme_u12.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": true
+    },
+    {
+      "path": "00_主题词汇\\词汇诊断_theme_u2.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": true
+    },
+    {
+      "path": "00_主题词汇\\词汇诊断_theme_u3.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": true
+    },
+    {
+      "path": "00_主题词汇\\词汇诊断_theme_u4.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": true
+    },
+    {
+      "path": "00_主题词汇\\词汇诊断_theme_u5.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": true
+    },
+    {
+      "path": "00_主题词汇\\词汇诊断_theme_u6.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": true
+    },
+    {
+      "path": "00_主题词汇\\词汇诊断_theme_u7.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": true
+    },
+    {
+      "path": "00_主题词汇\\词汇诊断_theme_u8.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": true
+    },
+    {
+      "path": "00_主题词汇\\词汇诊断_theme_u9.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": true
+    },
+    {
+      "path": "tk1\\词汇诊断\\词汇诊断_u10_p092_experiencesabroad.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "tk1\\词汇诊断\\词汇诊断_u10_p095_teensmakingplans.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "tk1\\词汇诊断\\词汇诊断_u10_p096_improveourtown.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "tk1\\词汇诊断\\词汇诊断_u10_p098_mythicalplaces.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "tk1\\词汇诊断\\词汇诊断_u11_p102_changingbodies.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "tk1\\词汇诊断\\词汇诊断_u11_p105_physicalproblems.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "tk1\\词汇诊断\\词汇诊断_u11_p106_oldwivestales.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "tk1\\词汇诊断\\词汇诊断_u12_p110_worldrecordbreaker.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "tk1\\词汇诊断\\词汇诊断_u12_p113_travellingwell.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "tk1\\词汇诊断\\词汇诊断_u12_p114_sofatravel.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "tk1\\词汇诊断\\词汇诊断_u12_p116_hardjourneys.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "tk1\\词汇诊断\\词汇诊断_u1_p012_doenjoylife.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "tk1\\词汇诊断\\词汇诊断_u1_p015_hobbiesfamily.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "tk1\\词汇诊断\\词汇诊断_u1_p016_freetimeblog.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "tk1\\词汇诊断\\词汇诊断_u2_p020_messages.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "tk1\\词汇诊断\\词汇诊断_u2_p023_shoppingtalks.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "tk1\\词汇诊断\\词汇诊断_u2_p024_sundayforum.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "tk1\\词汇诊断\\词汇诊断_u2_p026_banknotes.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "tk1\\词汇诊断\\词汇诊断_u3_p030_superfoodinsects.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "tk1\\词汇诊断\\词汇诊断_u3_p033_cafefood.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "tk1\\词汇诊断\\词汇诊断_u3_p034_eatingworld.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "tk1\\词汇诊断\\词汇诊断_u4_p038_oldfilms.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "tk1\\词汇诊断\\词汇诊断_u4_p041_permission.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "tk1\\词汇诊断\\词汇诊断_u4_p042_suziesaves.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "tk1\\词汇诊断\\词汇诊断_u4_p044_familytraditions.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "tk1\\词汇诊断\\词汇诊断_u5_p048_caveman.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "tk1\\词汇诊断\\词汇诊断_u5_p051_rooms.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "tk1\\词汇诊断\\词汇诊断_u5_p052_holidaycastle.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "tk1\\词汇诊断\\词汇诊断_u6_p056_specialfriendship.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "tk1\\词汇诊断\\词汇诊断_u6_p059_friendshipadvice.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "tk1\\词汇诊断\\词汇诊断_u6_p060_penpals.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "tk1\\词汇诊断\\词汇诊断_u6_p062_friendsinliterature.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "tk1\\词汇诊断\\词汇诊断_u7_p066_drybath.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "tk1\\词汇诊断\\词汇诊断_u7_p069_younginventors.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "tk1\\词汇诊断\\词汇诊断_u7_p070_gadgetreviews.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "tk1\\词汇诊断\\词汇诊断_u8_p074_sportingmoments.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "tk1\\词汇诊断\\词汇诊断_u8_p077_teensandsport.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "tk1\\词汇诊断\\词汇诊断_u8_p078_sportingfails.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "tk1\\词汇诊断\\词汇诊断_u8_p080_unusualsports.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "tk1\\词汇诊断\\词汇诊断_u9_p084_wildsideoflife.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "tk1\\词汇诊断\\词汇诊断_u9_p087_kalaharibushman.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    },
+    {
+      "path": "tk1\\词汇诊断\\词汇诊断_u9_p088_extremenature.html",
+      "injected": false,
+      "speak_patched": 0,
+      "voice_replaced": false
+    }
+  ],
+  "tk1_theme": {
+    "injected": false,
+    "changes": []
+  }
+}

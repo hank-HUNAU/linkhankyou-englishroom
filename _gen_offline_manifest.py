@@ -42,9 +42,16 @@ def build(course, base, out_name):
         ("data/tl/*.json", "data"),
         ("data/zh/*.json", "data"),
         ("assets/word_audio/*.mp3", "word_audio"),
+        ("assets/word_audio_index.js", "meta"),
     ]:
         for p in sorted(base.glob(pattern)):
             add(files, base, str(p.relative_to(base)), kind)
+
+    # Think 1 复用根目录的剑桥词音与索引（页面路径为 ../assets/...）
+    if base.name == "tk1":
+        add(files, base, "../assets/word_audio_index.js", "meta")
+        for p in sorted((ROOT / "assets" / "word_audio").glob("*.mp3")):
+            add(files, base, "../assets/word_audio/" + p.name, "word_audio")
 
     # 去重（同一路径只保留一次）
     seen, unique = set(), []
@@ -54,9 +61,9 @@ def build(course, base, out_name):
         seen.add(f["path"])
         unique.append(f)
     doc = {
-        "v": "2026-12-05.2",
+        "v": "2026-12-08.3",
         "course": course,
-        "updatedAt": "2026-12-05",
+        "updatedAt": "2026-12-08",
         "note": "整本书离线包：页面/音频/字幕/词汇数据；由设置区下载进 think-content 缓存，断网可用。",
         "totalFiles": len(unique),
         "totalBytes": sum(f["bytes"] for f in unique),

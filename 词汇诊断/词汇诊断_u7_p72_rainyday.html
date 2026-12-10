@@ -1602,6 +1602,8 @@ td.dim-cell { font-size: 11px; color: #7C3AED; font-weight: 700; white-space: no
   window.SwipeDeck=SD;
 })();
 </script>
+<!-- CAMBRIDGE_AUDIO_JS -->
+<script src="../assets/word_audio_index.js"></script>
 </head>
 <body>
 
@@ -2024,6 +2026,7 @@ let voices = [];
 function loadVoices(){ voices = window.speechSynthesis ? speechSynthesis.getVoices() : []; }
 if (window.speechSynthesis){ loadVoices(); speechSynthesis.onvoiceschanged = loadVoices; }
 function speak(text, rate){
+  try { if (window.wordAudioSpeak && window.wordAudioSpeak(text, rate)) return; } catch(e){}
   if (!window.speechSynthesis){ alert('当前浏览器不支持语音朗读。'); return; }
   try{
     speechSynthesis.cancel();
