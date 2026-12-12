@@ -1,10 +1,10 @@
 {
- "v": "2026-12-08.3",
+ "v": "2026-12-12.1",
  "course": "Think F",
- "updatedAt": "2026-12-08",
+ "updatedAt": "2026-12-12",
  "note": "整本书离线包：页面/音频/字幕/词汇数据；由设置区下载进 think-content 缓存，断网可用。",
  "totalFiles": 2213,
- "totalBytes": 100099805,
+ "totalBytes": 100100493,
  "files": [
   {
    "path": "index.html",
@@ -258,7 +258,7 @@
   },
   {
    "path": "篇章页/读写_096_sportsachievers.html",
-   "bytes": 180701,
+   "bytes": 181179,
    "kind": "page"
   },
   {
@@ -11068,7 +11068,7 @@
   },
   {
    "path": "assets/word_audio_index.js",
-   "bytes": 97818,
+   "bytes": 98028,
    "kind": "meta"
   }
  ]
