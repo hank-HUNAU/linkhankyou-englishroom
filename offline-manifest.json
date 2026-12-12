@@ -1,10 +1,10 @@
 {
- "v": "2026-12-12.1",
+ "v": "2026-12-12.2",
  "course": "Think F",
  "updatedAt": "2026-12-12",
  "note": "整本书离线包：页面/音频/字幕/词汇数据；由设置区下载进 think-content 缓存，断网可用。",
  "totalFiles": 2213,
- "totalBytes": 100100493,
+ "totalBytes": 100103709,
  "files": [
   {
    "path": "index.html",
@@ -68,192 +68,192 @@
   },
   {
    "path": "篇章页/读写_012_website.html",
-   "bytes": 109851,
+   "bytes": 109918,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_015_quiz.html",
-   "bytes": 109986,
+   "bytes": 110053,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_016_tshirt.html",
-   "bytes": 108112,
+   "bytes": 108179,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_018_daniela.html",
-   "bytes": 107542,
+   "bytes": 107609,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_020_messages.html",
-   "bytes": 108704,
+   "bytes": 108771,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_023_dialogues.html",
-   "bytes": 108046,
+   "bytes": 108113,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_024_birthday.html",
-   "bytes": 110328,
+   "bytes": 110395,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_027_masks.html",
-   "bytes": 109943,
+   "bytes": 110010,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_030_families.html",
-   "bytes": 109032,
+   "bytes": 109099,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_033_family.html",
-   "bytes": 109493,
+   "bytes": 109560,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_034_photo.html",
-   "bytes": 109079,
+   "bytes": 109146,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_036_photos.html",
-   "bytes": 107602,
+   "bytes": 107669,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_038_brochure.html",
-   "bytes": 109753,
+   "bytes": 109820,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_041_directions.html",
-   "bytes": 109228,
+   "bytes": 109295,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_042_shop.html",
-   "bytes": 110170,
+   "bytes": 110237,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_045_parks.html",
-   "bytes": 109950,
+   "bytes": 110017,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_048_robotics_club.html",
-   "bytes": 179238,
+   "bytes": 179305,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_051_favourite_technology.html",
-   "bytes": 178995,
+   "bytes": 179062,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_052_tech_break.html",
-   "bytes": 178678,
+   "bytes": 178745,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_054_school_concert.html",
-   "bytes": 179602,
+   "bytes": 179669,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_056_real_friend.html",
-   "bytes": 180295,
+   "bytes": 180362,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_059_present_annie.html",
-   "bytes": 180499,
+   "bytes": 180566,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_060_new_teacher.html",
-   "bytes": 180376,
+   "bytes": 180443,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_063_welcoming_people.html",
-   "bytes": 180073,
+   "bytes": 180140,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_067_sportwonders.html",
-   "bytes": 180802,
+   "bytes": 180869,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_069_listening.html",
-   "bytes": 179908,
+   "bytes": 179975,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_070_last4min.html",
-   "bytes": 180739,
+   "bytes": 180806,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_072_rainyday.html",
-   "bytes": 179804,
+   "bytes": 179871,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_075_musicintheforest.html",
-   "bytes": 180220,
+   "bytes": 180287,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_077_musicians.html",
-   "bytes": 180822,
+   "bytes": 180889,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_078_ateenagedj.html",
-   "bytes": 180051,
+   "bytes": 180118,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_080_dances.html",
-   "bytes": 180402,
+   "bytes": 180469,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_085_kitchenkids.html",
-   "bytes": 180772,
+   "bytes": 180839,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_087_cooking.html",
-   "bytes": 180048,
+   "bytes": 180115,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_088_inarestaurant.html",
-   "bytes": 179549,
+   "bytes": 179616,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_090_offeringhelp.html",
-   "bytes": 180305,
+   "bytes": 180372,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_092_firstwomaninspace.html",
-   "bytes": 180627,
+   "bytes": 180694,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_095_prizegiving.html",
-   "bytes": 180496,
+   "bytes": 180563,
    "kind": "page"
   },
   {
@@ -263,52 +263,52 @@
   },
   {
    "path": "篇章页/读写_099_statues.html",
-   "bytes": 181201,
+   "bytes": 181268,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_102_dolphins.html",
-   "bytes": 180704,
+   "bytes": 180771,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_105_joshsholiday.html",
-   "bytes": 180762,
+   "bytes": 180829,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_106_extinctanimals.html",
-   "bytes": 180527,
+   "bytes": 180594,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_108_sequencing.html",
-   "bytes": 179794,
+   "bytes": 179861,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_111_greatrace.html",
-   "bytes": 181020,
+   "bytes": 181087,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_113_trainstation.html",
-   "bytes": 180497,
+   "bytes": 180564,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_114_favjourney.html",
-   "bytes": 181337,
+   "bytes": 181404,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_117_transport.html",
-   "bytes": 181137,
+   "bytes": 181204,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_202_p202.html",
-   "bytes": 180604,
+   "bytes": 180671,
    "kind": "page"
   },
   {

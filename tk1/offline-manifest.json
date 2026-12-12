@@ -1,10 +1,10 @@
 {
- "v": "2026-12-12.1",
+ "v": "2026-12-12.2",
  "course": "Think 1",
  "updatedAt": "2026-12-12",
  "note": "整本书离线包：页面/音频/字幕/词汇数据；由设置区下载进 think-content 缓存，断网可用。",
  "totalFiles": 2428,
- "totalBytes": 95955887,
+ "totalBytes": 95959391,
  "files": [
   {
    "path": "index.html",
@@ -73,242 +73,242 @@
   },
   {
    "path": "篇章页/读写_tk1_012_doenjoylife.html",
-   "bytes": 172071,
+   "bytes": 172144,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_tk1_015_hobbiesfamily.html",
-   "bytes": 171796,
+   "bytes": 171869,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_tk1_016_freetimeblog.html",
-   "bytes": 172336,
+   "bytes": 172409,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_tk1_018_freeactivities.html",
-   "bytes": 44311,
+   "bytes": 44384,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_tk1_020_messages.html",
-   "bytes": 172827,
+   "bytes": 172900,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_tk1_023_shoppingtalks.html",
-   "bytes": 170608,
+   "bytes": 170681,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_tk1_024_sundayforum.html",
-   "bytes": 171867,
+   "bytes": 171940,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_tk1_026_banknotes.html",
-   "bytes": 171737,
+   "bytes": 171810,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_tk1_030_superfoodinsects.html",
-   "bytes": 172059,
+   "bytes": 172132,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_tk1_033_cafefood.html",
-   "bytes": 172253,
+   "bytes": 172326,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_tk1_034_eatingworld.html",
-   "bytes": 171353,
+   "bytes": 171426,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_tk1_036_apologising.html",
-   "bytes": 44888,
+   "bytes": 44961,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_tk1_038_oldfilms.html",
-   "bytes": 173613,
+   "bytes": 173686,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_tk1_041_permission.html",
-   "bytes": 171427,
+   "bytes": 171500,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_tk1_042_suziesaves.html",
-   "bytes": 170456,
+   "bytes": 170529,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_tk1_044_familytraditions.html",
-   "bytes": 171963,
+   "bytes": 172036,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_tk1_048_caveman.html",
-   "bytes": 172752,
+   "bytes": 172825,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_tk1_051_rooms.html",
-   "bytes": 173588,
+   "bytes": 173661,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_tk1_052_holidaycastle.html",
-   "bytes": 171034,
+   "bytes": 171107,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_tk1_054_suggestions.html",
-   "bytes": 46264,
+   "bytes": 46337,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_tk1_056_specialfriendship.html",
-   "bytes": 173110,
+   "bytes": 173183,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_tk1_059_friendshipadvice.html",
-   "bytes": 173921,
+   "bytes": 173994,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_tk1_060_penpals.html",
-   "bytes": 172352,
+   "bytes": 172425,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_tk1_062_friendsinliterature.html",
-   "bytes": 173301,
+   "bytes": 173374,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_tk1_066_drybath.html",
-   "bytes": 173134,
+   "bytes": 173207,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_tk1_069_younginventors.html",
-   "bytes": 173571,
+   "bytes": 173644,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_tk1_070_gadgetreviews.html",
-   "bytes": 171656,
+   "bytes": 171729,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_tk1_072_repetition.html",
-   "bytes": 46433,
+   "bytes": 46506,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_tk1_074_sportingmoments.html",
-   "bytes": 174510,
+   "bytes": 174583,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_tk1_077_teensandsport.html",
-   "bytes": 175117,
+   "bytes": 175190,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_tk1_078_sportingfails.html",
-   "bytes": 172451,
+   "bytes": 172524,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_tk1_080_unusualsports.html",
-   "bytes": 174789,
+   "bytes": 174862,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_tk1_084_wildsideoflife.html",
-   "bytes": 174997,
+   "bytes": 175070,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_tk1_087_kalaharibushman.html",
-   "bytes": 174605,
+   "bytes": 174678,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_tk1_088_extremenature.html",
-   "bytes": 171900,
+   "bytes": 171973,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_tk1_090_compliments.html",
-   "bytes": 47715,
+   "bytes": 47788,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_tk1_092_experiencesabroad.html",
-   "bytes": 175399,
+   "bytes": 175472,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_tk1_095_teensmakingplans.html",
-   "bytes": 173126,
+   "bytes": 173199,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_tk1_096_improveourtown.html",
-   "bytes": 172944,
+   "bytes": 173017,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_tk1_098_mythicalplaces.html",
-   "bytes": 173787,
+   "bytes": 173860,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_tk1_102_changingbodies.html",
-   "bytes": 173454,
+   "bytes": 173527,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_tk1_105_physicalproblems.html",
-   "bytes": 173345,
+   "bytes": 173418,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_tk1_106_oldwivestales.html",
-   "bytes": 173435,
+   "bytes": 173508,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_tk1_108_sympathising.html",
-   "bytes": 46707,
+   "bytes": 46780,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_tk1_110_worldrecordbreaker.html",
-   "bytes": 175864,
+   "bytes": 175937,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_tk1_113_travellingwell.html",
-   "bytes": 173844,
+   "bytes": 173917,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_tk1_114_sofatravel.html",
-   "bytes": 172621,
+   "bytes": 172694,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_tk1_116_hardjourneys.html",
-   "bytes": 175301,
+   "bytes": 175374,
    "kind": "page"
   },
   {
