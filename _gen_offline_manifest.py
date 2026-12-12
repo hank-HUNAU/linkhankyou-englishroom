@@ -61,7 +61,7 @@ def build(course, base, out_name):
         seen.add(f["path"])
         unique.append(f)
     doc = {
-        "v": "2026-12-12.2",
+        "v": "2026-12-12.3",
         "course": course,
         "updatedAt": "2026-12-12",
         "note": "整本书离线包：页面/音频/字幕/词汇数据；由设置区下载进 think-content 缓存，断网可用。",

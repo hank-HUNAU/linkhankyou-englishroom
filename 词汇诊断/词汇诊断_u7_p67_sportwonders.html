@@ -368,6 +368,10 @@ body {
   color: #fff;
 }
 
+.fuzzy-chip{position:absolute;top:0;left:0;font-size:10px;font-weight:800;padding:3px 9px;border-radius:10px 0 10px 0;background:#fef3c7;color:#b45309;border:1px solid rgba(217,119,6,.35);white-space:nowrap;}
+
+.fuzzy-chip{position:absolute;top:0;left:0;font-size:10px;font-weight:800;padding:3px 9px;border-radius:10px 0 10px 0;background:#fef3c7;color:#b45309;border:1px solid rgba(217,119,6,.35);white-space:nowrap;}
+
 .upgrade-tag {
   position: absolute; top: 50%; left: 50%;
   transform: translate(-50%, -50%) scale(0.7);
@@ -1736,7 +1740,7 @@ if (document.fonts && document.fonts.ready) {
       · 测试答错自动安排更短的复习间隔
     </div>
     <ol>
-      <li><b>① 筛选</b> — 标记：会 / 眼熟 / 不会</li>
+      <li><b>① 筛选</b> — 标记：会 / 不会</li>
       <li><b>② 学习</b> — 先回忆，再揭示释义；点“已掌握”升级</li>
       <li><b>③ 测试</b> — 分层测试；答错自动安排 5 分钟后再复习</li>
       <li><b>④ 档案</b> — 查看复习计划与学习进度</li>
@@ -1998,8 +2002,12 @@ function loadRecords(){
 loadRecords();
 
 function getStatus(key){ return getRecord(key).status; }
+function uiTier(s){ return s === 'unknown' ? 'unknown' : (s === 'fuzzy' || s === 'known') ? 'known' : ''; }
 function statusLabel(s){
-  return s === 'known' ? '会' : s === 'fuzzy' ? '眼熟' : s === 'unknown' ? '不会' : '未标记';
+  return (s === 'known' || s === 'fuzzy') ? '会' : s === 'unknown' ? '不会' : '未标记';
+}
+function statusLabelEx(s){
+  return s === 'fuzzy' ? '会 · 待巩固' : statusLabel(s);
 }
 function dimensionOf(s){
   return s === 'known' ? '用法产出'
@@ -2170,7 +2178,7 @@ function cardHTML(w, mode){
   const key = keyOf(w);
   const rec = getRecord(key);
   const st = rec.status;
-  const cls = st === 'known' ? 'known' : st === 'fuzzy' ? 'fuzzy' : st === 'unknown' ? 'unknown' : '';
+  const cls = uiTier(st);
   const prio = rec.isPriority ? ' prio' : '';
   const badges = `<div class="badges">
       <span class="pos">${esc(w.pos)}</span>
@@ -2188,9 +2196,8 @@ function cardHTML(w, mode){
         ${exHTML}
       </div>
       <div class="acts">
-        <button class="ok ${st==='known'?'active':''}" data-act="known">✓ 会</button>
-        <button class="fz ${st==='fuzzy'?'active':''}" data-act="fuzzy">◐ 眼熟</button>
-        <button class="no ${st==='unknown'?'active':''}" data-act="unknown">✗ 不会</button>
+        <button class="ok ${uiTier(st)==='known'?'active':''}" data-act="known">✓ 会</button>
+        <button class="no ${uiTier(st)==='unknown'?'active':''}" data-act="unknown">✗ 不会</button>
       </div>
     </div>`;
   }
@@ -2199,7 +2206,9 @@ function cardHTML(w, mode){
   const rtag = `<div class="review-tag ${rst}">${esc(reviewTagText(rec))}</div>`;
 
   return `<div class="card study ${cls}${prio}" data-key="${esc(key)}" data-en="${esc(w.en)}">
-    <div class="upgrade-tag">↑ 眼熟</div>
+    ${rec.status === 'fuzzy' ? '<div class="fuzzy-chip">待巩固</div>' : ''}
+    ${rec.status === 'fuzzy' ? '<div class="fuzzy-chip">待巩固</div>' : ''}
+    <div class="upgrade-tag">↑ 待巩固</div>
     ${rtag}
     <button class="speak" data-speak="1">🔊</button>
     <div class="cbody">
@@ -2465,8 +2474,8 @@ filterGrid.addEventListener('click', e => {
     } else if (rec.status !== act){
       rec.filterChanges++;
     }
-    if (rec.status === act) rec.status = 'none';
-    else rec.status = act;
+    if (uiTier(rec.status) === act) rec.status = 'none';
+    else rec.status = act === 'known' ? 'fuzzy' : 'unknown';
     if (rec.status !== 'unknown' && rec.isPriority && act !== 'unknown') rec.isPriority = false;
     if (rec.status !== 'none' && !rec.nextReviewAt){
       rec.nextReviewAt = Date.now();
@@ -2474,12 +2483,11 @@ filterGrid.addEventListener('click', e => {
     saveRecords();
 
     card.classList.remove('known','fuzzy','unknown','prio');
-    const ns = rec.status;
-    if (ns !== 'none') card.classList.add(ns);
+    const tier = uiTier(rec.status);
+    if (tier) card.classList.add(tier);
     if (rec.isPriority) card.classList.add('prio');
-    card.querySelector('.ok').classList.toggle('active', ns === 'known');
-    card.querySelector('.fz').classList.toggle('active', ns === 'fuzzy');
-    card.querySelector('.no').classList.toggle('active', ns === 'unknown');
+    card.querySelector('.ok').classList.toggle('active', tier === 'known');
+    card.querySelector('.no').classList.toggle('active', tier === 'unknown');
     updateTopSub();
     checkAutoAdvance();
     return;
@@ -2689,7 +2697,7 @@ function skipSpellCheck(){
   const fb = document.getElementById('scFeedback');
   fb.style.display = 'block';
   fb.className = 'spell-feedback skip';
-  fb.innerHTML = '已跳过验证 · 保持「眼熟」';
+  fb.innerHTML = '已跳过验证 · 保持「待巩固」';
 
   cb('skipped', '');
   setTimeout(() => closeSpellCheck(), 900);
@@ -2735,7 +2743,7 @@ studyGrid.addEventListener('click', e => {
     if (fromStatus === 'unknown'){
       if (!bumpCorrect(rec)){
         saveRecords();
-        showHint('✓ 再对 1 次→眼熟', 'hint', 1700);
+        showHint('✓ 还需再确认 1 次', 'hint', 1700);
         return;
       }
       rec.status = 'fuzzy';
@@ -2751,9 +2759,9 @@ studyGrid.addEventListener('click', e => {
 
       card.classList.remove('unknown', 'prio');
       card.classList.add('fuzzy');
-      showUpgradeTag(card, '↑ 已升级为眼熟');
+      showUpgradeTag(card, '↑ 已记入「会」');
       const days = Math.ceil((rec.nextReviewAt - Date.now()) / DAY_MS);
-      showHint(`↑眼熟 · ${days} 天后`, 'done', 2400);
+      showHint(`✓ 已记入「会」，待巩固 · ${days} 天后`, 'done', 2400);
       const rtag = card.querySelector('.review-tag');
       if (rtag){
         rtag.className = 'review-tag scheduled';
@@ -2778,7 +2786,7 @@ studyGrid.addEventListener('click', e => {
         scheduleNextReview(rec, true);
         saveRecords(); updateTopSub();
         card.classList.add('mastered');
-        showHint('✓ 已升级为「会」', 'done', 1800);
+        showHint('✓ 已标记为「会」', 'done', 1800);
         setTimeout(() => renderStudyPage(), 500);
         return;
       }
@@ -2855,7 +2863,7 @@ studyGrid.addEventListener('click', e => {
 
 function updateTopSub(){
   const k = getKnown().length, f = getFuzzy().length, u = getUnknown().length;
-  document.getElementById('topSub').textContent = `✓ ${k} · ◐ ${f} · ✗ ${u} / ${TOTAL_COUNT}`;
+  document.getElementById('topSub').textContent = `✓ ${k + f} · ✗ ${u} / ${TOTAL_COUNT}`;
 }
 
 document.querySelectorAll('.tab-btn').forEach(btn => {
@@ -2891,19 +2899,19 @@ function applyTestResult(word, ok, meta){
 
   if (cur === 'unknown'){
     if (ok){
-      if (!bumpCorrect(rec)){ rec.isPriority = false; change = 'keep'; msg = '✓ 答对 · 还需连续答对 1 次才能升级'; }
-      else { rec.status = 'fuzzy'; rec.isPriority = false; change = 'up'; msg = '↑ 已升级为「眼熟」'; }
+      if (!bumpCorrect(rec)){ rec.isPriority = false; change = 'keep'; msg = '✓ 答对 · 还需再确认 1 次'; }
+      else { rec.status = 'fuzzy'; rec.isPriority = false; change = 'up'; msg = '↑ 已记入「会」· 待巩固'; }
     }
     else { rec.isPriority = true; bumpWrong(rec); change = 'keep'; msg = '★ 保持「不会」，已标记为重点'; }
   } else if (cur === 'fuzzy'){
     if (ok){
-      if (!bumpCorrect(rec)){ change = 'keep'; msg = '✓ 答对 · 还需连续答对 1 次才能升级'; }
-      else { rec.status = 'known'; change = 'up'; msg = '↑ 已升级为「会」'; }
+      if (!bumpCorrect(rec)){ change = 'keep'; msg = '✓ 答对 · 还需再确认 1 次'; }
+      else { rec.status = 'known'; change = 'up'; msg = '↑ 已标记为「会」'; }
     }
     else { rec.status = 'unknown'; bumpWrong(rec); change = 'down'; msg = '↓ 已降为「不会」'; }
   } else if (cur === 'known'){
     if (ok){ change = 'keep'; msg = '保持「会」'; }
-    else { rec.status = 'fuzzy'; bumpWrong(rec); change = 'down'; msg = '↓ 已降为「眼熟」'; }
+    else { rec.status = 'fuzzy'; bumpWrong(rec); change = 'down'; msg = '↓ 已标记「待巩固」'; }
   }
 
   rec.testHistory.push({
@@ -2940,10 +2948,9 @@ function renderTestSetup(){
   const groups = [
     { key:'unknown', icon:'✗', cls:'unknown', title:'不会的词', count:u,
       dim:'形式识别 + 意义识别', mode:'看词选义', desc:'目标：建立形式与意义的初步联结。' },
-    { key:'fuzzy', icon:'◐', cls:'fuzzy', title:'眼熟的词', count:f,
-      dim:'形式产出 + 意义产出', mode:'中→英填空', desc:'目标：从接受性知识过渡到产出性知识。' },
-    { key:'known', icon:'✓', cls:'known', title:'会的词', count:k,
-      dim:'用法产出 + 深度知识', mode:'语境填空', desc:'目标：检验能否在语境中灵活使用。' }
+    { key:'known', icon:'✓', cls:'known', title:'会的词', count:k + f,
+      dim:'意义产出 + 用法产出', mode:'中→英填空 / 语境填空',
+      desc:'待巩固的词先做中→英填空，已掌握的词做语境填空。' }
   ];
 
   document.getElementById('testGroups').innerHTML = groups.map(g => `
@@ -2975,7 +2982,7 @@ function renderTestSetup(){
 
 function startTest(group){
   const pool = group === 'unknown' ? getUnknown()
-             : group === 'fuzzy'   ? getFuzzy()
+             : group === 'known'   ? getKnown().concat(getFuzzy())
              :                        getKnown();
   if (!pool.length){ alert('该组暂无词汇。'); return; }
   test.group = group;
@@ -3039,7 +3046,9 @@ function renderQuestion(){
   const fb = document.getElementById('feedbackBox');
   fb.className = 'feedback'; fb.innerHTML = '';
 
-  const effectiveMode = test.group === 'mix' ? curStatus : test.group;
+  const effectiveMode = test.group === 'mix' ? curStatus
+    : test.group === 'known' ? (curStatus === 'fuzzy' ? 'fuzzy' : 'known')
+    : test.group;
 
   if (effectiveMode === 'unknown'){
     const distractors = pickDistractors(w, 'zh', 3);
@@ -3158,7 +3167,9 @@ function handleUncertain(){
   const w = test.queue[test.idx];
   const timeMs = Date.now() - test.questionStartAt;
   const rec = getRecord(keyOf(w));
-  const effectiveMode = test.group === 'mix' ? rec.status : test.group;
+  const effectiveMode = test.group === 'mix' ? rec.status
+    : test.group === 'known' ? (rec.status === 'fuzzy' ? 'fuzzy' : 'known')
+    : test.group;
 
   rec.testHistory.push({
     mode: effectiveMode, fromStatus: rec.status, toStatus: rec.status,
@@ -3211,7 +3222,9 @@ function finishQuestion(ok, skipped, userAnswer){
 
   const w = test.queue[test.idx];
   const timeMs = Date.now() - test.questionStartAt;
-  const effectiveMode = test.group === 'mix' ? getStatus(keyOf(w)) : test.group;
+  const effectiveMode = test.group === 'mix' ? getStatus(keyOf(w))
+    : test.group === 'known' ? (getStatus(keyOf(w)) === 'fuzzy' ? 'fuzzy' : 'known')
+    : test.group;
 
   let errorType = null;
   if (!ok){
@@ -3240,7 +3253,7 @@ function finishQuestion(ok, skipped, userAnswer){
 
   const badgeCls = result.change === 'up' ? 'fb-up' : result.change === 'down' ? 'fb-down' : 'fb-keep';
   const newStatus = getStatus(keyOf(w));
-  const badgeText = `${result.msg} ｜ 当前：${statusLabel(newStatus)}`;
+  const badgeText = `${result.msg} ｜ 当前：${statusLabelEx(newStatus)}`;
 
   const rec = getRecord(keyOf(w));
   const tip = metaTipFor(rec, ok, errorType);
@@ -3357,10 +3370,10 @@ function renderResult(){
 
   document.getElementById('statsBox').innerHTML = `
     <div class="stat"><div class="n">${TOTAL_COUNT}</div><div class="l">总词数</div></div>
-    <div class="stat"><div class="n" style="color:#16a34a">${k}</div><div class="l">✓ 会</div></div>
-    <div class="stat"><div class="n" style="color:#d97706">${f}</div><div class="l">◐ 眼熟</div></div>
+    <div class="stat"><div class="n" style="color:#16a34a">${k + f}</div><div class="l">✓ 会</div></div>
     <div class="stat"><div class="n" style="color:#dc2626">${u}</div><div class="l">✗ 不会</div></div>
-    <div class="stat"><div class="n" style="color:#f59e0b">${prioCount}</div><div class="l">★ 重点</div></div>`;
+    <div class="stat"><div class="n" style="color:#f59e0b">${prioCount}</div><div class="l">★ 重点</div></div>
+    <div class="stat"><div class="n" style="color:#94a3b8">${none}</div><div class="l">未标记</div></div>`;
 
   document.getElementById('resCount').textContent = TOTAL_COUNT;
 
@@ -3375,10 +3388,9 @@ function renderOverview(k, f, u, prioCount, none){
   const total = TOTAL_COUNT;
   const pct = n => total ? (n / total * 100) : 0;
   const dims = [
-    { label:'形式-意义识别', count: u, color:'linear-gradient(90deg, #EF4444, #DC2626)' },
-    { label:'形式-意义产出', count: f, color:'linear-gradient(90deg, #F59E0B, #D97706)' },
-    { label:'用法产出',       count: k, color:'linear-gradient(90deg, #22C55E, #16A34A)' },
-    { label:'未评估',         count: none, color:'linear-gradient(90deg, #CBD5E1, #94A3B8)' }
+    { label:'不会（形式-意义识别）', count: u, color:'linear-gradient(90deg, #EF4444, #DC2626)' },
+    { label:'会（意义产出 + 用法产出）', count: k + f, color:'linear-gradient(90deg, #22C55E, #16A34A)' },
+    { label:'未评估', count: none, color:'linear-gradient(90deg, #CBD5E1, #94A3B8)' }
   ];
   document.getElementById('panel-overview').innerHTML = `
     ${(() => {
@@ -3457,7 +3469,7 @@ function renderSchedule(){
           return `<li>
             <span class="en">${esc(w.en)}</span>
             <span style="color:#94a3b8;font-size:12px;">${esc(w.pos)} ${esc(w.zh)}</span>
-            <span class="meta">${statusLabel(rec.status)} ｜ 已复习 ${rec.reviewCount || 0} 次</span>
+            <span class="meta">${statusLabelEx(rec.status)} ｜ 已复习 ${rec.reviewCount || 0} 次</span>
           </li>`;
         }).join('')}
       </ul>`;
@@ -3479,8 +3491,8 @@ function renderSchedule(){
         <div class="v" style="color:#1d4ed8;">${groups.today.length + groups.tomorrow.length + groups.week.length}<span class="u"> 词</span></div>
       </div>
       <div class="kpi" style="background:#f0fdf4;border-color:rgba(134,239,172,.6);">
-        <div class="k">已掌握</div>
-        <div class="v" style="color:#16a34a;">${getKnown().length}<span class="u"> 词</span></div>
+        <div class="k">会（含待巩固）</div>
+        <div class="v" style="color:#16a34a;">${getKnown().length + getFuzzy().length}<span class="u"> 词</span></div>
       </div>
     </div>
 
@@ -3498,16 +3510,15 @@ function renderSchedule(){
 }
 
 function renderMatrix(){
-  const labels = { 'known':'会', 'fuzzy':'眼熟', 'unknown':'不会' };
-  const statuses = ['known','fuzzy','unknown'];
-  const matrix = {};
-  statuses.forEach(a => { matrix[a] = {}; statuses.forEach(b => { matrix[a][b] = 0; }); });
+  const labels = { 'known':'会', 'unknown':'不会' };
+  const tiers = ['known','unknown'];
+  const tierOf = s => (s === 'known' || s === 'fuzzy') ? 'known' : s === 'unknown' ? 'unknown' : null;
+  const matrix = { known:{ known:0, unknown:0 }, unknown:{ known:0, unknown:0 } };
   let totalEvents = 0;
   WORDS.forEach(w => {
     getRecord(keyOf(w)).testHistory.forEach(h => {
-      if (statuses.includes(h.fromStatus) && statuses.includes(h.toStatus)){
-        matrix[h.fromStatus][h.toStatus]++; totalEvents++;
-      }
+      const a = tierOf(h.fromStatus), b = tierOf(h.toStatus);
+      if (a && b){ matrix[a][b]++; totalEvents++; }
     });
   });
 
@@ -3519,10 +3530,10 @@ function renderMatrix(){
     return;
   }
 
-  const head = `<tr><th>从 ↓ / 到 →</th>${statuses.map(s => `<th>${labels[s]}</th>`).join('')}<th>合计</th></tr>`;
-  const rows = statuses.map(a => {
-    const rowSum = statuses.reduce((s, b) => s + matrix[a][b], 0);
-    const cells = statuses.map(b => {
+  const head = `<tr><th>从 ↓ / 到 →</th>${tiers.map(s => `<th>${labels[s]}</th>`).join('')}<th>合计</th></tr>`;
+  const rows = tiers.map(a => {
+    const rowSum = tiers.reduce((s, b) => s + matrix[a][b], 0);
+    const cells = tiers.map(b => {
       const v = matrix[a][b];
       let cls = '';
       if (a === b && v > 0) cls = 'diag';
@@ -3534,12 +3545,17 @@ function renderMatrix(){
     return `<tr><td class="row-head">${labels[a]}</td>${cells}<td><b>${rowSum}</b></td></tr>`;
   }).join('');
 
-  const fuzzyTotal = statuses.reduce((s, b) => s + matrix.fuzzy[b], 0);
-  const fuzzyToKnown = matrix.fuzzy.known;
+  const unknownTotal = tiers.reduce((s, b) => s + matrix.unknown[b], 0);
+  const unknownToKnown = matrix.unknown.known;
+  const unknownRate = unknownTotal ? (unknownToKnown / unknownTotal * 100).toFixed(1) : '—';
+
+  let fuzzyTotal = 0, fuzzyToKnown = 0;
+  WORDS.forEach(w => {
+    getRecord(keyOf(w)).testHistory.forEach(h => {
+      if (h.fromStatus === 'fuzzy'){ fuzzyTotal++; if (h.toStatus === 'known') fuzzyToKnown++; }
+    });
+  });
   const fuzzyRate = fuzzyTotal ? (fuzzyToKnown / fuzzyTotal * 100).toFixed(1) : '—';
-  const unknownTotal = statuses.reduce((s, b) => s + matrix.unknown[b], 0);
-  const unknownToFuzzy = matrix.unknown.fuzzy;
-  const unknownRate = unknownTotal ? (unknownToFuzzy / unknownTotal * 100).toFixed(1) : '—';
 
   document.getElementById('panel-matrix').innerHTML = `
     <h3 class="ana-title">状态转移矩阵</h3>
@@ -3548,14 +3564,14 @@ function renderMatrix(){
     <h3 class="ana-title" style="margin-top:24px;">关键转化率</h3>
     <div class="kpi-grid">
       <div class="kpi">
-        <div class="k">眼熟 → 会</div>
-        <div class="v">${fuzzyRate}<span class="u">%</span></div>
-        <div style="font-size:10.5px;color:#94a3b8;margin-top:4px;">${fuzzyToKnown} / ${fuzzyTotal} 次</div>
+        <div class="k">不会 → 会</div>
+        <div class="v">${unknownRate}<span class="u">%</span></div>
+        <div style="font-size:10.5px;color:#94a3b8;margin-top:4px;">${unknownToKnown} / ${unknownTotal} 次</div>
       </div>
       <div class="kpi">
-        <div class="k">不会 → 眼熟</div>
-        <div class="v">${unknownRate}<span class="u">%</span></div>
-        <div style="font-size:10.5px;color:#94a3b8;margin-top:4px;">${unknownToFuzzy} / ${unknownTotal} 次</div>
+        <div class="k">待巩固 → 掌握</div>
+        <div class="v">${fuzzyRate}<span class="u">%</span></div>
+        <div style="font-size:10.5px;color:#94a3b8;margin-top:4px;">${fuzzyToKnown} / ${fuzzyTotal} 次</div>
       </div>
       <div class="kpi">
         <div class="k">累计测试事件</div>
@@ -3564,7 +3580,6 @@ function renderMatrix(){
     </div>
   `;
 }
-
 function renderWrong(){
   const arr = WORDS.map(w => ({ w, rec: getRecord(keyOf(w)) }))
                     .filter(x => x.rec.wrongCount > 0)
@@ -3598,7 +3613,7 @@ function renderWrong(){
           <span class="en">${esc(x.w.en)}</span>
           <span style="color:#94a3b8;font-size:12px;">${esc(x.w.pos)} ${esc(x.w.zh)}</span>
           ${errStr ? `<span style="color:#7C3AED;font-size:11.5px;font-weight:700;">${esc(errStr)}</span>` : ''}
-          <span class="meta">当前：${statusLabel(rec.status)} ｜ 错 <span class="count">${rec.wrongCount}</span> / 测 ${rec.testCount}</span>
+          <span class="meta">当前：${statusLabelEx(rec.status)} ｜ 错 <span class="count">${rec.wrongCount}</span> / 测 ${rec.testCount}</span>
         </li>`;
       }).join('')}
     </ul>
@@ -3627,13 +3642,13 @@ function renderDetail(){
           const key = keyOf(w);
           const rec = getRecord(key);
           const s = rec.status;
-          const cls = s === 'known' ? 'b-known' : s === 'fuzzy' ? 'b-fuzzy' : s === 'unknown' ? 'b-unknown' : 'b-none';
+          const cls = (s === 'known' || s === 'fuzzy') ? 'b-known' : s === 'unknown' ? 'b-unknown' : 'b-none';
           const rate = rec.testCount ? (rec.correctCount / rec.testCount * 100).toFixed(0) + '%' : '—';
           const rLabel = reviewStatusLabel(rec);
           const rCls = reviewStatusOf(rec) === 'due' ? 'due' : 'ok';
           return `<tr>
             <td>${i + 1}</td>
-            <td class="badge-cell ${cls}">${statusLabel(s)}</td>
+            <td class="badge-cell ${cls}">${statusLabelEx(s)}</td>
             <td class="dim-cell">${dimensionOf(s)}</td>
             <td class="prio-cell">${rec.isPriority ? '★' : ''}</td>
             <td class="en-cell">${esc(w.en)}<br><span class="ipa-cell">${esc(w.ipa)}</span></td>
@@ -3729,8 +3744,7 @@ document.getElementById('exportPdf').onclick = () => {
     </div>
   </div>
   <div class="summary">
-    <span>✓ 会：<span class="k">${k}</span></span>
-    <span>◐ 眼熟：<span class="f">${f}</span></span>
+    <span>✓ 会：<span class="k">${k + f}</span>${f ? `<span style="color:#94a3b8;font-weight:600;">（待巩固 ${f}）</span>` : ''}</span>
     <span>✗ 不会：<span class="u">${u}</span></span>
     <span>★ 重点：<span class="p">${prioCount}</span></span>
     <span>未标记：<span class="n">${none}</span></span>
@@ -3759,7 +3773,7 @@ document.getElementById('exportPdf').onclick = () => {
       return `<tr>
         <td style="padding:6px 8px;font-weight:700;">${esc(w.en)}</td>
         <td style="padding:6px 8px;color:#64748b;">${esc(w.zh)}</td>
-        <td style="padding:6px 8px;text-align:center;">${statusLabel(rec.status)}</td>
+        <td style="padding:6px 8px;text-align:center;">${statusLabelEx(rec.status)}</td>
         <td style="padding:6px 8px;text-align:center;">${rec.reviewCount || 0} 次</td>
         <td style="padding:6px 8px;text-align:center;${reviewStatusOf(rec)==='due'?'color:#dc2626;font-weight:800;':''}">${reviewStatusLabel(rec)}</td>
       </tr>`;
@@ -3771,16 +3785,16 @@ document.getElementById('exportPdf').onclick = () => {
       const key = keyOf(w);
       const rec = getRecord(key);
       const s = rec.status;
-      const itemCls = s === 'known' ? 'known' : s === 'fuzzy' ? 'fuzzy' : s === 'unknown' ? 'unknown' : '';
+      const itemCls = uiTier(s);
       const prioCls = rec.isPriority ? ' prio' : '';
-      const stCls = 'st-' + (s === 'none' ? 'none' : s);
+      const stCls = 'st-' + (s === 'none' ? 'none' : uiTier(s));
       const rate = rec.testCount ? (rec.correctCount / rec.testCount * 100).toFixed(0) + '%' : '—';
       return `
       <div class="item ${itemCls}${prioCls}">
         <div class="row1">
           <span class="word">${esc(w.en)}</span>
           <span class="ipa">${esc(w.ipa)}</span>
-          <span class="status ${stCls}">${statusLabel(s)}</span>
+          <span class="status ${stCls}">${statusLabelEx(s)}</span>
         </div>
         <div class="row2"><span class="pos">${esc(w.pos)}</span>${esc(w.zh)}</div>
         ${w.ex ? `<div class="row3">${esc(w.ex)}</div>` : ''}
@@ -3813,7 +3827,7 @@ document.getElementById('exportCsv').onclick = () => {
     const rec = getRecord(key);
     const rate = rec.testCount ? (rec.correctCount / rec.testCount * 100).toFixed(1) + '%' : '';
     rows.push([
-      i+1, statusLabel(rec.status), dimensionOf(rec.status), rec.isPriority ? '★' : '',
+      i+1, statusLabelEx(rec.status), dimensionOf(rec.status), rec.isPriority ? '★' : '',
       rec.reviewCount || 0, reviewStatusLabel(rec),
       w.en, w.ipa, w.pos, w.zh, w.level, w.cat, w.ex,
       rec.listenCount, Math.round(rec.studyTime), rec.studyRounds,
@@ -3837,7 +3851,7 @@ document.getElementById('exportXls').onclick = () => {
     const key = keyOf(w);
     const rec = getRecord(key);
     const rate = rec.testCount ? (rec.correctCount / rec.testCount * 100).toFixed(1) + '%' : '';
-    html += `<tr><td>${i+1}</td><td>${statusLabel(rec.status)}</td><td>${dimensionOf(rec.status)}</td>
+    html += `<tr><td>${i+1}</td><td>${statusLabelEx(rec.status)}</td><td>${dimensionOf(rec.status)}</td>
              <td>${rec.isPriority ? '★' : ''}</td>
              <td>${rec.reviewCount || 0}</td><td>${reviewStatusLabel(rec)}</td>
              <td>${esc(w.en)}</td><td>${esc(w.ipa)}</td><td>${esc(w.pos)}</td>

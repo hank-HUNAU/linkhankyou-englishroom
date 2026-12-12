@@ -1,10 +1,10 @@
 {
- "v": "2026-12-12.2",
+ "v": "2026-12-12.3",
  "course": "Think F",
  "updatedAt": "2026-12-12",
  "note": "整本书离线包：页面/音频/字幕/词汇数据；由设置区下载进 think-content 缓存，断网可用。",
  "totalFiles": 2213,
- "totalBytes": 100103709,
+ "totalBytes": 100138555,
  "files": [
   {
    "path": "index.html",
@@ -28,7 +28,7 @@
   },
   {
    "path": "sw.js",
-   "bytes": 7010,
+   "bytes": 6835,
    "kind": "shell"
   },
   {
@@ -68,247 +68,247 @@
   },
   {
    "path": "篇章页/读写_012_website.html",
-   "bytes": 109918,
+   "bytes": 109930,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_015_quiz.html",
-   "bytes": 110053,
+   "bytes": 110065,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_016_tshirt.html",
-   "bytes": 108179,
+   "bytes": 108191,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_018_daniela.html",
-   "bytes": 107609,
+   "bytes": 107621,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_020_messages.html",
-   "bytes": 108771,
+   "bytes": 108783,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_023_dialogues.html",
-   "bytes": 108113,
+   "bytes": 108125,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_024_birthday.html",
-   "bytes": 110395,
+   "bytes": 110407,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_027_masks.html",
-   "bytes": 110010,
+   "bytes": 110022,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_030_families.html",
-   "bytes": 109099,
+   "bytes": 109111,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_033_family.html",
-   "bytes": 109560,
+   "bytes": 109572,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_034_photo.html",
-   "bytes": 109146,
+   "bytes": 109158,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_036_photos.html",
-   "bytes": 107669,
+   "bytes": 107681,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_038_brochure.html",
-   "bytes": 109820,
+   "bytes": 109832,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_041_directions.html",
-   "bytes": 109295,
+   "bytes": 109307,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_042_shop.html",
-   "bytes": 110237,
+   "bytes": 110249,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_045_parks.html",
-   "bytes": 110017,
+   "bytes": 110029,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_048_robotics_club.html",
-   "bytes": 179305,
+   "bytes": 179317,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_051_favourite_technology.html",
-   "bytes": 179062,
+   "bytes": 179074,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_052_tech_break.html",
-   "bytes": 178745,
+   "bytes": 178757,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_054_school_concert.html",
-   "bytes": 179669,
+   "bytes": 179681,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_056_real_friend.html",
-   "bytes": 180362,
+   "bytes": 180374,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_059_present_annie.html",
-   "bytes": 180566,
+   "bytes": 180578,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_060_new_teacher.html",
-   "bytes": 180443,
+   "bytes": 180455,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_063_welcoming_people.html",
-   "bytes": 180140,
+   "bytes": 180152,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_067_sportwonders.html",
-   "bytes": 180869,
+   "bytes": 180881,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_069_listening.html",
-   "bytes": 179975,
+   "bytes": 179987,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_070_last4min.html",
-   "bytes": 180806,
+   "bytes": 180818,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_072_rainyday.html",
-   "bytes": 179871,
+   "bytes": 179883,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_075_musicintheforest.html",
-   "bytes": 180287,
+   "bytes": 180299,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_077_musicians.html",
-   "bytes": 180889,
+   "bytes": 180901,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_078_ateenagedj.html",
-   "bytes": 180118,
+   "bytes": 180130,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_080_dances.html",
-   "bytes": 180469,
+   "bytes": 180481,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_085_kitchenkids.html",
-   "bytes": 180839,
+   "bytes": 180851,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_087_cooking.html",
-   "bytes": 180115,
+   "bytes": 180127,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_088_inarestaurant.html",
-   "bytes": 179616,
+   "bytes": 179628,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_090_offeringhelp.html",
-   "bytes": 180372,
+   "bytes": 180384,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_092_firstwomaninspace.html",
-   "bytes": 180694,
+   "bytes": 180706,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_095_prizegiving.html",
-   "bytes": 180563,
+   "bytes": 180575,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_096_sportsachievers.html",
-   "bytes": 181179,
+   "bytes": 181191,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_099_statues.html",
-   "bytes": 181268,
+   "bytes": 181280,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_102_dolphins.html",
-   "bytes": 180771,
+   "bytes": 180783,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_105_joshsholiday.html",
-   "bytes": 180829,
+   "bytes": 180841,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_106_extinctanimals.html",
-   "bytes": 180594,
+   "bytes": 180606,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_108_sequencing.html",
-   "bytes": 179861,
+   "bytes": 179873,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_111_greatrace.html",
-   "bytes": 181087,
+   "bytes": 181099,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_113_trainstation.html",
-   "bytes": 180564,
+   "bytes": 180576,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_114_favjourney.html",
-   "bytes": 181404,
+   "bytes": 181416,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_117_transport.html",
-   "bytes": 181204,
+   "bytes": 181216,
    "kind": "page"
   },
   {
    "path": "篇章页/读写_202_p202.html",
-   "bytes": 180671,
+   "bytes": 180683,
    "kind": "page"
   },
   {
@@ -938,247 +938,247 @@
   },
   {
    "path": "词汇诊断/_模板_词汇诊断页.html",
-   "bytes": 151896,
+   "bytes": 152529,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u10_p092_firstwomaninspace.html",
-   "bytes": 162440,
+   "bytes": 163495,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u10_p095_prizegiving.html",
-   "bytes": 161149,
+   "bytes": 161912,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u10_p096_sportsachievers.html",
-   "bytes": 167163,
+   "bytes": 167926,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u10_p099_statues.html",
-   "bytes": 166813,
+   "bytes": 167576,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u11_p102_dolphins.html",
-   "bytes": 166900,
+   "bytes": 167663,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u11_p105_joshsholiday.html",
-   "bytes": 161524,
+   "bytes": 162287,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u11_p106_extinctanimals.html",
-   "bytes": 162967,
+   "bytes": 163730,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u11_p108_sequencing.html",
-   "bytes": 159383,
+   "bytes": 160146,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u12_p111_greatrace.html",
-   "bytes": 168387,
+   "bytes": 169150,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u12_p113_trainstation.html",
-   "bytes": 159135,
+   "bytes": 159898,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u12_p114_favjourney.html",
-   "bytes": 163599,
+   "bytes": 164362,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u12_p117_transport.html",
-   "bytes": 165164,
+   "bytes": 165927,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u1_p12_website.html",
-   "bytes": 154554,
+   "bytes": 155187,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u1_p15_quiz.html",
-   "bytes": 156153,
+   "bytes": 156786,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u1_p16_tshirt.html",
-   "bytes": 154349,
+   "bytes": 154982,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u1_p18_daniela.html",
-   "bytes": 154234,
+   "bytes": 154867,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u2_p027_masks.html",
-   "bytes": 158580,
+   "bytes": 159213,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u2_p20_messages.html",
-   "bytes": 158037,
+   "bytes": 158670,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u2_p23_dialogues.html",
-   "bytes": 155528,
+   "bytes": 156161,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u2_p24_birthday.html",
-   "bytes": 157552,
+   "bytes": 158185,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u3_p30_families.html",
-   "bytes": 156011,
+   "bytes": 156644,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u3_p33_family.html",
-   "bytes": 155826,
+   "bytes": 156459,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u3_p34_photo.html",
-   "bytes": 157262,
+   "bytes": 157895,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u3_p36_photos.html",
-   "bytes": 156218,
+   "bytes": 156851,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u4_p38_brochure.html",
-   "bytes": 160773,
+   "bytes": 161407,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u4_p41_directions.html",
-   "bytes": 156821,
+   "bytes": 157455,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u4_p42_shop.html",
-   "bytes": 157608,
+   "bytes": 158242,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u4_p45_parks.html",
-   "bytes": 160767,
+   "bytes": 161401,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u5_p048_robotics_club.html",
-   "bytes": 157305,
+   "bytes": 157938,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u5_p051_favourite_technology.html",
-   "bytes": 157255,
+   "bytes": 157888,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u5_p052_tech_break.html",
-   "bytes": 153993,
+   "bytes": 154626,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u5_p054_school_concert.html",
-   "bytes": 154960,
+   "bytes": 155593,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u6_p056_real_friend.html",
-   "bytes": 157089,
+   "bytes": 157722,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u6_p059_present_annie.html",
-   "bytes": 155860,
+   "bytes": 156493,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u6_p060_new_teacher.html",
-   "bytes": 157423,
+   "bytes": 158056,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u6_p063_welcoming_people.html",
-   "bytes": 156558,
+   "bytes": 157191,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u7_p67_sportwonders.html",
-   "bytes": 166251,
+   "bytes": 167014,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u7_p69_listening.html",
-   "bytes": 158799,
+   "bytes": 159562,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u7_p70_last4min.html",
-   "bytes": 163039,
+   "bytes": 163802,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u7_p72_rainyday.html",
-   "bytes": 159597,
+   "bytes": 160360,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u8_p075_musicintheforest.html",
-   "bytes": 161078,
+   "bytes": 161841,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u8_p077_musicians.html",
-   "bytes": 163192,
+   "bytes": 163955,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u8_p078_ateenagedj.html",
-   "bytes": 161497,
+   "bytes": 162260,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u8_p080_dances.html",
-   "bytes": 162985,
+   "bytes": 163748,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u9_p085_kitchenkids.html",
-   "bytes": 162690,
+   "bytes": 163453,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u9_p087_cooking.html",
-   "bytes": 158302,
+   "bytes": 159065,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u9_p088_inarestaurant.html",
-   "bytes": 157643,
+   "bytes": 158406,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u9_p090_offeringhelp.html",
-   "bytes": 161685,
+   "bytes": 162448,
    "kind": "vocab"
   },
   {
