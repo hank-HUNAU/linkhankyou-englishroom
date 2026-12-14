@@ -85,27 +85,21 @@ body {
   -webkit-backdrop-filter: blur(26px) saturate(190%);
   border-bottom: 1px solid var(--glass-border);
 }
+.top-line { display:flex; align-items:center; gap:10px; min-width:0; width:100%; }
+.top-line .back-row { margin:0; flex:none; }
+.top-line .top-title { flex:1; min-width:0; }
+.top-line .top-sub { flex:none; }
 .top-row {
   display: flex; align-items: center; justify-content: space-between;
   gap: 10px; padding: 0 2px;
 }
 .top-title {
-  font-weight: 900;
-  font-size: 20px;
-  letter-spacing: -.04em;
-  line-height: 1;
-  background-image:
-    var(--brand-powder),
-    linear-gradient(135deg, #1e1b4b 0%, #312e81 60%, #0e7490 100%);
-  background-size: 100% 100%, 100% 100%, 100% 100%, 100% 100%, 100% 100%, 100% 100%;
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-  filter:
-    drop-shadow(0 1px 0 rgba(255,255,255,.4))
-    drop-shadow(0 3px 14px rgba(124,58,237,.25));
+  font-weight: 800;
+  font-size: 12.5px;
+  letter-spacing: 0;
+  line-height: 1.2;
+  color: #64748b;
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
-  padding-bottom: 3px;
 }
 .top-sub {
   font-size: 11.5px; font-weight: 800;
@@ -1525,7 +1519,7 @@ td.dim-cell { font-size: 11px; color: #7C3AED; font-weight: 700; white-space: no
 }
 @media (max-width: 520px) {
   .topbar { padding: 12px 14px 10px; gap: 10px; }
-  .top-title { font-size: 16px; letter-spacing: -.03em; }
+  .top-title { font-size: 11.5px; }
   .top-sub { font-size: 10.5px; padding: 3px 10px; }
   .nav-pills { gap: 4px; padding: 4px; border-radius: 13px; }
   .tab-btn { padding: 8px 4px; gap: 4px; font-size: 11.5px; border-radius: 9px; }
@@ -1575,14 +1569,16 @@ td.dim-cell { font-size: 11px; color: #7C3AED; font-weight: 700; white-space: no
 <div class="app">
 
   <div class="topbar">
-    <div class="back-row" data-vocab-back="1">
-    <button class="back-home" id="backBtn" type="button" title="返回单元词汇 / 篇章学习">
-      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M12 19l-7-7 7-7"/></svg><span>返回单元页</span>
-    </button>
-  </div>
   <div class="top-row">
-      <div class="top-title">Unit 10 · Culture: Mythical places around the world</div>
+    <div class="top-line">
+      <div class="back-row" data-vocab-back="1">
+        <button class="back-home" id="backBtn" type="button" title="返回单元词汇 / 篇章学习">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M12 19l-7-7 7-7"/></svg><span>返回</span>
+        </button>
+      </div>
+      <div class="top-title" id="topLoc">Unit 10 · Culture: Mythical places around the world</div>
       <div class="top-sub" id="topSub">93 词</div>
+    </div>
     </div>
     <nav class="nav-pills">
       <button class="tab-btn active" data-tab="filter">
@@ -1685,7 +1681,7 @@ td.dim-cell { font-size: 11px; color: #7C3AED; font-weight: 700; white-space: no
     <p>Unit 10 · Culture: Mythical places around the world ｜ 共 93 词</p>
     <div class="theory">
       📖 <b>学理依据</b>：基于 Nation（2013）词汇知识框架与间隔重复理论。<br>
-      · 三档状态对应接受性 → 产出性知识的连续体<br>
+      · 两档自评：会 / 不会；系统会在测试后区分「待巩固」与「掌握」<br>
       · 学习页采用提取练习（先回忆再揭示）<br>
       · 测试答错自动安排更短的复习间隔
     </div>
@@ -1920,7 +1916,7 @@ const records = {};
 
 function makeEmptyRecord(){
   return {
-    status: 'none', filterTime: 0, filterChanges: 0, isPriority: false,
+    status: 'none', isPriority: false,
     listenCount: 0, studyTime: 0, studyRounds: 0, lastStudyAt: 0,
     spellChecked: false, spellResult: null,
     consecCorrect: 0, nearMissCount: 0,
@@ -1973,7 +1969,7 @@ function bumpCorrect(rec){
 }
 function bumpWrong(rec){ rec.consecCorrect = 0; }
 function previewCompletion(){
-  /*P1-C: 自评轨与测试轨分轨——自评轨=不会词清零（自标口径）；测试轨=测试正确率≥80%（仅统计测过的题，附带覆盖度）*/
+  /*P1-C: 自评轨与测试轨分轨——自评轨=全部词完成自评（自标口径）；测试轨=测试正确率≥80%（仅统计测过的题，附带覆盖度）*/
   const u = getUnknown().length;
   let tests = 0, correct = 0, covered = 0;
   WORDS.forEach(w => {
@@ -2129,15 +2125,15 @@ function cardHTML(w, mode){
   const rec = getRecord(key);
   const st = rec.status;
   const cls = uiTier(st);
-  const prio = rec.isPriority ? ' prio' : '';
-  const badges = `<div class="badges">
+  const prio = mode === 'filter' ? '' : (rec.isPriority ? ' prio' : '');
+  const badges = mode === 'filter' ? '' : `<div class="badges">
       <span class="pos">${esc(w.pos)}</span>
       ${w.level !== '—' ? `<span class="lvl">${esc(w.level)}</span>` : ''}
     </div>`;
   const exHTML = w.ex ? `<div class="ex" title="${esc(w.ex)}">${esc(w.ex)}</div>` : '';
 
   if (mode === 'filter'){
-    return `<div class="card ${cls}${prio}" data-key="${esc(key)}" data-en="${esc(w.en)}" data-shownat="${Date.now()}">
+    return `<div class="card ${cls}${prio}" data-key="${esc(key)}" data-en="${esc(w.en)}">
       <div class="cbody">
         ${badges}
         <div class="word">${esc(w.en)}</div>
@@ -2218,12 +2214,7 @@ function checkAutoAdvance(){
   if (isLast){
     showHint('✓ 本组全部标记完成，可进入「② 学习」', 'done', 2600);
   } else {
-    showHint('本组已完成，即将进入下一组…', 'hint', 2400);
-    autoAdvanceTimer = setTimeout(() => {
-      autoAdvanceTimer = null;
-      hideHint();
-      doAutoAdvance();
-    }, 700);
+    showHint('本组已完成，点右侧箭头进入下一组', 'hint', 2600);
   }
 }
 function doAutoAdvance(){
@@ -2394,7 +2385,7 @@ const catbar = document.getElementById('catbar');
 function renderCatbar(){
   catbar.innerHTML = CATS.map(c => {
     const n = c === '全部' ? TOTAL_COUNT : WORDS.filter(w => w.cat === c).length;
-    return `<button data-cat="${c}" class="${currentCat===c?'active':''}">${c} ${n}</button>`;
+    return `<button data-cat="${c}" class="${currentCat===c?'active':''}">${c === '全部' ? c : c + ' ' + n}</button>`;
   }).join('');
 }
 catbar.addEventListener('click', e => {
@@ -2418,12 +2409,6 @@ filterGrid.addEventListener('click', e => {
     const key = card.dataset.key;
     const act = btn.dataset.act;
     const rec = getRecord(key);
-    if (rec.status === 'none'){
-      const shownAt = parseInt(card.dataset.shownat, 10);
-      if (shownAt) rec.filterTime = Date.now() - shownAt;
-    } else if (rec.status !== act){
-      rec.filterChanges++;
-    }
     if (uiTier(rec.status) === act) rec.status = 'none';
     else rec.status = act === 'known' ? 'fuzzy' : 'unknown';
     if (rec.status !== 'unknown' && rec.isPriority && act !== 'unknown') rec.isPriority = false;
@@ -2435,7 +2420,6 @@ filterGrid.addEventListener('click', e => {
     card.classList.remove('known','fuzzy','unknown','prio');
     const tier = uiTier(rec.status);
     if (tier) card.classList.add(tier);
-    if (rec.isPriority) card.classList.add('prio');
     card.querySelector('.ok').classList.toggle('active', tier === 'known');
     card.querySelector('.no').classList.toggle('active', tier === 'unknown');
     updateTopSub();
@@ -2814,6 +2798,9 @@ studyGrid.addEventListener('click', e => {
 function updateTopSub(){
   const k = getKnown().length, f = getFuzzy().length, u = getUnknown().length;
   document.getElementById('topSub').textContent = `✓ ${k + f} · ✗ ${u} / ${TOTAL_COUNT}`;
+  const lm = String(PASSAGE.key||'').match(/^u(\d+)_p(\d+)/);
+  const loc = document.getElementById('topLoc');
+  if (lm && loc) loc.textContent = 'Unit ' + (+lm[1]) + ' · P' + String(lm[2]).padStart(3,'0');
 }
 
 document.querySelectorAll('.tab-btn').forEach(btn => {
@@ -3349,8 +3336,8 @@ function renderOverview(k, f, u, prioCount, none){
       return `<div class="done-flag ${c.done ? 'ok' : 'pending'}" style="display:flex;flex-direction:column;gap:6px;padding:14px 16px;border-radius:16px;margin-bottom:20px;color:#fff;background:${c.done ? 'linear-gradient(135deg,#16a34a,#059669)' : 'linear-gradient(135deg,#7C3AED,#EC4899)'};box-shadow:0 10px 24px -10px ${c.done ? 'rgba(22,163,74,.5)' : 'rgba(124,58,237,.5)'};">
         <div style="font-weight:900;font-size:15.5px;">${c.done ? '🎉 本篇预习完成' : '⏳ 本篇预习未完成'}</div>
         <div style="font-size:12px;opacity:.92;line-height:1.6;">
-          两轨判据：① 自评轨——不会的词清零 ② 测试轨——测试正确率 ≥80%<br>
-          ① 自评轨 <b>${c.u}</b> 个不会（${c.passU ? '✓ 已清零' : '需清零'}）<br>
+          两轨判据：① 自评轨——全部词已完成自评 ② 测试轨——测试正确率 ≥80%<br>
+          ① 自评轨 <b>${c.u}</b> 个不会（${c.passU ? '✓ 自评已完成' : '待完成'}）<br>
           ② 测试轨 <b>${c.tests ? pct + '%' : '未测试'}</b>（${c.passAcc ? '✓ 达标' : '需 ≥80%'}）· 已覆盖 ${c.covered}/${c.total} 词<br>
           ${c.done ? '可以进入该章的复习了。' : '回到「②学习 / ③测试」补齐后再回来这里查看。'}
         </div>
