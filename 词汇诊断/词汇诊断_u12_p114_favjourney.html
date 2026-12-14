@@ -363,9 +363,6 @@ body {
 }
 
 .fuzzy-chip{position:absolute;top:0;left:0;font-size:10px;font-weight:800;padding:3px 9px;border-radius:10px 0 10px 0;background:#fef3c7;color:#b45309;border:1px solid rgba(217,119,6,.35);white-space:nowrap;}
-
-.fuzzy-chip{position:absolute;top:0;left:0;font-size:10px;font-weight:800;padding:3px 9px;border-radius:10px 0 10px 0;background:#fef3c7;color:#b45309;border:1px solid rgba(217,119,6,.35);white-space:nowrap;}
-
 .upgrade-tag {
   position: absolute; top: 50%; left: 50%;
   transform: translate(-50%, -50%) scale(0.7);
@@ -1648,7 +1645,7 @@ td.dim-cell { font-size: 11px; color: #7C3AED; font-weight: 700; white-space: no
 
     <section class="slide" id="slide-study">
       <div class="page-hint">
-        <span class="hint-text" id="studyHintText">💡 先回忆 · 点卡看释义</span>
+        <span class="hint-text" id="studyHintText">💡 逐词回忆，点卡片核对释义</span>
         <button class="shuffle-btn" id="shuffleBtn" title="打乱当前顺序">🔀 打乱</button>
       </div>
       <div class="card-grid" id="studyGrid"></div>
@@ -2169,10 +2166,7 @@ function cardHTML(w, mode){
   const st = rec.status;
   const cls = uiTier(st);
   const prio = mode === 'filter' ? '' : (rec.isPriority ? ' prio' : '');
-  const badges = mode === 'filter' ? '' : `<div class="badges">
-      <span class="pos">${esc(w.pos)}</span>
-      ${w.level !== '—' ? `<span class="lvl">${esc(w.level)}</span>` : ''}
-    </div>`;
+  const badges = '';
   const exHTML = w.ex ? `<div class="ex" title="${esc(w.ex)}">${esc(w.ex)}</div>` : '';
 
   if (mode === 'filter'){
@@ -2192,12 +2186,11 @@ function cardHTML(w, mode){
   }
 
   const rst = reviewStatusOf(rec);
-  const rtag = `<div class="review-tag ${rst}">${esc(reviewTagText(rec))}</div>`;
+  const rtag = rec.status === 'fuzzy' ? '' : `<div class="review-tag ${rst}">${esc(reviewTagText(rec))}</div>`;
 
   return `<div class="card study ${cls}${prio}" data-key="${esc(key)}" data-en="${esc(w.en)}">
     ${rec.status === 'fuzzy' ? '<div class="fuzzy-chip">待巩固</div>' : ''}
-    ${rec.status === 'fuzzy' ? '<div class="fuzzy-chip">待巩固</div>' : ''}
-    <div class="upgrade-tag">↑ 待巩固</div>
+    <div class="upgrade-tag">↑ 已记入会</div>
     ${rtag}
     <button class="speak" data-speak="1">🔊</button>
     <div class="cbody">
@@ -2309,8 +2302,8 @@ function renderStudyPage(){
   }).length;
   const hintEl = document.getElementById('studyHintText');
   if (hintEl){
-    if (dueCount > 0) hintEl.textContent = `🔔 待复习 ${dueCount}`;
-    else hintEl.textContent = `💡 先回忆 · 点卡看释义`;
+    if (dueCount > 0) hintEl.textContent = `💡 今日待复习 ${dueCount} 个`;
+    else hintEl.textContent = `💡 逐词回忆，点卡片核对释义`;
   }
 
   if (!list.length){

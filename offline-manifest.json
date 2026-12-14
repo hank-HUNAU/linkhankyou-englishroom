@@ -1,10 +1,10 @@
 {
- "v": "2026-12-14",
+ "v": "2026-12-14.1",
  "course": "Think F",
  "updatedAt": "2026-12-12",
  "note": "整本书离线包：页面/音频/字幕/词汇数据；由设置区下载进 think-content 缓存，断网可用。",
  "totalFiles": 2213,
- "totalBytes": 100125507,
+ "totalBytes": 100102883,
  "files": [
   {
    "path": "index.html",
@@ -28,7 +28,7 @@
   },
   {
    "path": "sw.js",
-   "bytes": 6833,
+   "bytes": 6835,
    "kind": "shell"
   },
   {
@@ -938,247 +938,247 @@
   },
   {
    "path": "词汇诊断/_模板_词汇诊断页.html",
-   "bytes": 152251,
+   "bytes": 151757,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u10_p092_firstwomaninspace.html",
-   "bytes": 163241,
+   "bytes": 162533,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u10_p095_prizegiving.html",
-   "bytes": 161658,
+   "bytes": 161242,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u10_p096_sportsachievers.html",
-   "bytes": 167672,
+   "bytes": 167256,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u10_p099_statues.html",
-   "bytes": 167322,
+   "bytes": 166906,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u11_p102_dolphins.html",
-   "bytes": 167409,
+   "bytes": 166993,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u11_p105_joshsholiday.html",
-   "bytes": 162033,
+   "bytes": 161617,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u11_p106_extinctanimals.html",
-   "bytes": 163476,
+   "bytes": 163060,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u11_p108_sequencing.html",
-   "bytes": 159892,
+   "bytes": 159476,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u12_p111_greatrace.html",
-   "bytes": 168896,
+   "bytes": 168480,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u12_p113_trainstation.html",
-   "bytes": 159644,
+   "bytes": 159228,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u12_p114_favjourney.html",
-   "bytes": 164108,
+   "bytes": 163692,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u12_p117_transport.html",
-   "bytes": 165673,
+   "bytes": 165257,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u1_p12_website.html",
-   "bytes": 154909,
+   "bytes": 154415,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u1_p15_quiz.html",
-   "bytes": 156508,
+   "bytes": 156014,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u1_p16_tshirt.html",
-   "bytes": 154704,
+   "bytes": 154210,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u1_p18_daniela.html",
-   "bytes": 154589,
+   "bytes": 154095,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u2_p027_masks.html",
-   "bytes": 158935,
+   "bytes": 158441,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u2_p20_messages.html",
-   "bytes": 158392,
+   "bytes": 157898,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u2_p23_dialogues.html",
-   "bytes": 155883,
+   "bytes": 155389,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u2_p24_birthday.html",
-   "bytes": 157907,
+   "bytes": 157413,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u3_p30_families.html",
-   "bytes": 156366,
+   "bytes": 155872,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u3_p33_family.html",
-   "bytes": 156181,
+   "bytes": 155687,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u3_p34_photo.html",
-   "bytes": 157617,
+   "bytes": 157123,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u3_p36_photos.html",
-   "bytes": 156573,
+   "bytes": 156079,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u4_p38_brochure.html",
-   "bytes": 161129,
+   "bytes": 160635,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u4_p41_directions.html",
-   "bytes": 157177,
+   "bytes": 156683,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u4_p42_shop.html",
-   "bytes": 157964,
+   "bytes": 157470,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u4_p45_parks.html",
-   "bytes": 161123,
+   "bytes": 160629,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u5_p048_robotics_club.html",
-   "bytes": 157660,
+   "bytes": 157166,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u5_p051_favourite_technology.html",
-   "bytes": 157610,
+   "bytes": 157116,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u5_p052_tech_break.html",
-   "bytes": 154348,
+   "bytes": 153854,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u5_p054_school_concert.html",
-   "bytes": 155315,
+   "bytes": 154821,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u6_p056_real_friend.html",
-   "bytes": 157444,
+   "bytes": 156950,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u6_p059_present_annie.html",
-   "bytes": 156215,
+   "bytes": 155721,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u6_p060_new_teacher.html",
-   "bytes": 157778,
+   "bytes": 157284,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u6_p063_welcoming_people.html",
-   "bytes": 156913,
+   "bytes": 156419,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u7_p67_sportwonders.html",
-   "bytes": 166760,
+   "bytes": 166344,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u7_p69_listening.html",
-   "bytes": 159308,
+   "bytes": 158892,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u7_p70_last4min.html",
-   "bytes": 163548,
+   "bytes": 163132,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u7_p72_rainyday.html",
-   "bytes": 160106,
+   "bytes": 159690,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u8_p075_musicintheforest.html",
-   "bytes": 161587,
+   "bytes": 161171,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u8_p077_musicians.html",
-   "bytes": 163701,
+   "bytes": 163285,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u8_p078_ateenagedj.html",
-   "bytes": 162006,
+   "bytes": 161590,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u8_p080_dances.html",
-   "bytes": 163494,
+   "bytes": 163078,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u9_p085_kitchenkids.html",
-   "bytes": 163199,
+   "bytes": 162783,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u9_p087_cooking.html",
-   "bytes": 158811,
+   "bytes": 158395,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u9_p088_inarestaurant.html",
-   "bytes": 158152,
+   "bytes": 157736,
    "kind": "vocab"
   },
   {
    "path": "词汇诊断/词汇诊断_u9_p090_offeringhelp.html",
-   "bytes": 162194,
+   "bytes": 161778,
    "kind": "vocab"
   },
   {

@@ -1,0 +1,262 @@
+{
+  "verdict": "PASS",
+  "cases": [
+    {
+      "name": "TF-new",
+      "pkey": "u10_p092_firstwomaninspace",
+      "wkey": "first#det",
+      "fuzzy": {
+        "hint": "💡 今日待复习 1 个",
+        "cards": 1,
+        "badges": 0,
+        "fuzzyChipTotal": 1,
+        "reviewTagTotal": 0,
+        "found": true,
+        "foundFuzzyChip": 1,
+        "foundReviewTag": 0,
+        "scrollWidth": 390,
+        "clientWidth": 390,
+        "width": 390
+      },
+      "due": {
+        "hint": "💡 今日待复习 1 个",
+        "cards": 1,
+        "badges": 0,
+        "fuzzyChipTotal": 0,
+        "reviewTagTotal": 1,
+        "found": true,
+        "foundFuzzyChip": 0,
+        "foundReviewTag": 1,
+        "scrollWidth": 390,
+        "clientWidth": 390,
+        "width": 390
+      },
+      "scheduled": {
+        "hint": "💡 逐词回忆，点卡片核对释义",
+        "cards": 0,
+        "badges": 0,
+        "fuzzyChipTotal": 0,
+        "reviewTagTotal": 0,
+        "found": false,
+        "foundFuzzyChip": -1,
+        "foundReviewTag": -1,
+        "scrollWidth": 390,
+        "clientWidth": 390,
+        "width": 390
+      },
+      "unknown": {
+        "hint": "💡 今日待复习 1 个",
+        "cards": 1,
+        "badges": 0,
+        "fuzzyChipTotal": 0,
+        "reviewTagTotal": 1,
+        "found": true,
+        "foundFuzzyChip": 0,
+        "foundReviewTag": 1,
+        "scrollWidth": 390,
+        "clientWidth": 390,
+        "width": 390
+      }
+    },
+    {
+      "name": "TF-old",
+      "pkey": "u4_p38_brochure",
+      "wkey": "great#adj",
+      "fuzzy": {
+        "hint": "💡 今日待复习 1 个",
+        "cards": 1,
+        "badges": 0,
+        "fuzzyChipTotal": 1,
+        "reviewTagTotal": 0,
+        "found": true,
+        "foundFuzzyChip": 1,
+        "foundReviewTag": 0,
+        "scrollWidth": 390,
+        "clientWidth": 390,
+        "width": 390
+      },
+      "due": {
+        "hint": "💡 今日待复习 1 个",
+        "cards": 1,
+        "badges": 0,
+        "fuzzyChipTotal": 0,
+        "reviewTagTotal": 1,
+        "found": true,
+        "foundFuzzyChip": 0,
+        "foundReviewTag": 1,
+        "scrollWidth": 390,
+        "clientWidth": 390,
+        "width": 390
+      },
+      "scheduled": {
+        "hint": "💡 逐词回忆，点卡片核对释义",
+        "cards": 0,
+        "badges": 0,
+        "fuzzyChipTotal": 0,
+        "reviewTagTotal": 0,
+        "found": false,
+        "foundFuzzyChip": -1,
+        "foundReviewTag": -1,
+        "scrollWidth": 390,
+        "clientWidth": 390,
+        "width": 390
+      },
+      "unknown": {
+        "hint": "💡 今日待复习 1 个",
+        "cards": 1,
+        "badges": 0,
+        "fuzzyChipTotal": 0,
+        "reviewTagTotal": 1,
+        "found": true,
+        "foundFuzzyChip": 0,
+        "foundReviewTag": 1,
+        "scrollWidth": 390,
+        "clientWidth": 390,
+        "width": 390
+      }
+    },
+    {
+      "name": "TK1",
+      "pkey": "u3_p030_superfoodinsects",
+      "wkey": "online#adj",
+      "fuzzy": {
+        "hint": "💡 今日待复习 1 个",
+        "cards": 1,
+        "badges": 0,
+        "fuzzyChipTotal": 1,
+        "reviewTagTotal": 0,
+        "found": true,
+        "foundFuzzyChip": 1,
+        "foundReviewTag": 0,
+        "scrollWidth": 390,
+        "clientWidth": 390,
+        "width": 390
+      },
+      "due": {
+        "hint": "💡 今日待复习 1 个",
+        "cards": 1,
+        "badges": 0,
+        "fuzzyChipTotal": 0,
+        "reviewTagTotal": 1,
+        "found": true,
+        "foundFuzzyChip": 0,
+        "foundReviewTag": 1,
+        "scrollWidth": 390,
+        "clientWidth": 390,
+        "width": 390
+      },
+      "scheduled": {
+        "hint": "💡 逐词回忆，点卡片核对释义",
+        "cards": 0,
+        "badges": 0,
+        "fuzzyChipTotal": 0,
+        "reviewTagTotal": 0,
+        "found": false,
+        "foundFuzzyChip": -1,
+        "foundReviewTag": -1,
+        "scrollWidth": 390,
+        "clientWidth": 390,
+        "width": 390
+      },
+      "unknown": {
+        "hint": "💡 今日待复习 1 个",
+        "cards": 1,
+        "badges": 0,
+        "fuzzyChipTotal": 0,
+        "reviewTagTotal": 1,
+        "found": true,
+        "foundFuzzyChip": 0,
+        "foundReviewTag": 1,
+        "scrollWidth": 390,
+        "clientWidth": 390,
+        "width": 390
+      }
+    }
+  ],
+  "checks": [
+    {
+      "name": "TF-new-no-error",
+      "pass": true
+    },
+    {
+      "name": "TF-new-fuzzy-single-chip",
+      "pass": true
+    },
+    {
+      "name": "TF-new-badges-hidden",
+      "pass": true
+    },
+    {
+      "name": "TF-new-due-dynamic-hint",
+      "pass": true
+    },
+    {
+      "name": "TF-new-scheduled-static-hint",
+      "pass": true
+    },
+    {
+      "name": "TF-new-unknown-review-tag",
+      "pass": true
+    },
+    {
+      "name": "TF-new-390px",
+      "pass": true
+    },
+    {
+      "name": "TF-old-no-error",
+      "pass": true
+    },
+    {
+      "name": "TF-old-fuzzy-single-chip",
+      "pass": true
+    },
+    {
+      "name": "TF-old-badges-hidden",
+      "pass": true
+    },
+    {
+      "name": "TF-old-due-dynamic-hint",
+      "pass": true
+    },
+    {
+      "name": "TF-old-scheduled-static-hint",
+      "pass": true
+    },
+    {
+      "name": "TF-old-unknown-review-tag",
+      "pass": true
+    },
+    {
+      "name": "TF-old-390px",
+      "pass": true
+    },
+    {
+      "name": "TK1-no-error",
+      "pass": true
+    },
+    {
+      "name": "TK1-fuzzy-single-chip",
+      "pass": true
+    },
+    {
+      "name": "TK1-badges-hidden",
+      "pass": true
+    },
+    {
+      "name": "TK1-due-dynamic-hint",
+      "pass": true
+    },
+    {
+      "name": "TK1-scheduled-static-hint",
+      "pass": true
+    },
+    {
+      "name": "TK1-unknown-review-tag",
+      "pass": true
+    },
+    {
+      "name": "TK1-390px",
+      "pass": true
+    }
+  ]
+}
