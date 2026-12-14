@@ -1,0 +1,340 @@
+{
+  "verdict": "PASS",
+  "cases": [
+    {
+      "name": "TF-new",
+      "pkey": "u10_p092_firstwomaninspace",
+      "wkey": "first#det",
+      "unknown": {
+        "setup": {
+          "title": "按当前掌握情况选题型",
+          "intro": "会与不会的题目类型不同；答错后会自动安排再次复习。",
+          "groups": 2,
+          "metaCount": 2,
+          "metaHasBr": false,
+          "metaDimCount": 0,
+          "mixDesc": "从各档词汇中抽题，快速检查整体状态",
+          "hasThreeGroupText": false,
+          "scrollWidth": 390,
+          "clientWidth": 390
+        },
+        "q": {
+          "modeTag": "题型：看词选义",
+          "progress": "1 / 1",
+          "hasInput": false,
+          "hasOptions": 4,
+          "qLabel": "看单词，选出正确的中文意思"
+        },
+        "fb": {
+          "title": "❌ 回答错误",
+          "badge": "★ 保持「不会」，已标记为重点 ｜ 当前：不会",
+          "hasTime": false,
+          "hasWait": false
+        },
+        "done": {
+          "visible": true,
+          "h3": "本轮结果",
+          "hasOldLists": false,
+          "hasAllCorrect": false
+        }
+      },
+      "fuzzy": {
+        "q": {
+          "modeTag": "题型：中→英填空",
+          "progress": "1 / 1",
+          "hasInput": true,
+          "hasOptions": 0,
+          "qLabel": "看中文，写出英文单词"
+        },
+        "fb": {
+          "title": "💡 正确答案",
+          "badge": "↓ 已降为「不会」 ｜ 当前：不会",
+          "hasTime": false,
+          "hasWait": false
+        },
+        "done": {
+          "visible": true,
+          "h3": "本轮结果",
+          "hasOldLists": false,
+          "hasAllCorrect": false
+        }
+      }
+    },
+    {
+      "name": "TF-old",
+      "pkey": "u4_p38_brochure",
+      "wkey": "great#adj",
+      "unknown": {
+        "setup": {
+          "title": "按当前掌握情况选题型",
+          "intro": "会与不会的题目类型不同；答错后会自动安排再次复习。",
+          "groups": 2,
+          "metaCount": 2,
+          "metaHasBr": false,
+          "metaDimCount": 0,
+          "mixDesc": "从各档词汇中抽题，快速检查整体状态",
+          "hasThreeGroupText": false,
+          "scrollWidth": 390,
+          "clientWidth": 390
+        },
+        "q": {
+          "modeTag": "题型：看词选义",
+          "progress": "1 / 1",
+          "hasInput": false,
+          "hasOptions": 4,
+          "qLabel": "看单词，选出正确的中文意思"
+        },
+        "fb": {
+          "title": "❌ 回答错误",
+          "badge": "★ 保持「不会」，已标记为重点 ｜ 当前：不会",
+          "hasTime": false,
+          "hasWait": false
+        },
+        "done": {
+          "visible": true,
+          "h3": "本轮结果",
+          "hasOldLists": false,
+          "hasAllCorrect": false
+        }
+      },
+      "fuzzy": {
+        "q": {
+          "modeTag": "题型：中→英填空",
+          "progress": "1 / 1",
+          "hasInput": true,
+          "hasOptions": 0,
+          "qLabel": "看中文，写出英文单词"
+        },
+        "fb": {
+          "title": "💡 正确答案",
+          "badge": "↓ 已降为「不会」 ｜ 当前：不会",
+          "hasTime": false,
+          "hasWait": false
+        },
+        "done": {
+          "visible": true,
+          "h3": "本轮结果",
+          "hasOldLists": false,
+          "hasAllCorrect": false
+        }
+      }
+    },
+    {
+      "name": "TK1",
+      "pkey": "u3_p030_superfoodinsects",
+      "wkey": "online#adj",
+      "unknown": {
+        "setup": {
+          "title": "按当前掌握情况选题型",
+          "intro": "会与不会的题目类型不同；答错后会自动安排再次复习。",
+          "groups": 2,
+          "metaCount": 2,
+          "metaHasBr": false,
+          "metaDimCount": 0,
+          "mixDesc": "从各档词汇中抽题，快速检查整体状态",
+          "hasThreeGroupText": false,
+          "scrollWidth": 390,
+          "clientWidth": 390
+        },
+        "q": {
+          "modeTag": "题型：看词选义",
+          "progress": "1 / 1",
+          "hasInput": false,
+          "hasOptions": 4,
+          "qLabel": "看单词，选出正确的中文意思"
+        },
+        "fb": {
+          "title": "❌ 回答错误",
+          "badge": "★ 保持「不会」，已标记为重点 ｜ 当前：不会",
+          "hasTime": false,
+          "hasWait": false
+        },
+        "done": {
+          "visible": true,
+          "h3": "本轮结果",
+          "hasOldLists": false,
+          "hasAllCorrect": false
+        }
+      },
+      "fuzzy": {
+        "q": {
+          "modeTag": "题型：中→英填空",
+          "progress": "1 / 1",
+          "hasInput": true,
+          "hasOptions": 0,
+          "qLabel": "看中文，写出英文单词"
+        },
+        "fb": {
+          "title": "💡 正确答案",
+          "badge": "↓ 已降为「不会」 ｜ 当前：不会",
+          "hasTime": false,
+          "hasWait": false
+        },
+        "done": {
+          "visible": true,
+          "h3": "本轮结果",
+          "hasOldLists": false,
+          "hasAllCorrect": false
+        }
+      }
+    }
+  ],
+  "checks": [
+    {
+      "name": "TF-new-no-error",
+      "pass": true
+    },
+    {
+      "name": "TF-new-setup-title",
+      "pass": true
+    },
+    {
+      "name": "TF-new-setup-intro",
+      "pass": true
+    },
+    {
+      "name": "TF-new-setup-group-slim",
+      "pass": true
+    },
+    {
+      "name": "TF-new-mix-text",
+      "pass": true
+    },
+    {
+      "name": "TF-new-390px",
+      "pass": true
+    },
+    {
+      "name": "TF-new-unknown-mode",
+      "pass": true
+    },
+    {
+      "name": "TF-new-progress-compact",
+      "pass": true
+    },
+    {
+      "name": "TF-new-feedback-slim",
+      "pass": true
+    },
+    {
+      "name": "TF-new-done-merged",
+      "pass": true
+    },
+    {
+      "name": "TF-new-fuzzy-mode",
+      "pass": true
+    },
+    {
+      "name": "TF-new-fuzzy-feedback",
+      "pass": true
+    },
+    {
+      "name": "TF-new-fuzzy-done",
+      "pass": true
+    },
+    {
+      "name": "TF-old-no-error",
+      "pass": true
+    },
+    {
+      "name": "TF-old-setup-title",
+      "pass": true
+    },
+    {
+      "name": "TF-old-setup-intro",
+      "pass": true
+    },
+    {
+      "name": "TF-old-setup-group-slim",
+      "pass": true
+    },
+    {
+      "name": "TF-old-mix-text",
+      "pass": true
+    },
+    {
+      "name": "TF-old-390px",
+      "pass": true
+    },
+    {
+      "name": "TF-old-unknown-mode",
+      "pass": true
+    },
+    {
+      "name": "TF-old-progress-compact",
+      "pass": true
+    },
+    {
+      "name": "TF-old-feedback-slim",
+      "pass": true
+    },
+    {
+      "name": "TF-old-done-merged",
+      "pass": true
+    },
+    {
+      "name": "TF-old-fuzzy-mode",
+      "pass": true
+    },
+    {
+      "name": "TF-old-fuzzy-feedback",
+      "pass": true
+    },
+    {
+      "name": "TF-old-fuzzy-done",
+      "pass": true
+    },
+    {
+      "name": "TK1-no-error",
+      "pass": true
+    },
+    {
+      "name": "TK1-setup-title",
+      "pass": true
+    },
+    {
+      "name": "TK1-setup-intro",
+      "pass": true
+    },
+    {
+      "name": "TK1-setup-group-slim",
+      "pass": true
+    },
+    {
+      "name": "TK1-mix-text",
+      "pass": true
+    },
+    {
+      "name": "TK1-390px",
+      "pass": true
+    },
+    {
+      "name": "TK1-unknown-mode",
+      "pass": true
+    },
+    {
+      "name": "TK1-progress-compact",
+      "pass": true
+    },
+    {
+      "name": "TK1-feedback-slim",
+      "pass": true
+    },
+    {
+      "name": "TK1-done-merged",
+      "pass": true
+    },
+    {
+      "name": "TK1-fuzzy-mode",
+      "pass": true
+    },
+    {
+      "name": "TK1-fuzzy-feedback",
+      "pass": true
+    },
+    {
+      "name": "TK1-fuzzy-done",
+      "pass": true
+    }
+  ]
+}

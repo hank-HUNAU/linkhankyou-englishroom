@@ -1654,11 +1654,8 @@ td.dim-cell { font-size: 11px; color: #7C3AED; font-weight: 700; white-space: no
     <section class="slide" id="slide-test">
       <div class="test-wrap">
         <div id="testSetup">
-          <h2 class="sec-title">分层测试</h2>
-          <p class="test-intro">
-            依据 Nation（2013）词汇知识框架，不同掌握程度的词测不同维度。<br>
-            答题后自动安排下次复习时间（间隔重复）。
-          </p>
+          <h2 class="sec-title">按当前掌握情况选题型</h2>
+          <p class="test-intro">会与不会的题目类型不同；答错后会自动安排再次复习。</p>
           <div id="testGroups"></div>
         </div>
         <div id="testArea" class="hidden">
@@ -1721,7 +1718,7 @@ td.dim-cell { font-size: 11px; color: #7C3AED; font-weight: 700; white-space: no
     <p>Unit 10 · Sports achievers ｜ 共 81 词</p>
     <div class="theory">
       📖 <b>学理依据</b>：基于 Nation（2013）词汇知识框架与间隔重复理论。<br>
-      · 两档自评：会 / 不会；系统会在测试后区分「待巩固」与「掌握」<br>
+      · 两档自评：会 / 不会；测试后会按掌握程度安排复习<br>
       · 学习页采用提取练习（先回忆再揭示）<br>
       · 测试答错自动安排更短的复习间隔
     </div>
@@ -2873,7 +2870,7 @@ function applyTestResult(word, ok, meta){
   if (cur === 'unknown'){
     if (ok){
       if (!bumpCorrect(rec)){ rec.isPriority = false; change = 'keep'; msg = '✓ 答对 · 还需再确认 1 次'; }
-      else { rec.status = 'fuzzy'; rec.isPriority = false; change = 'up'; msg = '↑ 已记入「会」· 待巩固'; }
+      else { rec.status = 'fuzzy'; rec.isPriority = false; change = 'up'; msg = '↑ 已记入「会」'; }
     }
     else { rec.isPriority = true; bumpWrong(rec); change = 'keep'; msg = '★ 保持「不会」，已标记为重点'; }
   } else if (cur === 'fuzzy'){
@@ -2884,7 +2881,7 @@ function applyTestResult(word, ok, meta){
     else { rec.status = 'unknown'; bumpWrong(rec); change = 'down'; msg = '↓ 已降为「不会」'; }
   } else if (cur === 'known'){
     if (ok){ change = 'keep'; msg = '保持「会」'; }
-    else { rec.status = 'fuzzy'; bumpWrong(rec); change = 'down'; msg = '↓ 已标记「待巩固」'; }
+    else { rec.status = 'fuzzy'; bumpWrong(rec); change = 'down'; msg = '↓ 需再复习'; }
   }
 
   rec.testHistory.push({
@@ -2920,10 +2917,9 @@ function renderTestSetup(){
 
   const groups = [
     { key:'unknown', icon:'✗', cls:'unknown', title:'不会的词', count:u,
-      dim:'形式识别 + 意义识别', mode:'看词选义', desc:'目标：建立形式与意义的初步联结。' },
+      mode:'看词选义', desc:'建立词义联结' },
     { key:'known', icon:'✓', cls:'known', title:'会的词', count:k + f,
-      dim:'意义产出 + 用法产出', mode:'中→英填空 / 语境填空',
-      desc:'待巩固的词先做中→英填空，已掌握的词做语境填空。' }
+      mode:'中→英填空 / 语境填空', desc:'按掌握程度出题' }
   ];
 
   document.getElementById('testGroups').innerHTML = groups.map(g => `
@@ -2933,10 +2929,7 @@ function renderTestSetup(){
         <div class="tg-title">${g.title}</div>
         <div class="tg-count">${g.count} 词</div>
       </div>
-      <div class="tg-meta">
-        测：<span class="dim">${g.dim}</span> ｜ 题型：<b>${g.mode}</b><br>
-        ${g.desc}
-      </div>
+      <div class="tg-meta">题型：<b>${g.mode}</b> · ${g.desc}</div>
       <button class="tg-start" data-group="${g.key}" ${g.count === 0 ? 'disabled' : ''}>
         ${g.count === 0 ? '暂无词汇' : '开始测试'}
       </button>
@@ -2944,7 +2937,7 @@ function renderTestSetup(){
   `).join('') + `
     <div class="mix-group">
       <div class="tg-title">综合抽测</div>
-      <div class="tg-desc">从三组各抽几题，快速检查整体状态</div>
+      <div class="tg-desc">从各档词汇中抽题，快速检查整体状态</div>
       <button id="mixStart">开始综合测试</button>
     </div>
   `;
@@ -3002,6 +2995,12 @@ function makeHint(word){
     part.split('').map((ch, i) => i === 0 ? ch : '_').join(' ')
   ).join('   ');
 }
+function testModeLabel(mode, w){
+  if (mode === 'unknown') return '看词选义';
+  if (mode === 'fuzzy') return '中→英填空';
+  if (mode === 'known') return makeCloze(w) ? '语境填空' : '中→英填空';
+  return '综合';
+}
 
 function renderQuestion(){
   test.answered = false;
@@ -3011,17 +3010,16 @@ function renderQuestion(){
   const total = test.queue.length;
   const curStatus = getStatus(keyOf(w));
 
-  document.getElementById('testProgress').textContent = `第 ${test.idx + 1} / ${total} 题`;
-  document.getElementById('testModeTag').textContent = `当前状态：${statusLabel(curStatus)}`;
+  document.getElementById('testProgress').textContent = `${test.idx + 1} / ${total}`;
+  const effectiveMode = test.group === 'mix' ? curStatus
+    : test.group === 'known' ? (curStatus === 'fuzzy' ? 'fuzzy' : 'known')
+    : test.group;
+  document.getElementById('testModeTag').textContent = `题型：${testModeLabel(effectiveMode, w)}`;
   document.getElementById('testProgressFill').style.width = ((test.idx) / total * 100) + '%';
 
   const q  = document.getElementById('questionBox');
   const fb = document.getElementById('feedbackBox');
   fb.className = 'feedback'; fb.innerHTML = '';
-
-  const effectiveMode = test.group === 'mix' ? curStatus
-    : test.group === 'known' ? (curStatus === 'fuzzy' ? 'fuzzy' : 'known')
-    : test.group;
 
   if (effectiveMode === 'unknown'){
     const distractors = pickDistractors(w, 'zh', 3);
@@ -3226,7 +3224,7 @@ function finishQuestion(ok, skipped, userAnswer){
 
   const badgeCls = result.change === 'up' ? 'fb-up' : result.change === 'down' ? 'fb-down' : 'fb-keep';
   const newStatus = getStatus(keyOf(w));
-  const badgeText = `${result.msg} ｜ 当前：${statusLabelEx(newStatus)}`;
+  const badgeText = `${result.msg} ｜ 当前：${statusLabel(newStatus)}`;
 
   const rec = getRecord(keyOf(w));
   const tip = metaTipFor(rec, ok, errorType);
@@ -3247,9 +3245,7 @@ function finishQuestion(ok, skipped, userAnswer){
   }
 
   fb.innerHTML = `
-    <div class="fb-title">${ok ? '✅ 回答正确' : (skipped ? '💡 正确答案' : '❌ 回答错误')}
-      <span style="font-weight:600;color:#94a3b8;font-size:11px;margin-left:8px;">用时 ${fmtMs(timeMs)}</span>
-    </div>
+    <div class="fb-title">${ok ? '✅ 回答正确' : (skipped ? '💡 正确答案' : '❌ 回答错误')}</div>
     <div class="fb-answer">
       <span class="fb-en">${esc(w.en)}</span>
       <span class="fb-ipa">${esc(w.ipa)}</span>
@@ -3295,7 +3291,7 @@ function endTest(){
 
       ${test.changes.length ? `
         <div class="done-changes">
-          <h3>本轮状态变化</h3>
+          <h3>本轮结果</h3>
           <ul>
             ${test.changes.map(c => `
               <li>
@@ -3303,22 +3299,11 @@ function endTest(){
                   ${c.change === 'up' ? '↑' : c.change === 'down' ? '↓' : '·'}
                 </span>
                 <span><b>${esc(c.word.en)}</b></span>
+                <span style="color:#64748b;font-size:12px;">${esc(c.word.zh)}</span>
                 <span style="color:#94a3b8;font-size:12px;">${esc(c.msg.replace(/^[↑↓·★🤔]\s*/, ''))}</span>
               </li>`).join('')}
           </ul>
         </div>` : ''}
-
-      ${test.wrong.length
-        ? `<div class="wrong-list">
-             <h3>需要复习的单词（${test.wrong.length}）</h3>
-             <ul>${test.wrong.map(w => `<li>
-                <span>${esc(w.en)}</span>
-                <em>${esc(w.ipa)}</em>
-                <span class="zh">${esc(w.pos)} ${esc(w.zh)}</span>
-                <button class="speak" data-say="${esc(w.en)}">🔊</button>
-              </li>`).join('')}</ul>
-           </div>`
-        : '<p style="color:#16a34a;font-weight:800;margin-top:12px;">全部答对，太棒了！</p>'}
 
       <div class="row center" style="margin-top:20px;">
         <button id="againBtn" class="primary">再测一次</button>
