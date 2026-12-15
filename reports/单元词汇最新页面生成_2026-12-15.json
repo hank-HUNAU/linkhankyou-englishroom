@@ -1,0 +1,288 @@
+{
+  "template": "词汇诊断/_模板_词汇诊断页.html",
+  "pages": [
+    {
+      "file": "00_主题词汇/词汇诊断_theme_u1.html",
+      "key": "theme_u1",
+      "title": "Unit 1 · 单元词汇",
+      "words": 22,
+      "cats": [
+        "全部",
+        "名词",
+        "短语"
+      ]
+    },
+    {
+      "file": "00_主题词汇/词汇诊断_theme_u2.html",
+      "key": "theme_u2",
+      "title": "Unit 2 · 单元词汇",
+      "words": 24,
+      "cats": [
+        "全部",
+        "短语",
+        "形容词"
+      ]
+    },
+    {
+      "file": "00_主题词汇/词汇诊断_theme_u3.html",
+      "key": "theme_u3",
+      "title": "Unit 3 · 单元词汇",
+      "words": 28,
+      "cats": [
+        "全部",
+        "名词"
+      ]
+    },
+    {
+      "file": "00_主题词汇/词汇诊断_theme_u4.html",
+      "key": "theme_u4",
+      "title": "Unit 4 · 单元词汇",
+      "words": 24,
+      "cats": [
+        "全部",
+        "名词",
+        "介词",
+        "动词"
+      ]
+    },
+    {
+      "file": "00_主题词汇/词汇诊断_theme_u5.html",
+      "key": "theme_u5",
+      "title": "Unit 5 · 单元词汇",
+      "words": 17,
+      "cats": [
+        "全部",
+        "短语",
+        "动词",
+        "名词"
+      ]
+    },
+    {
+      "file": "00_主题词汇/词汇诊断_theme_u6.html",
+      "key": "theme_u6",
+      "title": "Unit 6 · 单元词汇",
+      "words": 30,
+      "cats": [
+        "全部",
+        "名词",
+        "形容词"
+      ]
+    },
+    {
+      "file": "00_主题词汇/词汇诊断_theme_u7.html",
+      "key": "theme_u7",
+      "title": "Unit 7 · 单元词汇",
+      "words": 43,
+      "cats": [
+        "全部",
+        "动词",
+        "短语",
+        "名词",
+        "序数词"
+      ]
+    },
+    {
+      "file": "00_主题词汇/词汇诊断_theme_u8.html",
+      "key": "theme_u8",
+      "title": "Unit 8 · 单元词汇",
+      "words": 19,
+      "cats": [
+        "全部",
+        "名词",
+        "短语",
+        "动词"
+      ]
+    },
+    {
+      "file": "00_主题词汇/词汇诊断_theme_u9.html",
+      "key": "theme_u9",
+      "title": "Unit 9 · 单元词汇",
+      "words": 31,
+      "cats": [
+        "全部",
+        "名词"
+      ]
+    },
+    {
+      "file": "00_主题词汇/词汇诊断_theme_u10.html",
+      "key": "theme_u10",
+      "title": "Unit 10 · 单元词汇",
+      "words": 23,
+      "cats": [
+        "全部",
+        "名词",
+        "介词",
+        "副词",
+        "短语"
+      ]
+    },
+    {
+      "file": "00_主题词汇/词汇诊断_theme_u11.html",
+      "key": "theme_u11",
+      "title": "Unit 11 · 单元词汇",
+      "words": 36,
+      "cats": [
+        "全部",
+        "名词",
+        "短语",
+        "形容词"
+      ]
+    },
+    {
+      "file": "00_主题词汇/词汇诊断_theme_u12.html",
+      "key": "theme_u12",
+      "title": "Unit 12 · 单元词汇",
+      "words": 22,
+      "cats": [
+        "全部",
+        "名词"
+      ]
+    },
+    {
+      "file": "tk1/00_主题词汇/词汇诊断_theme_u1.html",
+      "key": "theme_u1",
+      "title": "Unit 1 · 单元词汇",
+      "words": 12,
+      "cats": [
+        "全部",
+        "短语"
+      ]
+    },
+    {
+      "file": "tk1/00_主题词汇/词汇诊断_theme_u2.html",
+      "key": "theme_u2",
+      "title": "Unit 2 · 单元词汇",
+      "words": 25,
+      "cats": [
+        "全部",
+        "名词",
+        "形容词",
+        "动词"
+      ]
+    },
+    {
+      "file": "tk1/00_主题词汇/词汇诊断_theme_u3.html",
+      "key": "theme_u3",
+      "title": "Unit 3 · 单元词汇",
+      "words": 32,
+      "cats": [
+        "全部",
+        "名词",
+        "短语",
+        "形容词"
+      ]
+    },
+    {
+      "file": "tk1/00_主题词汇/词汇诊断_theme_u4.html",
+      "key": "theme_u4",
+      "title": "Unit 4 · 单元词汇",
+      "words": 24,
+      "cats": [
+        "全部",
+        "名词",
+        "短语",
+        "形容词",
+        "动词"
+      ]
+    },
+    {
+      "file": "tk1/00_主题词汇/词汇诊断_theme_u5.html",
+      "key": "theme_u5",
+      "title": "Unit 5 · 单元词汇",
+      "words": 22,
+      "cats": [
+        "全部",
+        "名词",
+        "动词",
+        "形容词"
+      ]
+    },
+    {
+      "file": "tk1/00_主题词汇/词汇诊断_theme_u6.html",
+      "key": "theme_u6",
+      "title": "Unit 6 · 单元词汇",
+      "words": 19,
+      "cats": [
+        "全部",
+        "短语",
+        "形容词",
+        "名词",
+        "动词"
+      ]
+    },
+    {
+      "file": "tk1/00_主题词汇/词汇诊断_theme_u7.html",
+      "key": "theme_u7",
+      "title": "Unit 7 · 单元词汇",
+      "words": 24,
+      "cats": [
+        "全部",
+        "名词",
+        "介词",
+        "短语",
+        "动词"
+      ]
+    },
+    {
+      "file": "tk1/00_主题词汇/词汇诊断_theme_u8.html",
+      "key": "theme_u8",
+      "title": "Unit 8 · 单元词汇",
+      "words": 22,
+      "cats": [
+        "全部",
+        "名词",
+        "短语",
+        "副词",
+        "介词",
+        "动词"
+      ]
+    },
+    {
+      "file": "tk1/00_主题词汇/词汇诊断_theme_u9.html",
+      "key": "theme_u9",
+      "title": "Unit 9 · 单元词汇",
+      "words": 33,
+      "cats": [
+        "全部",
+        "名词",
+        "形容词",
+        "短语"
+      ]
+    },
+    {
+      "file": "tk1/00_主题词汇/词汇诊断_theme_u10.html",
+      "key": "theme_u10",
+      "title": "Unit 10 · 单元词汇",
+      "words": 22,
+      "cats": [
+        "全部",
+        "名词",
+        "形容词"
+      ]
+    },
+    {
+      "file": "tk1/00_主题词汇/词汇诊断_theme_u11.html",
+      "key": "theme_u11",
+      "title": "Unit 11 · 单元词汇",
+      "words": 14,
+      "cats": [
+        "全部",
+        "名词",
+        "短语"
+      ]
+    },
+    {
+      "file": "tk1/00_主题词汇/词汇诊断_theme_u12.html",
+      "key": "theme_u12",
+      "title": "Unit 12 · 单元词汇",
+      "words": 26,
+      "cats": [
+        "全部",
+        "名词",
+        "动词",
+        "短语",
+        "形容词"
+      ]
+    }
+  ]
+}

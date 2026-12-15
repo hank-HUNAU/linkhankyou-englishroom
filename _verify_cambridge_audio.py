@@ -85,8 +85,8 @@ def main():
     targets += sorted(glob.glob(os.path.join(ROOT, "词汇诊断", "*.html")))
     targets += sorted(glob.glob(os.path.join(ROOT, "00_主题词汇", "词汇诊断_theme_u*.html")))
     targets += sorted(glob.glob(os.path.join(ROOT, "tk1", "词汇诊断", "*.html")))
+    targets += sorted(glob.glob(os.path.join(ROOT, "tk1", "00_主题词汇", "词汇诊断_theme_u*.html")))
     diagnostic_targets = list(targets)
-    targets.append(os.path.join(ROOT, "tk1", "主题词汇.html"))
     page_stats = {"total": 0, "script": 0, "prefix": 0, "prefix_expected": 0,
                   "inline_voice": 0, "youdao_inline": 0}
     for p in targets:
@@ -95,7 +95,7 @@ def main():
         s = open(p, encoding="utf-8").read()
         page_stats["total"] += 1
         norm = p.replace("\\", "/")
-        expected_src = "../../assets/word_audio_index.js" if "/tk1/词汇诊断/" in norm else "../assets/word_audio_index.js"
+        expected_src = "../../assets/word_audio_index.js" if "/tk1/" in norm else "../assets/word_audio_index.js"
         if 'src="' + expected_src + '"' in s:
             page_stats["script"] += 1
         if p in diagnostic_targets and "function speak(" in s:
@@ -115,10 +115,10 @@ def main():
         errors.append("inline VOICE still has youdao: %d" % page_stats["youdao_inline"])
 
     tk1 = open(os.path.join(ROOT, "tk1", "主题词汇.html"), encoding="utf-8").read()
-    checks["tk1_speak_button"] = "w-speak" in tk1 and "wordAudioSpeak" in tk1
+    checks["tk1_speak_button"] = "00_主题词汇/词汇诊断_theme_u" in tk1 and "location.replace" in tk1
     checks["tk1_term_leftover"] = "主题词汇'" in tk1 or "主题词汇 · Think 1" in tk1
     if not checks["tk1_speak_button"]:
-        errors.append("tk1 theme page missing audio button")
+        errors.append("tk1 legacy theme redirect missing")
     if checks["tk1_term_leftover"]:
         errors.append("tk1 theme page still says 主题词汇")
 

@@ -16,7 +16,7 @@ def check_manifest(rel, base, expected_kinds):
     path = os.path.join(ROOT, rel)
     m = json.load(open(path, encoding="utf-8"))
     errs = []
-    if m.get("v") != "2026-12-15.1":
+    if m.get("v") != "2026-12-15.2":
         errs.append("manifest-version:" + str(m.get("v")))
     if m.get("unitCount") != 12 or len(m.get("units") or {}) != 12:
         errs.append("units-count")
@@ -96,12 +96,12 @@ def check_page(rel):
 def main():
     report = {"files": [], "errors": []}
     report["files"].append(check_manifest("offline-manifest.json", ROOT, {
-        "shell": 6, "meta": 4, "icon": 3, "page": 49, "audio": 49,
+        "shell": 6, "meta": 5, "icon": 3, "page": 49, "audio": 49,
         "subtitle": 64, "vocab": 48, "theme": 24, "word_audio": 1063,
     }))
     report["files"].append(check_manifest("tk1/offline-manifest.json", os.path.join(ROOT, "tk1"), {
-        "shell": 5, "meta": 5, "icon": 3, "page": 48, "audio": 48,
-        "subtitle": 144, "vocab": 42, "theme": 13, "data": 144, "word_audio": 1425,
+        "shell": 5, "meta": 6, "icon": 3, "page": 48, "audio": 48,
+        "subtitle": 144, "vocab": 42, "theme": 25, "data": 144, "word_audio": 1425,
     }))
     for rel in ("index.html", "tk1/index.html"):
         report["files"].append(check_page(rel))

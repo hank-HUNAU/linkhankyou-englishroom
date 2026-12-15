@@ -1,0 +1,452 @@
+{
+  "pages": [
+    {
+      "site": "TF",
+      "file": "00_主题词汇/词汇诊断_theme_u1.html",
+      "unit": 1,
+      "words": 22,
+      "cats": 3,
+      "scripts": 5,
+      "errors": [],
+      "rawHeaders": [
+        "Brazil",
+        "brə.ˈzɪl",
+        "n",
+        "a country in South America",
+        "—",
+        "名词",
+        "Flavia is from Brazil."
+      ]
+    },
+    {
+      "site": "TF",
+      "file": "00_主题词汇/词汇诊断_theme_u10.html",
+      "unit": 10,
+      "words": 23,
+      "cats": 5,
+      "scripts": 5,
+      "errors": [],
+      "rawHeaders": [
+        "astronaut",
+        "ˈæs.trə.nɔːt",
+        "n",
+        "n. 宇航员，太空人",
+        "—",
+        "名词",
+        "It was her dream to be an astronaut and to go into space."
+      ]
+    },
+    {
+      "site": "TF",
+      "file": "00_主题词汇/词汇诊断_theme_u11.html",
+      "unit": 11,
+      "words": 36,
+      "cats": 4,
+      "scripts": 5,
+      "errors": [],
+      "rawHeaders": [
+        "bear",
+        "beə",
+        "n",
+        "【名】 （Bear）（美）贝尔（人名）",
+        "—",
+        "名词",
+        "Erin knew there were bears in the woods."
+      ]
+    },
+    {
+      "site": "TF",
+      "file": "00_主题词汇/词汇诊断_theme_u12.html",
+      "unit": 12,
+      "words": 22,
+      "cats": 2,
+      "scripts": 5,
+      "errors": [],
+      "rawHeaders": [
+        "bike",
+        "baɪk",
+        "n",
+        "自行车",
+        "—",
+        "名词",
+        "One presenter went by bike."
+      ]
+    },
+    {
+      "site": "TF",
+      "file": "00_主题词汇/词汇诊断_theme_u2.html",
+      "unit": 2,
+      "words": 24,
+      "cats": 3,
+      "scripts": 5,
+      "errors": [],
+      "rawHeaders": [
+        "at the station",
+        "ət ðə ˈsteɪ.ʃən",
+        "phr",
+        "在车站：指某人或某物在车站内或周围。",
+        "—",
+        "短语",
+        "We're at the station."
+      ]
+    },
+    {
+      "site": "TF",
+      "file": "00_主题词汇/词汇诊断_theme_u3.html",
+      "unit": 3,
+      "words": 28,
+      "cats": 2,
+      "scripts": 5,
+      "errors": [],
+      "rawHeaders": [
+        "son",
+        "sʌn",
+        "n",
+        "n. 儿子",
+        "—",
+        "名词",
+        "George is Kate's son."
+      ]
+    },
+    {
+      "site": "TF",
+      "file": "00_主题词汇/词汇诊断_theme_u4.html",
+      "unit": 4,
+      "words": 24,
+      "cats": 4,
+      "scripts": 5,
+      "errors": [],
+      "rawHeaders": [
+        "square",
+        "skweə",
+        "n",
+        "adj. 正方形的，四方形的",
+        "—",
+        "名词",
+        "a famous square"
+      ]
+    },
+    {
+      "site": "TF",
+      "file": "00_主题词汇/词汇诊断_theme_u5.html",
+      "unit": 5,
+      "words": 17,
+      "cats": 4,
+      "scripts": 5,
+      "errors": [],
+      "rawHeaders": [
+        "listen to music",
+        "ˈlɪs.ən tə ˈmjuː.zɪk",
+        "phr",
+        "听音乐：通过耳朵感受和欣赏音乐的活动。",
+        "—",
+        "短语",
+        "I usually listen to music on my own."
+      ]
+    },
+    {
+      "site": "TF",
+      "file": "00_主题词汇/词汇诊断_theme_u6.html",
+      "unit": 6,
+      "words": 30,
+      "cats": 3,
+      "scripts": 5,
+      "errors": [],
+      "rawHeaders": [
+        "teacher",
+        "ˈtiː.tʃə",
+        "n",
+        "n. 教师，老师，教员",
+        "—",
+        "名词",
+        "This is my English teacher."
+      ]
+    },
+    {
+      "site": "TF",
+      "file": "00_主题词汇/词汇诊断_theme_u7.html",
+      "unit": 7,
+      "words": 43,
+      "cats": 5,
+      "scripts": 5,
+      "errors": [],
+      "rawHeaders": [
+        "cycle",
+        "ˈsaɪ.kəl",
+        "v",
+        "骑自行车",
+        "—",
+        "动词",
+        "He cycles to school."
+      ]
+    },
+    {
+      "site": "TF",
+      "file": "00_主题词汇/词汇诊断_theme_u8.html",
+      "unit": 8,
+      "words": 19,
+      "cats": 4,
+      "scripts": 5,
+      "errors": [],
+      "rawHeaders": [
+        "concert",
+        "ˈkɒn.sət",
+        "n",
+        "音乐会，演奏会；一致，和谐；（尤指犯罪时的）联合行动",
+        "—",
+        "名词",
+        "Lucy is at a concert."
+      ]
+    },
+    {
+      "site": "TF",
+      "file": "00_主题词汇/词汇诊断_theme_u9.html",
+      "unit": 9,
+      "words": 31,
+      "cats": 2,
+      "scripts": 5,
+      "errors": [],
+      "rawHeaders": [
+        "carrot cake",
+        "ˈkær.ət ˌkeɪk",
+        "n",
+        "胡萝卜蛋糕：一种加入切碎的胡萝卜的蛋糕，通常由面粉、油、鸡蛋、糖、胡萝卜和香料制成，顶部覆盖着奶油芝士糖霜。",
+        "—",
+        "名词",
+        "This time he makes tomato soup, some salad, steak and carrot cake."
+      ]
+    },
+    {
+      "site": "TK1",
+      "file": "tk1/00_主题词汇/词汇诊断_theme_u1.html",
+      "unit": 1,
+      "words": 12,
+      "cats": 2,
+      "scripts": 5,
+      "errors": [],
+      "rawHeaders": [
+        "play an instrument",
+        "ˌpleɪ ən ˈɪn.strə.mənt",
+        "phr",
+        "演奏乐器",
+        "—",
+        "短语",
+        "Do you play an instrument?"
+      ]
+    },
+    {
+      "site": "TK1",
+      "file": "tk1/00_主题词汇/词汇诊断_theme_u10.html",
+      "unit": 10,
+      "words": 22,
+      "cats": 3,
+      "scripts": 5,
+      "errors": [],
+      "rawHeaders": [
+        "concert hall",
+        "ˈkɒn.sət hɔːl",
+        "n",
+        "音乐厅",
+        "—",
+        "名词",
+        "There's a lovely concert hall in the city centre."
+      ]
+    },
+    {
+      "site": "TK1",
+      "file": "tk1/00_主题词汇/词汇诊断_theme_u11.html",
+      "unit": 11,
+      "words": 14,
+      "cats": 3,
+      "scripts": 5,
+      "errors": [],
+      "rawHeaders": [
+        "ankle",
+        "ˈæŋ",
+        "n",
+        "踝关节",
+        "—",
+        "名词",
+        "I fell over and sprained/twisted my ankle."
+      ]
+    },
+    {
+      "site": "TK1",
+      "file": "tk1/00_主题词汇/词汇诊断_theme_u12.html",
+      "unit": 12,
+      "words": 26,
+      "cats": 5,
+      "scripts": 5,
+      "errors": [],
+      "rawHeaders": [
+        "bicycle",
+        "ˈbaɪ.sɪ",
+        "n",
+        "自行车",
+        "—",
+        "名词",
+        "I go to work by bicycle."
+      ]
+    },
+    {
+      "site": "TK1",
+      "file": "tk1/00_主题词汇/词汇诊断_theme_u2.html",
+      "unit": 2,
+      "words": 25,
+      "cats": 4,
+      "scripts": 5,
+      "errors": [],
+      "rawHeaders": [
+        "bookshop",
+        "ˈbʊkˌʃɒp",
+        "n",
+        "书店",
+        "—",
+        "名词",
+        "There are so many bookshops in town."
+      ]
+    },
+    {
+      "site": "TK1",
+      "file": "tk1/00_主题词汇/词汇诊断_theme_u3.html",
+      "unit": 3,
+      "words": 32,
+      "cats": 4,
+      "scripts": 5,
+      "errors": [],
+      "rawHeaders": [
+        "carrots",
+        "ˈkær.əts",
+        "n",
+        "胡萝卜",
+        "—",
+        "名词",
+        "raw carrots"
+      ]
+    },
+    {
+      "site": "TK1",
+      "file": "tk1/00_主题词汇/词汇诊断_theme_u4.html",
+      "unit": 4,
+      "words": 24,
+      "cats": 5,
+      "scripts": 5,
+      "errors": [],
+      "rawHeaders": [
+        "grandparents",
+        "ˈɡrænˌpeə.rənts",
+        "n",
+        "祖父母",
+        "—",
+        "名词",
+        "They are my grandparents."
+      ]
+    },
+    {
+      "site": "TK1",
+      "file": "tk1/00_主题词汇/词汇诊断_theme_u5.html",
+      "unit": 5,
+      "words": 22,
+      "cats": 4,
+      "scripts": 5,
+      "errors": [],
+      "rawHeaders": [
+        "armchair",
+        "ˈɑːmˌtʃeə",
+        "n",
+        "扶手椅",
+        "—",
+        "名词",
+        "She sat in an armchair by the fire, reading a newspaper."
+      ]
+    },
+    {
+      "site": "TK1",
+      "file": "tk1/00_主题词汇/词汇诊断_theme_u6.html",
+      "unit": 6,
+      "words": 19,
+      "cats": 5,
+      "scripts": 5,
+      "errors": [],
+      "rawHeaders": [
+        "yesterday (morning / afternoon / evening)",
+        "ˈjes.tə.deɪ",
+        "phr",
+        "昨天（上 午/下午/ 晚上）",
+        "—",
+        "短语",
+        "We went there yesterday afternoon."
+      ]
+    },
+    {
+      "site": "TK1",
+      "file": "tk1/00_主题词汇/词汇诊断_theme_u7.html",
+      "unit": 7,
+      "words": 24,
+      "cats": 5,
+      "scripts": 5,
+      "errors": [],
+      "rawHeaders": [
+        "satnav",
+        "ˈsæt.næv",
+        "n",
+        "卫星导航",
+        "—",
+        "名词",
+        "I used the satnav to get home."
+      ]
+    },
+    {
+      "site": "TK1",
+      "file": "tk1/00_主题词汇/词汇诊断_theme_u8.html",
+      "unit": 8,
+      "words": 22,
+      "cats": 6,
+      "scripts": 5,
+      "errors": [],
+      "rawHeaders": [
+        "sailing",
+        "ˈseɪ.lɪŋ",
+        "n",
+        "航行",
+        "—",
+        "名词",
+        "a sailing boat"
+      ]
+    },
+    {
+      "site": "TK1",
+      "file": "tk1/00_主题词汇/词汇诊断_theme_u9.html",
+      "unit": 9,
+      "words": 33,
+      "cats": 4,
+      "scripts": 5,
+      "errors": [],
+      "rawHeaders": [
+        "beach",
+        "biːtʃ",
+        "n",
+        "海滩",
+        "—",
+        "名词",
+        "We spent the day on the beach."
+      ]
+    }
+  ],
+  "entry": [
+    {
+      "name": "TF-index-entry",
+      "pass": true
+    },
+    {
+      "name": "TK1-index-entry",
+      "pass": true
+    },
+    {
+      "name": "TK1-legacy-redirect",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "verdict": "PASS"
+}

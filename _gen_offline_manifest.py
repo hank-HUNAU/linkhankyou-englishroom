@@ -14,7 +14,7 @@ SITES = [
     ("Think F", ROOT, "offline-manifest.json"),
     ("Think 1", ROOT / "tk1", "offline-manifest.json"),
 ]
-VERSION = "2026-12-15.1"
+VERSION = "2026-12-15.2"
 
 
 def add(out, base, rel, kind):
@@ -103,6 +103,7 @@ def build(course, base, out_name):
         ("assets/apple-touch-icon.png", "icon"),
         ("主题词汇.html", "theme"),
         ("assets/word_audio_index.js", "meta"),
+        ("词汇诊断/干扰项审校.js", "meta"),
     ]:
         add(files, base, rel, kind)
 

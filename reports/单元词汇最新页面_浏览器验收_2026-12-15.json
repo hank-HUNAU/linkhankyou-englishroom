@@ -1,0 +1,128 @@
+{
+  "verdict": "PASS",
+  "checks": [
+    {
+      "name": "TF-loaded",
+      "pass": true
+    },
+    {
+      "name": "TF-latest-no-old",
+      "pass": true
+    },
+    {
+      "name": "TF-two-tier-write",
+      "pass": true
+    },
+    {
+      "name": "TF-study-test-result",
+      "pass": true
+    },
+    {
+      "name": "TF-hint-new",
+      "pass": true
+    },
+    {
+      "name": "TF-scripts",
+      "pass": true
+    },
+    {
+      "name": "TF-390px",
+      "pass": true
+    },
+    {
+      "name": "TK1-loaded",
+      "pass": true
+    },
+    {
+      "name": "TK1-latest-no-old",
+      "pass": true
+    },
+    {
+      "name": "TK1-two-tier-write",
+      "pass": true
+    },
+    {
+      "name": "TK1-study-test-result",
+      "pass": true
+    },
+    {
+      "name": "TK1-hint-new",
+      "pass": true
+    },
+    {
+      "name": "TK1-scripts",
+      "pass": true
+    },
+    {
+      "name": "TK1-390px",
+      "pass": true
+    },
+    {
+      "name": "TK1-legacy-redirect",
+      "pass": true
+    }
+  ],
+  "cases": [
+    {
+      "name": "TF",
+      "value": {
+        "href": "http://127.0.0.1:8792/00_主题词汇/词汇诊断_theme_u10.html?cb=20261215theme3",
+        "title": "Unit 10 · 单元词汇",
+        "key": "theme_u10",
+        "tabs": [
+          "1筛选",
+          "2学习",
+          "3测试",
+          "4档案"
+        ],
+        "old": false,
+        "oldBtn": false,
+        "store": [
+          "theme_u10_records_v2"
+        ],
+        "rec": "fuzzy",
+        "studyCards": 1,
+        "studyHint": "💡 今日待复习 1 个",
+        "testGroups": 2,
+        "resultPanel": true,
+        "kpiCount": 4,
+        "wordAudio": true,
+        "audit": true,
+        "scrollWidth": 390,
+        "clientWidth": 390
+      },
+      "error": null
+    },
+    {
+      "name": "TK1",
+      "value": {
+        "href": "http://127.0.0.1:8792/tk1/00_主题词汇/词汇诊断_theme_u1.html?cb=20261215theme3",
+        "title": "Unit 1 · 单元词汇",
+        "key": "theme_u1",
+        "tabs": [
+          "1筛选",
+          "2学习",
+          "3测试",
+          "4档案"
+        ],
+        "old": false,
+        "oldBtn": false,
+        "store": [
+          "theme_u1_records_v2"
+        ],
+        "rec": "fuzzy",
+        "studyCards": 1,
+        "studyHint": "💡 今日待复习 1 个",
+        "testGroups": 2,
+        "resultPanel": true,
+        "kpiCount": 4,
+        "wordAudio": true,
+        "audit": true,
+        "scrollWidth": 390,
+        "clientWidth": 390
+      },
+      "error": null
+    }
+  ],
+  "legacyRedirect": "http://127.0.0.1:8792/tk1/00_主题词汇/词汇诊断_theme_u3.html"
+}

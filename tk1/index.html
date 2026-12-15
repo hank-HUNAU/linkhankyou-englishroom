@@ -786,14 +786,14 @@ function openUnit(key){
   showView('unit');
 }
 
-/* 单元词汇：入口卡 → 跳转独立词汇诊断页（与篇章词汇同一套三步流程）
+/* 单元词汇：入口卡 → 跳转最新独立词汇诊断页（与篇章词汇同一套四步流程）
    页面键 theme_u<单元号>，进度存 theme_u<单元号>_records_v2，任务区据此自动判定完成 */
 function themeKey(unitKey){ return 'theme_u' + unitKey; }
 function themeProgress(unitKey){ return vocabProgress(themeKey(unitKey)); }
 function openThemeVocabEngine(unitKey){
   var words = THEME[unitKey] || [];
   if(!words.length){ toast('该单元词汇尚未整理'); return; }
-  window.open('主题词汇.html?unit=' + unitKey, '_blank');
+  window.open('00_主题词汇/词汇诊断_' + themeKey(unitKey) + '.html','_blank');
 }
 
 function renderThemeVocab(key){
