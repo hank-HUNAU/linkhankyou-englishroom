@@ -14,7 +14,7 @@ SITES = [
     ("Think F", ROOT, "offline-manifest.json"),
     ("Think 1", ROOT / "tk1", "offline-manifest.json"),
 ]
-VERSION = "2026-12-15.2"
+VERSION = "2026-12-15.3"
 
 
 def add(out, base, rel, kind):

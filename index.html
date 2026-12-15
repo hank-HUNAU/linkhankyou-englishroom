@@ -562,16 +562,6 @@ body{font-family:var(--font);color:var(--ink);overflow:hidden;background:var(--b
         <div class="set-progress"><i id="stBar"></i></div>
         <div class="set-progress-label"><span>学习进度</span><b id="stPct2">0%</b></div>
       </section>
-      <section class="set-sec">
-        <div class="set-sec-h">离线模式</div>
-        <div class="set-offline">
-          <div class="ol-bd"><b id="olStatus">未下载</b><span id="olSize">点击单元卡片右上角圆环下载 · 支持断点续传</span></div>
-        </div>
-        <div class="set-progress"><i id="olBar"></i></div>
-        <div class="set-progress-label"><span id="olMsg">已下载 0 / 12 单元</span><b id="olPct">0%</b></div>
-        <div class="set-hint" id="olHint"></div>
-        <button class="set-remove" id="olRemove" type="button" style="display:none">移除全部离线内容</button>
-      </section>
     </div>
   </aside>
 </div>
@@ -1464,9 +1454,10 @@ function olPaint(){ olPaintUnits(); olPaintSettings(); }
 async function olInit(){
   if(!OL_MANIFEST){
     try{
-      var r=await fetch('offline-manifest.json',{cache:'no-store'});
+      var r=await fetch('offline-manifest.json?cb='+Date.now(),{cache:'no-store'});
       if(!r.ok) throw new Error('HTTP '+r.status);
       OL_MANIFEST=await r.json();
+      if(!OL_MANIFEST || !OL_MANIFEST.units || !Object.keys(OL_MANIFEST.units).length) throw new Error('离线清单缺少单元数据');
       OL_FILEMAP={};
       (OL_MANIFEST.files||[]).forEach(function(f){ OL_FILEMAP[f.path]=f; });
     }catch(e){
@@ -1494,8 +1485,9 @@ async function olInit(){
 }
 async function olToggleUnit(uk){
   if(!OL_MANIFEST) await olInit();
-  if(!OL_MANIFEST) return;
-  var x=olInfoOf(uk); if(!x) return;
+  if(!OL_MANIFEST){ toast('离线清单读取失败，请检查网络后重试'); return; }
+  var x=olInfoOf(uk);
+  if(!x){ toast('离线清单尚未就绪，请刷新页面重试'); return; }
   var u=UNITS.find(function(v){ return v.key===uk; });
   if(x.state==='done'){ toast('Unit '+(u?u.n:uk)+' 已下载'); return; }
   if(OL_RUNNING && OL_ACTIVE===uk){ OL_STOP=1; return; }
@@ -1504,7 +1496,8 @@ async function olToggleUnit(uk){
 }
 async function olRunUnit(uk){
   if(!OL_MANIFEST) await olInit();
-  if(!OL_MANIFEST || OL_RUNNING) return;
+  if(!OL_MANIFEST){ toast('离线清单读取失败，请稍后重试'); return; }
+  if(OL_RUNNING) return;
   if(!window.caches){ toast('当前浏览器不支持离线缓存'); return; }
   var info=olUnitInfo(uk); if(!info) return;
   var u=UNITS.find(function(x){ return x.key===uk; });

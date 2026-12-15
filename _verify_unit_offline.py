@@ -16,7 +16,7 @@ def check_manifest(rel, base, expected_kinds):
     path = os.path.join(ROOT, rel)
     m = json.load(open(path, encoding="utf-8"))
     errs = []
-    if m.get("v") != "2026-12-15.2":
+    if m.get("v") != "2026-12-15.3":
         errs.append("manifest-version:" + str(m.get("v")))
     if m.get("unitCount") != 12 or len(m.get("units") or {}) != 12:
         errs.append("units-count")
@@ -71,12 +71,12 @@ def check_page(rel):
     p = os.path.join(ROOT, rel)
     s = open(p, encoding="utf-8").read()
     errs = []
-    for tok in ("可学习", "olDownload", 'id="olBtn"'):
+    for tok in ("可学习", "olDownload", 'id="olBtn"', "离线模式", 'id="olStatus"', "移除全部离线内容"):
         if tok in s:
             errs.append("residual:" + tok)
     for tok in ('class="ol-ring"', "data-ol-ring", "function olToggleUnit(", "async function olRunUnit(",
                 "async function olCacheCrossShell(", "function olPaintSettings(", "OL_MANIFEST.units",
-                "断点续传", "已下载", "移除全部离线内容"):
+                "断点续传", "已下载", "offline-manifest.json?cb=", "离线清单读取失败"):
         if tok not in s:
             errs.append("missing:" + tok)
     scripts = re.findall(r"<script[^>]*>(.*?)</script>", s, re.S)

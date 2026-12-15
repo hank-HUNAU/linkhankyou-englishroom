@@ -8,7 +8,7 @@
  *
  * 版本：改动缓存清单或策略时**必须**改 V（activate 会清掉旧版本缓存）。
  */
-const V = '2026-12-15.2';
+const V = '2026-12-15.3';
 const SHELL = 'think-shell-' + V;      // 应用外壳（预缓存）
 const RUNTIME = 'think-pages-' + V;    // 页面/静态资源运行时缓存
 const MEDIA = 'think-media-' + V;      // 音频
@@ -154,6 +154,15 @@ self.addEventListener('fetch', (e) => {
   try { url = new URL(req.url); } catch (_) { return; }
   if (url.origin !== self.location.origin) return;   // 跨域（Supabase 等）一律不接管
   if (isApi(url)) return;                            // 本地服务 API 直连
+
+  // 离线清单必须网络优先，避免旧 SW/旧缓存把无 units 的旧清单当最新返回
+  if (url.pathname.endsWith('/offline-manifest.json')) {
+    e.respondWith((async () => {
+      try { return await fetch(req); }
+      catch (_) { return (await caches.match(req, { ignoreSearch: true })) || new Response('', { status: 504 }); }
+    })());
+    return;
+  }
 
   if (req.mode === 'navigate') { e.respondWith(netFirst(req)); return; }
   if (isAudio(url)) { e.respondWith(mediaFirst(req)); return; }

@@ -1,0 +1,113 @@
+{
+  "verdict": "PASS",
+  "checks": [
+    {
+      "name": "TF-no-error",
+      "pass": true
+    },
+    {
+      "name": "TF-settings-offline-removed",
+      "pass": true
+    },
+    {
+      "name": "TF-manifest-cachebuster",
+      "pass": true
+    },
+    {
+      "name": "TF-click-feedback",
+      "pass": true
+    },
+    {
+      "name": "TF-pause-feedback",
+      "pass": true
+    },
+    {
+      "name": "TF-390px",
+      "pass": true
+    },
+    {
+      "name": "TK1-no-error",
+      "pass": true
+    },
+    {
+      "name": "TK1-settings-offline-removed",
+      "pass": true
+    },
+    {
+      "name": "TK1-manifest-cachebuster",
+      "pass": true
+    },
+    {
+      "name": "TK1-click-feedback",
+      "pass": true
+    },
+    {
+      "name": "TK1-pause-feedback",
+      "pass": true
+    },
+    {
+      "name": "TK1-390px",
+      "pass": true
+    }
+  ],
+  "cases": [
+    {
+      "name": "TF",
+      "value": {
+        "hasOfflineSection": false,
+        "hasStatus": false,
+        "hasStats": true,
+        "secs": [
+          "教材",
+          "学习者",
+          "学习统计"
+        ],
+        "resources": [
+          "http://127.0.0.1:8793/offline-manifest.json?cb=1797331915508"
+        ],
+        "during": {
+          "tag": "下载中 0%",
+          "state": "run",
+          "p": "0%",
+          "txt": "0%"
+        },
+        "paused": {
+          "tag": "已暂停 2%",
+          "state": "pause"
+        },
+        "scrollWidth": 390,
+        "clientWidth": 390
+      },
+      "error": null
+    },
+    {
+      "name": "TK1",
+      "value": {
+        "hasOfflineSection": false,
+        "hasStatus": false,
+        "hasStats": true,
+        "secs": [
+          "教材",
+          "学习者",
+          "学习统计"
+        ],
+        "resources": [
+          "http://127.0.0.1:8793/tk1/offline-manifest.json?cb=1797331916805"
+        ],
+        "during": {
+          "tag": "下载中 0%",
+          "state": "run",
+          "p": "0%",
+          "txt": "0%"
+        },
+        "paused": {
+          "tag": "已暂停 2%",
+          "state": "pause"
+        },
+        "scrollWidth": 390,
+        "clientWidth": 390
+      },
+      "error": null
+    }
+  ]
+}

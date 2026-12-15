@@ -107,7 +107,7 @@ def main():
     # 离线清单包含每单元最新单元词汇页 + 审校脚本
     for rel, prefix in (("offline-manifest.json", ""), ("tk1/offline-manifest.json", "")):
         m = json.load(open(os.path.join(ROOT, rel), encoding="utf-8"))
-        if m.get("v") != "2026-12-15.2":
+        if m.get("v") != "2026-12-15.3":
             report["errors"].append("manifest-v:" + rel)
         for k in [str(i) for i in range(1, 13)]:
             want = "00_主题词汇/词汇诊断_theme_u%s.html" % k

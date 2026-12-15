@@ -2,7 +2,7 @@
   "files": [
     {
       "file": "offline-manifest.json",
-      "version": "2026-12-15.2",
+      "version": "2026-12-15.3",
       "units": 12,
       "totalFiles": 1311,
       "totalMB": 85.1,
@@ -35,7 +35,7 @@
     },
     {
       "file": "tk1/offline-manifest.json",
-      "version": "2026-12-15.2",
+      "version": "2026-12-15.3",
       "units": 12,
       "totalFiles": 1890,
       "totalMB": 88.8,
