@@ -1999,7 +1999,7 @@ function dimensionOf(s){
        : '未评估';
 }
 
-/* ========== 加固：①连续2次才升档 ②拼写near-miss ③陌生词短线 ④本篇预习完成判定 ========== */
+/* ========== 加固：①连续2次才升档 ②拼写接近 ③陌生词短线 ④本篇预习完成判定 ========== */
 function bumpCorrect(rec){
   rec.consecCorrect = (rec.consecCorrect || 0) + 1;
   return rec.consecCorrect >= 2;   // 达到2次才放行升级；升级分支里需复位
@@ -3343,13 +3343,6 @@ function renderResult(){
 }
 
 function renderOverview(k, f, u, prioCount, none){
-  const total = TOTAL_COUNT;
-  const pct = n => total ? (n / total * 100) : 0;
-  const dims = [
-    { label:'不会（形式-意义识别）', count: u, color:'linear-gradient(90deg, #EF4444, #DC2626)' },
-    { label:'会（意义产出 + 用法产出）', count: k + f, color:'linear-gradient(90deg, #22C55E, #16A34A)' },
-    { label:'未评估', count: none, color:'linear-gradient(90deg, #CBD5E1, #94A3B8)' }
-  ];
   document.getElementById('panel-overview').innerHTML = `
     ${(() => {
       const c = previewCompletion();
@@ -3357,38 +3350,24 @@ function renderOverview(k, f, u, prioCount, none){
       return `<div class="done-flag ${c.done ? 'ok' : 'pending'}" style="display:flex;flex-direction:column;gap:6px;padding:14px 16px;border-radius:16px;margin-bottom:20px;color:#fff;background:${c.done ? 'linear-gradient(135deg,#16a34a,#059669)' : 'linear-gradient(135deg,#7C3AED,#EC4899)'};box-shadow:0 10px 24px -10px ${c.done ? 'rgba(22,163,74,.5)' : 'rgba(124,58,237,.5)'};">
         <div style="font-weight:900;font-size:15.5px;">${c.done ? '🎉 本篇预习完成' : '⏳ 本篇预习未完成'}</div>
         <div style="font-size:12px;opacity:.92;line-height:1.6;">
-          两轨判据：① 自评轨——全部词已完成自评 ② 测试轨——测试正确率 ≥80%<br>
-          ① 自评轨 <b>${c.u}</b> 个不会（${c.passU ? '✓ 自评已完成' : '待完成'}）<br>
-          ② 测试轨 <b>${c.tests ? pct + '%' : '未测试'}</b>（${c.passAcc ? '✓ 达标' : '需 ≥80%'}）· 已覆盖 ${c.covered}/${c.total} 词<br>
-          ${c.done ? '可以进入该章的复习了。' : '回到「②学习 / ③测试」补齐后再回来这里查看。'}
+          自评 <b>${c.passU ? '✓ 已完成' : '待完成'}</b>（不会 ${c.u} 个） · 测试 <b>${c.tests ? pct + '%' : '未测试'}</b>${c.tests ? (c.passAcc ? ' ✓' : '（需 ≥80%）') : ''}<br>
+          覆盖 ${c.covered}/${c.total} 词 · ${c.done ? '可以进入复习了。' : '回到「②学习 / ③测试」补齐。'}
         </div>
       </div>`;
     })()}
-    <h3 class="ana-title">词汇知识维度分布</h3>
-    <p class="ana-sub">依据 Nation（2013）框架，当前各维度词汇占比。</p>
-    ${dims.map(d => `
-      <div class="bar-row">
-        <div class="bar-label">${d.label}</div>
-        <div class="bar-track"><div class="bar-fill" style="width:${pct(d.count)}%;background:${d.color}"></div></div>
-        <div class="bar-val">${d.count} 词 (${pct(d.count).toFixed(0)}%)</div>
-      </div>`).join('')}
-    <h3 class="ana-title" style="margin-top:24px;">整体投入</h3>
+    <h3 class="ana-title">整体投入</h3>
     ${(() => {
       const recs = WORDS.map(w => getRecord(keyOf(w)));
       const totalListen = recs.reduce((s, r) => s + r.listenCount, 0);
       const totalStudyTime = recs.reduce((s, r) => s + r.studyTime, 0);
       const totalTests = recs.reduce((s, r) => s + r.testCount, 0);
       const totalCorrect = recs.reduce((s, r) => s + r.correctCount, 0);
-      const totalUncertain = recs.reduce((s, r) => s + (r.uncertainCount || 0), 0);
-      const totalNear = recs.reduce((s, r) => s + (r.nearMissCount || 0), 0);
       const avgRate = totalTests ? (totalCorrect / totalTests * 100).toFixed(1) : '—';
       return `<div class="kpi-grid">
         <div class="kpi"><div class="k">听音次数</div><div class="v">${totalListen}</div></div>
         <div class="kpi"><div class="k">学习时长</div><div class="v">${fmtTime(totalStudyTime)}</div></div>
         <div class="kpi"><div class="k">测试题数</div><div class="v">${totalTests}</div></div>
         <div class="kpi"><div class="k">平均正确率</div><div class="v">${avgRate}<span class="u">${avgRate !== '—' ? '%' : ''}</span></div></div>
-        <div class="kpi"><div class="k">不确定</div><div class="v">${totalUncertain}</div></div>
-        <div class="kpi"><div class="k">拼写near-miss</div><div class="v">${totalNear}</div></div>
       </div>`;
     })()}
   `;
@@ -3401,7 +3380,8 @@ function renderSchedule(){
   WORDS.forEach(w => {
     const rec = getRecord(keyOf(w));
     const s = rec.status;
-    if (s !== 'fuzzy' && s !== 'unknown') return;
+    if (s !== 'fuzzy' && s !== 'known' && s !== 'unknown') return;
+    if (s === 'known' && !(rec.lastReviewAt && rec.nextReviewAt)) return;
     const st = reviewStatusOf(rec);
     if (st === 'new'){ groups.new.push(w); return; }
     if (st === 'due'){ groups.due.push(w); return; }
@@ -3427,7 +3407,7 @@ function renderSchedule(){
           return `<li>
             <span class="en">${esc(w.en)}</span>
             <span style="color:#94a3b8;font-size:12px;">${esc(w.pos)} ${esc(w.zh)}</span>
-            <span class="meta">${statusLabelEx(rec.status)} ｜ 已复习 ${rec.reviewCount || 0} 次</span>
+            <span class="meta">${statusLabel(rec.status)} ｜ 已复习 ${rec.reviewCount || 0} 次</span>
           </li>`;
         }).join('')}
       </ul>`;
@@ -3435,9 +3415,7 @@ function renderSchedule(){
 
   document.getElementById('panel-schedule').innerHTML = `
     <h3 class="ana-title">复习计划</h3>
-    <p class="ana-sub">
-      基于间隔重复（Spaced Repetition）理论，答对后间隔按 1→2→4→7→15→30→60 天递增；答错则重置为 5 分钟后重试。
-    </p>
+    <p class="ana-sub">按间隔重复自动安排；答对拉长间隔，答错 5 分钟后重试。</p>
 
     <div class="kpi-grid" style="margin-bottom:18px;">
       <div class="kpi" style="background:#fef2f2;border-color:rgba(252,165,165,.6);">
@@ -3449,7 +3427,7 @@ function renderSchedule(){
         <div class="v" style="color:#1d4ed8;">${groups.today.length + groups.tomorrow.length + groups.week.length}<span class="u"> 词</span></div>
       </div>
       <div class="kpi" style="background:#f0fdf4;border-color:rgba(134,239,172,.6);">
-        <div class="k">会（含待巩固）</div>
+        <div class="k">会</div>
         <div class="v" style="color:#16a34a;">${getKnown().length + getFuzzy().length}<span class="u"> 词</span></div>
       </div>
     </div>
@@ -3527,7 +3505,7 @@ function renderMatrix(){
         <div style="font-size:10.5px;color:#94a3b8;margin-top:4px;">${unknownToKnown} / ${unknownTotal} 次</div>
       </div>
       <div class="kpi">
-        <div class="k">待巩固 → 掌握</div>
+        <div class="k">会（未稳固）→ 会（稳固）</div>
         <div class="v">${fuzzyRate}<span class="u">%</span></div>
         <div style="font-size:10.5px;color:#94a3b8;margin-top:4px;">${fuzzyToKnown} / ${fuzzyTotal} 次</div>
       </div>
@@ -3571,7 +3549,7 @@ function renderWrong(){
           <span class="en">${esc(x.w.en)}</span>
           <span style="color:#94a3b8;font-size:12px;">${esc(x.w.pos)} ${esc(x.w.zh)}</span>
           ${errStr ? `<span style="color:#7C3AED;font-size:11.5px;font-weight:700;">${esc(errStr)}</span>` : ''}
-          <span class="meta">当前：${statusLabelEx(rec.status)} ｜ 错 <span class="count">${rec.wrongCount}</span> / 测 ${rec.testCount}</span>
+          <span class="meta">当前：${statusLabel(rec.status)} ｜ 错 <span class="count">${rec.wrongCount}</span> / 测 ${rec.testCount}</span>
         </li>`;
       }).join('')}
     </ul>
@@ -3606,7 +3584,7 @@ function renderDetail(){
           const rCls = reviewStatusOf(rec) === 'due' ? 'due' : 'ok';
           return `<tr>
             <td>${i + 1}</td>
-            <td class="badge-cell ${cls}">${statusLabelEx(s)}</td>
+            <td class="badge-cell ${cls}">${statusLabel(s)}</td>
             <td class="dim-cell">${dimensionOf(s)}</td>
             <td class="prio-cell">${rec.isPriority ? '★' : ''}</td>
             <td class="en-cell">${esc(w.en)}<br><span class="ipa-cell">${esc(w.ipa)}</span></td>

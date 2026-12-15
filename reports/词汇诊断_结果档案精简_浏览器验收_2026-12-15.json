@@ -1,0 +1,280 @@
+{
+  "verdict": "PASS",
+  "cases": [
+    {
+      "name": "TF-new",
+      "pkey": "u10_p092_firstwomaninspace",
+      "words": [
+        "first",
+        "woman",
+        "space"
+      ],
+      "data": {
+        "overview": {
+          "text": "⏳ 本篇预习未完成 自评 待完成（不会 1 个） · 测试 0%（需 ≥80%） 覆盖 1/54 词 · 回到「②学习 / ③测试」补齐。 整体投入 听音次数0 学习时长0s 测试题数1 平均正确率0.0%",
+          "kpiCount": 4,
+          "kpis": [
+            "听音次数0",
+            "学习时长0s",
+            "测试题数1",
+            "平均正确率0.0%"
+          ],
+          "hasOldDims": false,
+          "hasOldTerms": false,
+          "hasNearMiss": false,
+          "hasUncertainKpi": false,
+          "hasFourLabels": true,
+          "scrollWidth": 390,
+          "clientWidth": 390
+        },
+        "schedule": {
+          "text": "复习计划 按间隔重复自动安排；答对拉长间隔，答错 5 分钟后重试。 今日待复习 2 词 本周内 1 词 会 2 词 🔔 已到期，建议立即复习 1 词 woman n 成年女子，妇女 会 ｜ 已复习 0 次 🆕 首次学习（未复习） 1 词 first det 第一位的，最先的 不会 ｜ 已复习 0 次 📅 今天内复习 1 词 space n 空间，空地 会 ｜ 已复习 0 次",
+          "hasKnownWord": true,
+          "hasDueGroup": true,
+          "hasWait": false,
+          "hasOldKpi": false,
+          "hasOldIntro": false
+        },
+        "matrix": {
+          "text": "状态转移矩阵 每一行表示测试前状态，每一列表示测试后状态。对角线为保持，向上为升级，向下为降级。 从 ↓ / 到 →会不会合计会202不会101 关键转化率 不会 → 会 100.0% 1 / 1 次 会（未稳固）→ 会（稳固） 50.0% 1 / 2 次 累计测试事件 3",
+          "hasOld": false,
+          "hasNew": true
+        },
+        "wrong": {
+          "text": "高频错词 Top 1 按累计答错次数排序。排名靠前的词建议优先复习。 1 space n 空间，空地 意义×1 当前：会 ｜ 错 1 / 测 1",
+          "hasFuzzyWord": true,
+          "hasWait": false,
+          "hasCurrentKnown": true
+        },
+        "detail": {
+          "text": "完整词汇档案 共 54 条记录。包含状态、知识维度、复习计划、学习投入、测试表现。 # 状态 知识维度 ★ 英文 释义 复习 次数 正确率 1 不会 形式-意义识别 firstfɜːst det 第一位的，最先的 首次 0 — 2 会 用法产出 womanˈwʊmən n 成年女子，妇女 到期 0 — 3 会 形式-意义产出 spacespeɪs n 空间，空地 1天后 0 0% 4 未标记 未评估 bornbɔːn adj 天生的，生来就有的 首次 0 — 5 未标记 未评估 marchmɑːtʃ v 齐步走，行军 首次 0 — 6 未标记 未评估 fatherˈfɑːðə(r) n 父亲，爸爸 首次 0 — 7 未标记 未评估 driverˈdraɪvə(r) n 司机，驾驶员 首次 0 — 8 未标记 未评估 motherˈmʌðə(r) n 母亲 首次 0 — 9 未标记 未评估 workwɜːk n 工作，职业 首次 0 — 10 未标记 未评估 factoryˈfæktri; ˈfæktəri n 工厂，制造厂 首次 0 — 11 未标记 未评估 workerˈwɜːkə(r) n 工作者，工作人员 首次 0 — 12 未标记 未评估 hobbyˈhɒbi n 业余爱好，嗜好 首次 0 — 13 未标记 未评估 dreamdriːm n 梦 首次 0 — 14 未标记 未评估 astronautˈæstrənɔːt n 宇航员，太空人 首次 0 — 15 未标记 未评估 bigbɪɡ adj （尺寸、数量、规模或年龄）大的 首次 0 — 16 未标记 未评估 competitionˌkɒmpəˈtɪʃ(ə)n n 竞争 首次 0 — 17 未标记 未评估 findfaɪnd v 找到，找回 首次 0 — 18 未标记 未评估 newnjuː adj 新出现的，新兴的 首次 0 — 19 未标记 未评估 peopleˈpiːp(ə)l n 人，人类 首次 0 — 20 未标记 未评估 interestedˈɪntrəstɪd adj 感兴趣的，关心的 首次 0 — 21 未标记 未评估 traintreɪn n 火车，列车 首次 0 — 22 未标记 未评估 programmeˈprəʊɡræm n 计划，方案 首次 0 — 23 未标记 未评估 easyˈiːzi adj 容易的，不费力的 首次 0 — 24 未标记 未评估 luckyˈlʌki adj 幸运的，走运的 首次 0 — 25 未标记 未评估 daydeɪ n 一天 首次 0 — 26 未标记 未评估 junedʒuːn n 六月 首次 0 — 27 未标记 未评估 nextnekst adj 下一个的，接下来的 首次 0 — 28 未标记 未评估 yearjɪə(r) n 年，日历年 首次 0 — 29 未标记 未评估 marriedˈmærid adj 结婚的，已婚的 首次 0 — 30 未标记 未评估 flightflaɪt n 航班，班机 首次 0 — 31 未标记 未评估 difficultˈdɪfɪkəlt adj 困难的，费力的 首次 0 — 32 未标记 未评估 technicalˈteknɪk(ə)l adj 工艺的，技术的 首次 0 — 33 未标记 未评估 problemˈprɒbləm n 问题，难题，困难 首次 0 — 34 未标记 未评估 wellwel adv 顺利地，令人满意地 首次 0 — 35 未标记 未评估 flyflaɪ v 飞，飞行 首次 0 — 36 未标记 未评估 aloneəˈləʊn adj 独自的 首次 0 — 37 未标记 未评估 afterˈɑːftə(r) prep 在……之后 首次 0 — 38 未标记 未评估 famousˈfeɪməs adj 著名的，出名的 首次 0 — 39 未标记 未评估 worldwɜːld n 世界，地球，天下 首次 0 — 40 未标记 未评估 facefeɪs n 脸，面部 首次 0 — 41 未标记 未评估 stampstæmp n 邮票 首次 0 — 42 未标记 未评估 countryˈkʌntri n 国，国家 首次 0 — 43 未标记 未评估 celebrationˌselɪˈbreɪʃn n 庆典，庆祝活动 首次 0 — 44 未标记 未评估 londonˈlʌndən n 伦敦 首次 0 — 45 未标记 未评估 namednemd adj 命名的，名叫……的，被命名为……的 首次 0 — 46 未标记 未评估 centuryˈsentʃəri n 世纪 首次 0 — 47 未标记 未评估 openˈəʊpən adj 开放的，营业的 首次 0 — 48 未标记 未评估 ceremonyˈserəməni n 仪式，典礼 首次 0 — 49 未标记 未评估 winterˈwɪntə(r) n 冬季，（天文）从冬至点到春分点的期间 首次 0 — 50 未标记 未评估 olympicəˈlɪmpɪk adj 奥林匹克的 首次 0 — 51 未标记 未评估 carrierˈkæriə(r) n 搬运人，运输工具 首次 0 — 52 未标记 未评估 flagflæɡ n 旗帜 首次 0 — 53 未标记 未评估 importantɪmˈpɔːt(ə)nt adj 重要的，重大的 首次 0 — 54 未标记 未评估 momentˈməʊmənt n 片刻，瞬间 首次 0 —",
+          "hasWait": false
+        }
+      }
+    },
+    {
+      "name": "TF-old",
+      "pkey": "u4_p38_brochure",
+      "words": [
+        "great",
+        "city",
+        "turkey"
+      ],
+      "data": {
+        "overview": {
+          "text": "⏳ 本篇预习未完成 自评 待完成（不会 1 个） · 测试 0%（需 ≥80%） 覆盖 1/56 词 · 回到「②学习 / ③测试」补齐。 整体投入 听音次数0 学习时长0s 测试题数1 平均正确率0.0%",
+          "kpiCount": 4,
+          "kpis": [
+            "听音次数0",
+            "学习时长0s",
+            "测试题数1",
+            "平均正确率0.0%"
+          ],
+          "hasOldDims": false,
+          "hasOldTerms": false,
+          "hasNearMiss": false,
+          "hasUncertainKpi": false,
+          "hasFourLabels": true,
+          "scrollWidth": 390,
+          "clientWidth": 390
+        },
+        "schedule": {
+          "text": "复习计划 按间隔重复自动安排；答对拉长间隔，答错 5 分钟后重试。 今日待复习 2 词 本周内 1 词 会 2 词 🔔 已到期，建议立即复习 1 词 city n 城市，都市 会 ｜ 已复习 0 次 🆕 首次学习（未复习） 1 词 great adj 伟大的，著名的 不会 ｜ 已复习 0 次 📅 今天内复习 1 词 turkey n 火鸡 会 ｜ 已复习 0 次",
+          "hasKnownWord": true,
+          "hasDueGroup": true,
+          "hasWait": false,
+          "hasOldKpi": false,
+          "hasOldIntro": false
+        },
+        "matrix": {
+          "text": "状态转移矩阵 每一行表示测试前状态，每一列表示测试后状态。对角线为保持，向上为升级，向下为降级。 从 ↓ / 到 →会不会合计会202不会101 关键转化率 不会 → 会 100.0% 1 / 1 次 会（未稳固）→ 会（稳固） 50.0% 1 / 2 次 累计测试事件 3",
+          "hasOld": false,
+          "hasNew": true
+        },
+        "wrong": {
+          "text": "高频错词 Top 1 按累计答错次数排序。排名靠前的词建议优先复习。 1 turkey n 火鸡 意义×1 当前：会 ｜ 错 1 / 测 1",
+          "hasFuzzyWord": true,
+          "hasWait": false,
+          "hasCurrentKnown": true
+        },
+        "detail": {
+          "text": "完整词汇档案 共 56 条记录。包含状态、知识维度、复习计划、学习投入、测试表现。 # 状态 知识维度 ★ 英文 释义 复习 次数 正确率 1 不会 形式-意义识别 greatɡreɪt adj 伟大的，著名的 首次 0 — 2 会 用法产出 cityˈsɪt.i n 城市，都市 到期 0 — 3 会 形式-意义产出 turkeyˈtɜː.ki n 火鸡 1天后 0 0% 4 未标记 未评估 wonderfulˈwʌn.də.fəl adj 绝妙的，令人惊叹的，极好的 首次 0 — 5 未标记 未评估 placepleɪs n 地点，场所 首次 0 — 6 未标记 未评估 visitˈvɪz.ɪt v 参观，游览 首次 0 — 7 未标记 未评估 oldəʊld adj （人）……岁的，（事物）存在……久的 首次 0 — 8 未标记 未评估 modernˈmɒd.ən adj 近代的，现代的 首次 0 — 9 未标记 未评估 thingθɪŋ n 东西，物 首次 0 — 10 未标记 未评估 seesiː v 看见，看到 首次 0 — 11 未标记 未评估 beautifulˈbjuː.tɪ.fəl adj 美丽的，漂亮的 首次 0 — 12 未标记 未评估 palaceˈpæl.ɪs 王宫，（官位极高者的）府邸；住在王宫里的人，王室（the Palace）；大厦，豪宅 首次 0 — 13 未标记 未评估 squareskweər adj 正方形的，四方形的 首次 0 — 14 未标记 未评估 sidesaɪd n 一旁，侧边 首次 0 — 15 未标记 未评估 bluebluː adj 蓝色的 首次 0 — 16 未标记 未评估 museummjuːˈziː.əm 博物馆 首次 0 — 17 未标记 未评估 taketeɪk v 携带，拿走 首次 0 — 18 未标记 未评估 boatbəʊt n 小船 首次 0 — 19 未标记 未评估 triptrɪp n （尤指短程往返的）旅行，旅游 首次 0 — 20 未标记 未评估 waterˈwɔː.tər n 水，雨水 首次 0 — 21 未标记 未评估 betweenbɪˈtwiːn prep （空间上）在……中间 首次 0 — 22 未标记 未评估 stopstɒp v （使）停止，结束 首次 0 — 23 未标记 未评估 coffeeˈkɒf.i 咖啡（饮品）；一杯咖啡；咖啡豆或咖啡粉；咖啡色；咖啡树；（Coffee）人名，（英）科菲 首次 0 — 24 未标记 未评估 goodɡʊd adj 优良的 首次 0 — 25 未标记 未评估 eatiːt v 吃，吃饭 首次 0 — 26 未标记 未评估 coursekɔːs n 课程 首次 0 — 27 未标记 未评估 restaurantˈres.tər.ɒnt n 餐馆，饭店 首次 0 — 28 未标记 未评估 fishfɪʃ n 鱼 首次 0 — 29 未标记 未评估 lunchlʌntʃ n 午餐，午饭 首次 0 — 30 未标记 未评估 dinnerˈdɪn.ər n 正餐，晚餐 首次 0 — 31 未标记 未评估 marketˈmɑː.kɪt n 集市，市场 首次 0 — 32 未标记 未评估 isn abbr 信息系统网络（InformationSystemNetwork） 首次 0 — 33 未标记 未评估 bigbɪɡ adj （尺寸、数量、规模或年龄）大的 首次 0 — 34 未标记 未评估 peopleˈpiː.pəl n 人，人类 首次 0 — 35 未标记 未评估 livelɪv v 生存，活着 首次 0 — 36 未标记 未评估 famousˈfeɪ.məs adj 著名的，出名的 首次 0 — 37 未标记 未评估 visitorˈvɪz.ɪ.tər n 访问者，参观者 首次 0 — 38 未标记 未评估 hugehjuːdʒ adj 庞大的，极大的 首次 0 — 39 未标记 未评估 woodenˈwʊd.ən adj 木制的 首次 0 — 40 未标记 未评估 buildingˈbɪl.dɪŋ n 建筑物，房屋，楼房 首次 0 — 41 未标记 未评估 statueˈstætʃ.uː n （石或金属做的动物或人的）雕像 首次 0 — 42 未标记 未评估 insideɪnˈsaɪd n 内部，内侧 首次 0 — 43 未标记 未评估 metreˈmiː.tər n 米，公尺 首次 0 — 44 未标记 未评估 talltɔːl 高的，高大的；（用于指高度）有……高的，身高……的；过分的，夸大的；（饮料）含少量酒精的 首次 0 — 45 未标记 未评估 parkpɑːk n 公园 首次 0 — 46 未标记 未评估 hundredˈhʌn.drəd n 一百 首次 0 — 47 未标记 未评估 deerdɪər n 鹿 首次 0 — 48 未标记 未评估 aren abbr 陆军无线电工程网（army radio engineering network） 首次 0 — 49 未标记 未评估 wallwɔːl n 城墙，围墙 首次 0 — 50 未标记 未评估 walkwɔːk v 走，步行 首次 0 — 51 未标记 未评估 anywhereˈen.i.weər adv 在任何地方 首次 0 — 52 未标记 未评估 buybaɪ v 购买，能买 首次 0 — 53 未标记 未评估 specialˈspeʃ.əl adj 特殊的，特别的 首次 0 — 54 未标记 未评估 foodfuːd n （植物生长的）养料 首次 0 — 55 未标记 未评估 giveɡɪv v 给，交给 首次 0 — 56 未标记 未评估 lovelʌv n （对家庭成员或挚友的）喜爱，关爱 首次 0 —",
+          "hasWait": false
+        }
+      }
+    },
+    {
+      "name": "TK1",
+      "pkey": "u3_p030_superfoodinsects",
+      "words": [
+        "online",
+        "article",
+        "creepy"
+      ],
+      "data": {
+        "overview": {
+          "text": "⏳ 本篇预习未完成 自评 待完成（不会 1 个） · 测试 0%（需 ≥80%） 覆盖 1/84 词 · 回到「②学习 / ③测试」补齐。 整体投入 听音次数0 学习时长0s 测试题数1 平均正确率0.0%",
+          "kpiCount": 4,
+          "kpis": [
+            "听音次数0",
+            "学习时长0s",
+            "测试题数1",
+            "平均正确率0.0%"
+          ],
+          "hasOldDims": false,
+          "hasOldTerms": false,
+          "hasNearMiss": false,
+          "hasUncertainKpi": false,
+          "hasFourLabels": true,
+          "scrollWidth": 390,
+          "clientWidth": 390
+        },
+        "schedule": {
+          "text": "复习计划 按间隔重复自动安排；答对拉长间隔，答错 5 分钟后重试。 今日待复习 2 词 本周内 1 词 会 2 词 🔔 已到期，建议立即复习 1 词 article n 文章，论文 会 ｜ 已复习 0 次 🆕 首次学习（未复习） 1 词 online adj （产品、服务或信息）在线的，网上的 不会 ｜ 已复习 0 次 📅 今天内复习 1 词 creepy adj <非正式>怪异的，令人毛骨悚然的 会 ｜ 已复习 0 次",
+          "hasKnownWord": true,
+          "hasDueGroup": true,
+          "hasWait": false,
+          "hasOldKpi": false,
+          "hasOldIntro": false
+        },
+        "matrix": {
+          "text": "状态转移矩阵 每一行表示测试前状态，每一列表示测试后状态。对角线为保持，向上为升级，向下为降级。 从 ↓ / 到 →会不会合计会202不会101 关键转化率 不会 → 会 100.0% 1 / 1 次 会（未稳固）→ 会（稳固） 50.0% 1 / 2 次 累计测试事件 3",
+          "hasOld": false,
+          "hasNew": true
+        },
+        "wrong": {
+          "text": "高频错词 Top 1 按累计答错次数排序。排名靠前的词建议优先复习。 1 creepy adj <非正式>怪异的，令人毛骨悚然的 意义×1 当前：会 ｜ 错 1 / 测 1",
+          "hasFuzzyWord": true,
+          "hasWait": false,
+          "hasCurrentKnown": true
+        },
+        "detail": {
+          "text": "完整词汇档案 共 84 条记录。包含状态、知识维度、复习计划、学习投入、测试表现。 # 状态 知识维度 ★ 英文 释义 复习 次数 正确率 1 不会 形式-意义识别 onlineˌɒnˈlaɪn adj （产品、服务或信息）在线的，网上的 首次 0 — 2 会 用法产出 articleˈɑːtɪk(ə)l n 文章，论文 到期 0 — 3 会 形式-意义产出 creepyˈkriːpi adj <非正式>怪异的，令人毛骨悚然的 1天后 0 0% 4 未标记 未评估 numberˈnʌmbə(r) n 数字 首次 0 — 5 未标记 未评估 peopleˈpiːp(ə)l n 人，人类 首次 0 — 6 未标记 未评估 worldwɜːld n 世界，地球，天下 首次 0 — 7 未标记 未评估 growɡrəʊ v 长大，成长 首次 0 — 8 未标记 未评估 fastfɑːst adj 快的，迅速的 首次 0 — 9 未标记 未评估 yearjɪə(r) n 年，日历年 首次 0 — 10 未标记 未评估 gotɡɒt v 得到，明白（get 的过去式和过去分词） 首次 0 — 11 未标记 未评估 questionˈkwestʃən n 问题，疑问 首次 0 — 12 未标记 未评估 needniːd v 需要 首次 0 — 13 未标记 未评估 answerˈɑːnsə(r) v 回答，答复 首次 0 — 14 未标记 未评估 enoughɪˈnʌf adj 充足的，足够的 首次 0 — 15 未标记 未评估 spacespeɪs n 空间，空地 首次 0 — 16 未标记 未评估 planetˈplænɪt n 行星 首次 0 — 17 未标记 未评估 howhaʊ adv 怎样，如何 首次 0 — 18 未标记 未评估 makemeɪk v 制造 首次 0 — 19 未标记 未评估 sureʃʊə(r); ʃɔː(r) adj 确信的，有把握的 首次 0 — 20 未标记 未评估 foodfuːd n （植物生长的）养料 首次 0 — 21 未标记 未评估 livelɪv; laɪv v 生存，活着 首次 0 — 22 未标记 未评估 eatiːt v 吃，吃饭 首次 0 — 23 未标记 未评估 meatmiːt n 肉类，（某种）食用肉 首次 0 — 24 未标记 未评估 steaksteɪk n 肉排，（尤指）牛排 首次 0 — 25 未标记 未评估 beef &lt;非正式&gt;抱怨，发牢骚 首次 0 — 26 未标记 未评估 burger 汉堡包，夹心牛肉饼；（类似汉堡包的）馅饼 首次 0 — 27 未标记 未评估 sausageˈsɒsɪdʒ n 香肠，腊肠 首次 0 — 28 未标记 未评估 goodɡʊd adj 优良的 首次 0 — 29 未标记 未评估 bigbɪɡ adj （尺寸、数量、规模或年龄）大的 首次 0 — 30 未标记 未评估 farm 农场，养殖场；农舍；生产企业 首次 0 — 31 未标记 未评估 produceprəˈdjuːs v 引起，造成 首次 0 — 32 未标记 未评估 alreadyɔːlˈredi adv 已经，早已 首次 0 — 33 未标记 未评估 usejuːz v 用，使用 首次 0 — 34 未标记 未评估 landlænd n 陆地，地面 首次 0 — 35 未标记 未评估 createkriˈeɪt v 创造，创建 首次 0 — 36 未标记 未评估 gasɡæs n 气体 首次 0 — 37 未标记 未评估 lotlɒt n (常sing.) 一群，一批 首次 0 — 38 未标记 未评估 waterˈwɔːtə(r) n 水，雨水 首次 0 — 39 未标记 未评估 energyˈenədʒi n 能力，力气 首次 0 — 40 未标记 未评估 howeverhaʊˈevə(r) adv 然而，可是，不过 首次 0 — 41 未标记 未评估 somethingˈsʌmθɪŋ pron 某事，某物 首次 0 — 42 未标记 未评估 helphelp v 帮助，援助 首次 0 — 43 未标记 未评估 daydeɪ n 一天 首次 0 — 44 未标记 未评估 weekwiːk n 星期，周 首次 0 — 45 未标记 未评估 exampleɪɡˈzɑːmp(ə)l n 例子，例证 首次 0 — 46 未标记 未评估 vegetableˈvedʒtəb(ə)l n 蔬菜 首次 0 — 47 未标记 未评估 healthyˈhelθi adj 健康的，健壮的 首次 0 — 48 未标记 未评估 differentˈdɪfrənt adj 不同的 首次 0 — 49 未标记 未评估 typetaɪp n 类型，种类 首次 0 — 50 未标记 未评估 rightraɪt adj 符合道德的，正当的 首次 0 — 51 未标记 未评估 wormwɜːm n 蠕虫 首次 0 — 52 未标记 未评估 flyflaɪ v 飞，飞行 首次 0 — 53 未标记 未评估 lotslɒts n <非正式>大量，许多（常与 of 连用） 首次 0 — 54 未标记 未评估 insectˈɪnsekt n 昆虫 首次 0 — 55 未标记 未评估 futureˈfjuːtʃə(r) n 未来，将来 首次 0 — 56 未标记 未评估 proteinˈprəʊtiːn n 蛋白质，朊 首次 0 — 57 未标记 未评估 importantɪmˈpɔːt(ə)nt adj 重要的，重大的 首次 0 — 58 未标记 未评估 healthhelθ n 身体状况 首次 0 — 59 未标记 未评估 hairheə(r) n 毛发，（尤指）头发 首次 0 — 60 未标记 未评估 skinskɪn n 皮，皮肤 首次 0 — 61 未标记 未评估 keepkiːp v （使）保持，（使）留在 首次 0 — 62 未标记 未评估 muscleˈmʌs(ə)l n 肌肉 首次 0 — 63 未标记 未评估 bonebəʊn n 骨，骨头 首次 0 — 64 未标记 未评估 conditionkənˈdɪʃn n 状况，状态 首次 0 — 65 未标记 未评估 reasonˈriːz(ə)n n 原因，理由 首次 0 — 66 未标记 未评估 whywaɪ adv （用于问句）为什么，为何 首次 0 — 67 未标记 未评估 optionˈɒpʃ(ə)n n 可选择的事物 首次 0 — 68 未标记 未评估 countryˈkʌntri n 国，国家 首次 0 — 69 未标记 未评估 unusualʌnˈjuːʒuəl adj 不寻常的，罕见的 首次 0 — 70 未标记 未评估 seemsiːm v （涉及推断）似乎，看来 首次 0 — 71 未标记 未评估 strangestreɪndʒ adj 奇怪的，不寻常的 首次 0 — 72 未标记 未评估 whatwɒt det 什么，什么样的 首次 0 — 73 未标记 未评估 perhapspəˈhæps adv 可能 首次 0 — 74 未标记 未评估 thinkθɪŋk v 认为，以为 首次 0 — 75 未标记 未评估 maybeˈmeɪbi adv （不确定）大概，或许 首次 0 — 76 未标记 未评估 wrongrɒŋ adj 错误的，不合乎事实的 首次 0 — 77 未标记 未评估 redred adj 红的，红色的 首次 0 — 78 未标记 未评估 colourˈkʌlə(r) n <英>颜色 首次 0 — 79 未标记 未评估 thingθɪŋ n 东西，物 首次 0 — 80 未标记 未评估 comekʌm v 来 首次 0 — 81 未标记 未评估 calledkɔːld adj 叫做，称作 首次 0 — 82 未标记 未评估 beetleˈbiːtl n 甲虫 首次 0 — 83 未标记 未评估 thankθæŋk v 感谢，向……表示谢意 首次 0 — 84 未标记 未评估 watchwɒtʃ v 看，注视 首次 0 —",
+          "hasWait": false
+        }
+      }
+    }
+  ],
+  "checks": [
+    {
+      "name": "TF-new-no-error",
+      "pass": true
+    },
+    {
+      "name": "TF-new-overview-4-kpis",
+      "pass": true
+    },
+    {
+      "name": "TF-new-overview-no-extra-kpis",
+      "pass": true
+    },
+    {
+      "name": "TF-new-overview-no-dims",
+      "pass": true
+    },
+    {
+      "name": "TF-new-390px",
+      "pass": true
+    },
+    {
+      "name": "TF-new-schedule-known-due",
+      "pass": true
+    },
+    {
+      "name": "TF-new-schedule-two-tier",
+      "pass": true
+    },
+    {
+      "name": "TF-new-matrix-two-tier",
+      "pass": true
+    },
+    {
+      "name": "TF-new-wrong-two-tier",
+      "pass": true
+    },
+    {
+      "name": "TF-new-detail-two-tier",
+      "pass": true
+    },
+    {
+      "name": "TF-old-no-error",
+      "pass": true
+    },
+    {
+      "name": "TF-old-overview-4-kpis",
+      "pass": true
+    },
+    {
+      "name": "TF-old-overview-no-extra-kpis",
+      "pass": true
+    },
+    {
+      "name": "TF-old-overview-no-dims",
+      "pass": true
+    },
+    {
+      "name": "TF-old-390px",
+      "pass": true
+    },
+    {
+      "name": "TF-old-schedule-known-due",
+      "pass": true
+    },
+    {
+      "name": "TF-old-schedule-two-tier",
+      "pass": true
+    },
+    {
+      "name": "TF-old-matrix-two-tier",
+      "pass": true
+    },
+    {
+      "name": "TF-old-wrong-two-tier",
+      "pass": true
+    },
+    {
+      "name": "TF-old-detail-two-tier",
+      "pass": true
+    },
+    {
+      "name": "TK1-no-error",
+      "pass": true
+    },
+    {
+      "name": "TK1-overview-4-kpis",
+      "pass": true
+    },
+    {
+      "name": "TK1-overview-no-extra-kpis",
+      "pass": true
+    },
+    {
+      "name": "TK1-overview-no-dims",
+      "pass": true
+    },
+    {
+      "name": "TK1-390px",
+      "pass": true
+    },
+    {
+      "name": "TK1-schedule-known-due",
+      "pass": true
+    },
+    {
+      "name": "TK1-schedule-two-tier",
+      "pass": true
+    },
+    {
+      "name": "TK1-matrix-two-tier",
+      "pass": true
+    },
+    {
+      "name": "TK1-wrong-two-tier",
+      "pass": true
+    },
+    {
+      "name": "TK1-detail-two-tier",
+      "pass": true
+    }
+  ]
+}
