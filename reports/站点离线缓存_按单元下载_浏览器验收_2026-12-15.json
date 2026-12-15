@@ -1,0 +1,253 @@
+{
+  "verdict": "PASS",
+  "checks": [
+    {
+      "name": "TF-manifest-12",
+      "pass": true
+    },
+    {
+      "name": "TF-initial-cards-rings",
+      "pass": true
+    },
+    {
+      "name": "TF-download-starts",
+      "pass": true
+    },
+    {
+      "name": "TF-pause-state",
+      "pass": true
+    },
+    {
+      "name": "TF-pause-partial-cache",
+      "pass": true
+    },
+    {
+      "name": "TF-resume-done",
+      "pass": true
+    },
+    {
+      "name": "TF-done-state-full",
+      "pass": true
+    },
+    {
+      "name": "TF-cache-full-coverage",
+      "pass": true
+    },
+    {
+      "name": "TF-settings-summary",
+      "pass": true
+    },
+    {
+      "name": "TF-390px",
+      "pass": true
+    },
+    {
+      "name": "TF-remove-all",
+      "pass": true
+    },
+    {
+      "name": "TK1-manifest-12",
+      "pass": true
+    },
+    {
+      "name": "TK1-initial-cards-rings",
+      "pass": true
+    },
+    {
+      "name": "TK1-download-starts",
+      "pass": true
+    },
+    {
+      "name": "TK1-pause-state",
+      "pass": true
+    },
+    {
+      "name": "TK1-pause-partial-cache",
+      "pass": true
+    },
+    {
+      "name": "TK1-resume-done",
+      "pass": true
+    },
+    {
+      "name": "TK1-done-state-full",
+      "pass": true
+    },
+    {
+      "name": "TK1-cache-full-coverage",
+      "pass": true
+    },
+    {
+      "name": "TK1-settings-summary",
+      "pass": true
+    },
+    {
+      "name": "TK1-390px",
+      "pass": true
+    },
+    {
+      "name": "TK1-remove-all",
+      "pass": true
+    }
+  ],
+  "cases": [
+    {
+      "name": "TF",
+      "manifest": {
+        "v": "2026-12-15.1",
+        "units": 12,
+        "totalFiles": 1310,
+        "totalMB": 86.3
+      },
+      "initial": {
+        "cards": 12,
+        "rings": 12,
+        "tags": [
+          "未下载",
+          "未下载",
+          "未下载",
+          "未下载",
+          "未下载",
+          "未下载",
+          "未下载",
+          "未下载",
+          "未下载",
+          "未下载",
+          "未下载",
+          "未下载"
+        ],
+        "hasOldTerm": false,
+        "settings": "未下载"
+      },
+      "during": {
+        "tag": "下载中 0%",
+        "ring": "run",
+        "p": "0%"
+      },
+      "paused": {
+        "tag": "已暂停 2%",
+        "ring": "pause",
+        "state": {
+          "state": "pause",
+          "done": 4,
+          "total": 131,
+          "doneBytes": 180247,
+          "totalBytes": 9232077
+        }
+      },
+      "hitPaused": {
+        "hit": 4,
+        "total": 131
+      },
+      "done": true,
+      "final": {
+        "tag": "已下载",
+        "ring": "done",
+        "ringText": "✓",
+        "state": {
+          "state": "done",
+          "done": 131,
+          "total": 131,
+          "doneBytes": 9232077,
+          "totalBytes": 9232077
+        },
+        "olStatus": "已下载 1 / 12 单元",
+        "olMsg": "已下载 1 / 12 单元",
+        "removeVisible": true,
+        "scrollWidth": 390,
+        "clientWidth": 390
+      },
+      "hitDone": {
+        "hit": 131,
+        "total": 131
+      },
+      "afterRemove": {
+        "tag": "未下载",
+        "ring": "idle",
+        "cache": {
+          "hit": 0,
+          "total": 131
+        }
+      }
+    },
+    {
+      "name": "TK1",
+      "manifest": {
+        "v": "2026-12-15.1",
+        "units": 12,
+        "totalFiles": 1877,
+        "totalMB": 87.2
+      },
+      "initial": {
+        "cards": 12,
+        "rings": 12,
+        "tags": [
+          "未下载",
+          "未下载",
+          "未下载",
+          "未下载",
+          "未下载",
+          "未下载",
+          "未下载",
+          "未下载",
+          "未下载",
+          "未下载",
+          "未下载",
+          "未下载"
+        ],
+        "hasOldTerm": false,
+        "settings": "未下载"
+      },
+      "during": {
+        "tag": "下载中 0%",
+        "ring": "run",
+        "p": "0%"
+      },
+      "paused": {
+        "tag": "已暂停 2%",
+        "ring": "pause",
+        "state": {
+          "state": "pause",
+          "done": 4,
+          "total": 243,
+          "doneBytes": 175157,
+          "totalBytes": 8031707
+        }
+      },
+      "hitPaused": {
+        "hit": 4,
+        "total": 243
+      },
+      "done": true,
+      "final": {
+        "tag": "已下载",
+        "ring": "done",
+        "ringText": "✓",
+        "state": {
+          "state": "done",
+          "done": 243,
+          "total": 243,
+          "doneBytes": 8031707,
+          "totalBytes": 8031707
+        },
+        "olStatus": "已下载 1 / 12 单元",
+        "olMsg": "已下载 1 / 12 单元",
+        "removeVisible": true,
+        "scrollWidth": 390,
+        "clientWidth": 390
+      },
+      "hitDone": {
+        "hit": 243,
+        "total": 243
+      },
+      "afterRemove": {
+        "tag": "未下载",
+        "ring": "idle",
+        "cache": {
+          "hit": 0,
+          "total": 243
+        }
+      }
+    }
+  ]
+}

@@ -10,7 +10,7 @@
     "site_mp3": 1976,
     "archive_site_diff": 0,
     "shared_js_exists": true,
-    "shared_js_bytes": 97818,
+    "shared_js_bytes": 98028,
     "shared_js_has_helper": true,
     "shared_js_youdao": false,
     "pages": {
@@ -23,17 +23,17 @@
     },
     "tk1_speak_button": true,
     "tk1_term_leftover": false,
-    "thinkf_manifest_v": "2026-12-08.3",
-    "thinkf_manifest_files": 2213,
-    "thinkf_manifest_bytes": 100099805,
-    "thinkf_word_audio": 1977,
+    "thinkf_manifest_v": "2026-12-15.1",
+    "thinkf_manifest_files": 1310,
+    "thinkf_manifest_bytes": 90462921,
+    "thinkf_word_audio": 1064,
     "thinkf_word_index": true,
-    "think1_manifest_v": "2026-12-08.3",
-    "think1_manifest_files": 2428,
-    "think1_manifest_bytes": 95955551,
-    "think1_word_audio": 1977,
+    "think1_manifest_v": "2026-12-15.1",
+    "think1_manifest_files": 1877,
+    "think1_manifest_bytes": 91386035,
+    "think1_word_audio": 1426,
     "think1_word_index": true,
-    "thinkf_sw_v": "2026-12-08.3",
-    "think1_sw_v": "2026-12-08.3"
+    "thinkf_sw_v": "2026-12-15.1",
+    "think1_sw_v": "2026-12-15.1"
   }
 }

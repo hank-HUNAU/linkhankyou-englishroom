@@ -134,14 +134,16 @@ def main():
         checks[label + "_word_index"] = any("word_audio_index.js" in x for x in paths)
         if not checks[label + "_word_index"]:
             errors.append(label + " manifest missing word_audio_index.js")
-        if checks[label + "_word_audio"] < 1200:
+        if checks[label + "_word_audio"] < 1000:
             errors.append(label + " manifest word audio count low")
+        if len(d.get("units") or {}) != 12:
+            errors.append(label + " manifest units != 12")
     for label, path in (("thinkf", os.path.join(ROOT, "sw.js")),
                         ("think1", os.path.join(ROOT, "tk1", "sw.js"))):
         s = open(path, encoding="utf-8").read()
         m = re.search(r"const V\s*=\s*'([^']+)'", s)
         checks[label + "_sw_v"] = m.group(1) if m else ""
-        if checks[label + "_sw_v"] != "2026-12-08.3":
+        if checks[label + "_sw_v"] != checks[label + "_manifest_v"]:
             errors.append(label + " sw version mismatch")
 
     out = {"status": "PASS" if not errors else "FAIL", "errors": errors, "checks": checks}

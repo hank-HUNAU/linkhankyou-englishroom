@@ -1,0 +1,85 @@
+{
+  "files": [
+    {
+      "file": "offline-manifest.json",
+      "version": "2026-12-15.1",
+      "units": 12,
+      "totalFiles": 1310,
+      "totalMB": 86.3,
+      "kinds": {
+        "shell": 6,
+        "meta": 4,
+        "icon": 3,
+        "page": 49,
+        "audio": 49,
+        "subtitle": 64,
+        "theme": 24,
+        "vocab": 48,
+        "word_audio": 1063
+      },
+      "unitFiles": {
+        "1": 131,
+        "2": 199,
+        "3": 145,
+        "4": 203,
+        "5": 188,
+        "6": 231,
+        "7": 266,
+        "8": 238,
+        "9": 210,
+        "10": 275,
+        "11": 263,
+        "12": 262
+      },
+      "errors": []
+    },
+    {
+      "file": "tk1/offline-manifest.json",
+      "version": "2026-12-15.1",
+      "units": 12,
+      "totalFiles": 1877,
+      "totalMB": 87.2,
+      "kinds": {
+        "shell": 5,
+        "meta": 5,
+        "icon": 3,
+        "theme": 13,
+        "page": 48,
+        "audio": 48,
+        "subtitle": 144,
+        "vocab": 42,
+        "data": 144,
+        "word_audio": 1425
+      },
+      "unitFiles": {
+        "1": 243,
+        "2": 311,
+        "3": 268,
+        "4": 349,
+        "5": 300,
+        "6": 334,
+        "7": 282,
+        "8": 412,
+        "9": 308,
+        "10": 413,
+        "11": 318,
+        "12": 427
+      },
+      "errors": []
+    },
+    {
+      "file": "index.html",
+      "scripts": 7,
+      "js_bad": [],
+      "errors": []
+    },
+    {
+      "file": "tk1/index.html",
+      "scripts": 7,
+      "js_bad": [],
+      "errors": []
+    }
+  ],
+  "errors": [],
+  "verdict": "PASS"
+}
