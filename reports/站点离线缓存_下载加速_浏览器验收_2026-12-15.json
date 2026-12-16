@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-15",
+  "feature": "离线下载加速 P0+P1",
+  "version": "2026-12-15.4",
+  "p0": {
+    "workers": "4->8",
+    "progress": "按字节 doneBytes/totalBytes"
+  },
+  "p1": {
+    "format": "4B头长+JSON索引+拼接mp3(无base64膨胀)",
+    "strategy": "拆包先行,成功剔除missing,失败逐文件兜底"
+  },
+  "static": "reports/站点离线缓存_按单元下载_静态验收_2026-12-15.json VERDICT PASS",
+  "browser": {
+    "verdict": "18/18 PASS",
+    "sites": [
+      "Think F",
+      "Think 1"
+    ],
+    "checks": [
+      "manifest v.4",
+      "bundle meta",
+      "word_audio single-file reqs=0",
+      "bundle req=1",
+      "unit tag=已下载",
+      "word audio cache 100%",
+      "pause/resume",
+      "no JS errors"
+    ]
+  },
+  "perf": {
+    "TF U1 word_audio reqs": "104->0 (bundle 1)",
+    "TK1 U1 word_audio reqs": "193->0 (bundle 1)"
+  },
+  "verifiedAt": "2026-12-16 13:14:16"
+}

@@ -6,6 +6,7 @@
 """
 import collections
 import json
+import struct
 import pathlib
 import re
 
@@ -14,7 +15,7 @@ SITES = [
     ("Think F", ROOT, "offline-manifest.json"),
     ("Think 1", ROOT / "tk1", "offline-manifest.json"),
 ]
-VERSION = "2026-12-15.3"
+VERSION = "2026-12-15.4"
 
 
 def add(out, base, rel, kind):
@@ -207,6 +208,29 @@ def build(course, base, out_name):
     if unassigned:
         print("  WARN unassigned", course, unassigned[:12])
 
+    # P1：每单元把所有词音 mp3 拼成单个二进制 bundle（4B 头长 + JSON 索引 + mp3 字节流）。
+    # 网络请求从每单元上百个词音降到 1 个；无 base64 膨胀，体积≈词音原大小。
+    bundle_dir = base / "offline_bundles"
+    bundle_dir.mkdir(exist_ok=True)
+    bundle_meta = {}
+    for uk in range(1, 13):
+        wa = sorted(p for p in unit_files.get(uk, []) if by_path[p]["kind"] == "word_audio")
+        items, blob = [], bytearray()
+        for rel in wa:
+            data = (base / rel).read_bytes()
+            items.append({"p": rel, "o": len(blob), "n": len(data)})
+            blob.extend(data)
+        header = json.dumps({"unit": str(uk), "items": items}, ensure_ascii=False,
+                            separators=(",", ":")).encode("utf-8")
+        rel_bundle = "offline_bundles/voice_u%s.bin" % uk
+        (base / rel_bundle).write_bytes(struct.pack("<I", len(header)) + header + bytes(blob))
+        bf = {"path": rel_bundle, "bytes": (base / rel_bundle).stat().st_size, "kind": "bundle"}
+        unique.append(bf)
+        by_path[rel_bundle] = bf
+        assign(uk, rel_bundle)
+        bundle_meta[str(uk)] = {"path": rel_bundle, "bytes": bf["bytes"], "count": len(items)}
+    print("  bundles", course, sum(m["count"] for m in bundle_meta.values()), "word-audio packed")
+
     units = {}
     used = set()
     for uk in range(1, 13):
@@ -216,6 +240,7 @@ def build(course, base, out_name):
         units[str(uk)] = {
             "bytes": sum(by_path[p]["bytes"] for p in paths),
             "files": paths,
+            "bundle": bundle_meta[str(uk)],
         }
         used.update(paths)
 
@@ -225,7 +250,7 @@ def build(course, base, out_name):
         "v": VERSION,
         "course": course,
         "updatedAt": "2026-12-15",
-        "note": "按单元离线包：单元卡圆环下载本单元页面/音频/字幕/词汇/词音；写入 think-content，支持断点续传。",
+        "note": "按单元离线包：单元卡圆环下载本单元页面/音频/字幕/词汇/词音；词音走单文件 bundle 加速（一次请求拆包写入），写入 think-content，支持断点续传。",
         "unitCount": 12,
         "totalFiles": len(top_files),
         "totalBytes": sum(f["bytes"] for f in top_files),

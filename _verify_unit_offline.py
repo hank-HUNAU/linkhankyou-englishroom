@@ -16,7 +16,7 @@ def check_manifest(rel, base, expected_kinds):
     path = os.path.join(ROOT, rel)
     m = json.load(open(path, encoding="utf-8"))
     errs = []
-    if m.get("v") != "2026-12-15.3":
+    if m.get("v") != "2026-12-15.4":
         errs.append("manifest-version:" + str(m.get("v")))
     if m.get("unitCount") != 12 or len(m.get("units") or {}) != 12:
         errs.append("units-count")
@@ -35,6 +35,15 @@ def check_manifest(rel, base, expected_kinds):
             errs.append("dup-in-unit:" + k)
         if abs(sum(top[p]["bytes"] for p in fs if p in top) - u.get("bytes", -1)) > 1:
             errs.append("unit-bytes:" + k)
+        # P1：每单元必须有 bundle 元数据，bundle 文件落盘且在单元 files 内
+        b = u.get("bundle") or {}
+        bp = b.get("path", "")
+        if not bp or b.get("count", 0) < 1:
+            errs.append("bundle-meta:" + k)
+        if bp and (bp not in fs or bp not in top or not os.path.isfile(os.path.join(base, bp))):
+            errs.append("bundle-file:" + k)
+        if bp and abs(os.path.getsize(os.path.join(base, bp)) - b.get("bytes", -1)) > 1:
+            errs.append("bundle-bytes:" + k)
         for p in fs:
             if p not in top:
                 errs.append("missing-top-file:" + p)
@@ -76,7 +85,9 @@ def check_page(rel):
             errs.append("residual:" + tok)
     for tok in ('class="ol-ring"', "data-ol-ring", "function olToggleUnit(", "async function olRunUnit(",
                 "async function olCacheCrossShell(", "function olPaintSettings(", "OL_MANIFEST.units",
-                "断点续传", "已下载", "offline-manifest.json?cb=", "离线清单读取失败"):
+                "断点续传", "已下载", "offline-manifest.json?cb=", "离线清单读取失败",
+                "OL_BUNDLE_SPEEDUP_V1", "async function olUnpackBundle(",
+                "worker(),worker(),worker(),worker(),worker(),worker(),worker(),worker()"):
         if tok not in s:
             errs.append("missing:" + tok)
     scripts = re.findall(r"<script[^>]*>(.*?)</script>", s, re.S)
@@ -97,11 +108,11 @@ def main():
     report = {"files": [], "errors": []}
     report["files"].append(check_manifest("offline-manifest.json", ROOT, {
         "shell": 6, "meta": 5, "icon": 3, "page": 49, "audio": 49,
-        "subtitle": 64, "vocab": 48, "theme": 24, "word_audio": 1063,
+        "subtitle": 64, "vocab": 48, "theme": 24, "word_audio": 1063, "bundle": 12,
     }))
     report["files"].append(check_manifest("tk1/offline-manifest.json", os.path.join(ROOT, "tk1"), {
         "shell": 5, "meta": 6, "icon": 3, "page": 48, "audio": 48,
-        "subtitle": 144, "vocab": 42, "theme": 25, "data": 144, "word_audio": 1425,
+        "subtitle": 144, "vocab": 42, "theme": 25, "data": 144, "word_audio": 1425, "bundle": 12,
     }))
     for rel in ("index.html", "tk1/index.html"):
         report["files"].append(check_page(rel))

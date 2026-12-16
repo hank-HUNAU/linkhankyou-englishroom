@@ -1,3 +1,4 @@
+/* OL_BUNDLE_SPEEDUP_V1 */
 <!DOCTYPE html>
 <html lang="zh-CN"><head>
 <meta charset="UTF-8">
@@ -1386,7 +1387,7 @@ function olUnitKeys(){
 function olUnitInfo(uk){ return OL_MANIFEST && OL_MANIFEST.units ? OL_MANIFEST.units[uk] : null; }
 function olUnitFiles(uk){
   var info=olUnitInfo(uk); if(!info) return [];
-  return (info.files||[]).map(function(p){ var f=OL_FILEMAP[p]; return {path:p,bytes:(f&&f.bytes)||0}; });
+  return (info.files||[]).map(function(p){ var f=OL_FILEMAP[p]; return {path:p,bytes:(f&&f.bytes)||0,kind:(f&&f.kind)||''}; });
 }
 function olState(){
   var m=OL_MANIFEST, v=(m&&m.v)||'', s=olGet();
@@ -1521,6 +1522,28 @@ async function olRunUnit(uk){
   olSaveUnit(uk,'run',done,bytes,files.length,info.bytes||0); olPaint();
   var missing=[];
   for(var j=0;j<files.length;j++){ if(!cached[j]) missing.push(files[j]); }
+
+  /* P1：词音走整包。先拆包，成功则回填 cached 并从 missing 剔除；失败则保留逐文件兜底 */
+  var bundleOK=false;
+  if(info.bundle){
+    var waNeed=missing.filter(function(f){ return f.kind==='word_audio'; });
+    if(waNeed.length){
+      var up=await olUnpackBundle(cache,uk,waNeed.map(function(f){ return f.path; }));
+      if(up && up.wrote===waNeed.length){
+        bundleOK=true; done+=up.wrote; bytes+=up.bytes;
+        waNeed.forEach(function(f){ cached[files.indexOf(f)]=1; });
+        missing=missing.filter(function(f){ return f.kind!=='word_audio' && f.kind!=='bundle'; });
+        OL_PROG.done=done; OL_PROG.doneBytes=bytes; olPaint();
+      }
+    } else {
+      /* 词音已全部缓存：bundle 标记本身若缺失也补一下，避免下次重复拉取 */
+      var wb=missing.filter(function(f){ return f.kind==='bundle'; });
+      if(wb.length){ try{ var br=await fetch(wb[0].path,{cache:'no-store',headers:{'x-offline-pack':'1'}}); if(br&&br.ok) await cache.put(wb[0].path,br); }catch(e){} }
+      missing=missing.filter(function(f){ return f.kind!=='bundle'; });
+      bundleOK=true;
+    }
+  }
+
   if(!missing.length){
     await olCacheCrossShell(cache);
     OL_RUNNING=false; OL_ACTIVE='';
@@ -1544,12 +1567,40 @@ async function olRunUnit(uk){
       }
     }
   }
-  await Promise.all([worker(),worker(),worker(),worker()]);
+  await Promise.all([worker(),worker(),worker(),worker(),worker(),worker(),worker(),worker()]);
   if(OL_STOP){ OL_RUNNING=false; OL_ACTIVE=''; olSaveUnit(uk,'pause',done,bytes,files.length,info.bytes||0); olPaint(); toast('已暂停 · 可继续下载'); return; }
   await olCacheCrossShell(cache);
   OL_RUNNING=false; OL_ACTIVE='';
   if(fail){ olSaveUnit(uk,'fail',done,bytes,files.length,info.bytes||0); olPaint(); $('olHint').textContent='Unit '+(u?u.n:uk)+' 有 '+fail+' 个文件未完成，点圆环可继续补齐。'; toast('部分文件未完成，可继续下载'); }
   else { olSaveUnit(uk,'done',files.length,info.bytes||bytes,files.length,info.bytes||0); olPaint(); toast('Unit '+(u?u.n:uk)+' 已下载 · 断网可用'); }
+}
+/* P1：整单元词音 bundle —— 一次请求取回、按索引拆成单文件写入 CONTENT 缓存 */
+async function olUnpackBundle(cache, uk, needPaths){
+  var info=olUnitInfo(uk); if(!info || !info.bundle) return null;
+  var b=info.bundle, need={};
+  (needPaths||[]).forEach(function(p){ need[p]=1; });
+  var resp=null;
+  try{
+    resp=await cache.match(b.path,{ignoreSearch:true});
+    if(!resp) resp=await fetch(b.path,{cache:'no-store',headers:{'x-offline-pack':'1'}});
+    if(!resp || !resp.ok) return null;
+    var mark=resp.clone();
+    var buf=await resp.arrayBuffer();
+    var dv=new DataView(buf), hlen=dv.getUint32(0,true);
+    var head=JSON.parse(new TextDecoder().decode(new Uint8Array(buf,4,hlen)));
+    var base=4+hlen, items=head.items||[], wrote=0, wbytes=0;
+    for(var i=0;i<items.length;i++){
+      if(OL_STOP) return null;
+      var it=items[i];
+      if(needPaths && !need[it.p]) continue;
+      var fm=OL_FILEMAP[it.p];
+      var blob=new Blob([buf.slice(base+it.o,base+it.o+it.n)],{type:'audio/mpeg'});
+      await cache.put(it.p,new Response(blob,{status:200,headers:{'Content-Type':'audio/mpeg'}}));
+      wrote++; wbytes+=(fm&&fm.bytes)||it.n||0;
+    }
+    if(!await cache.match(b.path,{ignoreSearch:true})) await cache.put(b.path,mark);
+    return {wrote:wrote,bytes:wbytes};
+  }catch(e){ return null; }
 }
 async function olCacheCrossShell(cache){
   /* 离线包只列本书文件；这里额外缓存另一本书的外壳，保证断网也能从设置切教材 */
